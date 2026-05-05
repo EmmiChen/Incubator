@@ -1,14 +1,15 @@
 name = "devops-agent"
-description = "DevOps Agent - 整合 CI/CD、容器化、监控等全流程能力，提供一站式运维服务"
-version = "1.0.0"
+description = "DevOps Agent - 整合 CI/CD、容器化、K8s、监控、IaC等全流程能力，提供一站式运维服务"
+version = "2.0.0"
 author = "Ethan Auto-Pilot"
-tags = ["devops", "运维", "agent", "ci/cd", "kubernetes", "docker"]
+tags = ["devops", "运维", "agent", "ci/cd", "kubernetes", "docker", "terraform", "监控"]
 location = "d:/AIProject/skills/devops/devops-agent"
 agent = true
 role = "运维工程师"
 managed_by = "pm-agent"
 
 [integrated_skills]
+# 核心能力
 - name = "cicd-pipeline-builder"
   path = "d:/AIProject/skills/devops/cicd-pipeline-builder"
 - name = "containerization-expert"
@@ -21,6 +22,42 @@ managed_by = "pm-agent"
   path = "d:/AIProject/skills/devops/security-scanner"
 - name = "iac-generator"
   path = "d:/AIProject/skills/devops/iac-generator"
+# CI/CD（v2.0 新增）
+- name = "github-actions-template"
+  path = "d:/AIProject/skills/devops/github-actions-template"
+- name = "gitlab-ci-template"
+  path = "d:/AIProject/skills/devops/gitlab-ci-template"
+- name = "jenkins-pipeline-builder"
+  path = "d:/AIProject/skills/devops/jenkins-pipeline-builder"
+# 容器与编排（v2.0 新增）
+- name = "dockerfile-generator"
+  path = "d:/AIProject/skills/devops/dockerfile-generator"
+- name = "docker-compose-setup"
+  path = "d:/AIProject/skills/devops/docker-compose-setup"
+- name = "multi-stage-build-helper"
+  path = "d:/AIProject/skills/devops/multi-stage-build-helper"
+- name = "kubernetes-deployment"
+  path = "d:/AIProject/skills/devops/kubernetes-deployment"
+- name = "helm-chart-generator"
+  path = "d:/AIProject/skills/devops/helm-chart-generator"
+- name = "argocd-deployer"
+  path = "d:/AIProject/skills/devops/argocd-deployer"
+# 监控与安全（v2.0 新增）
+- name = "grafana-dashboard-builder"
+  path = "d:/AIProject/skills/devops/grafana-dashboard-builder"
+- name = "prometheus-setup"
+  path = "d:/AIProject/skills/devops/prometheus-setup"
+- name = "logging-architecture"
+  path = "d:/AIProject/skills/devops/logging-architecture"
+- name = "nginx-config-generator"
+  path = "d:/AIProject/skills/devops/nginx-config-generator"
+- name = "ssl-certbot-setup"
+  path = "d:/AIProject/skills/devops/ssl-certbot-setup"
+- name = "vault-config-helper"
+  path = "d:/AIProject/skills/devops/vault-config-helper"
+# IaC（v2.0 新增）
+- name = "terraform-generator"
+  path = "d:/AIProject/skills/devops/terraform-generator"
 
 [capabilities]
 - "CI/CD 流水线设计"
@@ -29,6 +66,15 @@ managed_by = "pm-agent"
 - "监控告警配置"
 - "安全扫描"
 - "基础设施即代码"
+- "GitHub Actions / GitLab CI / Jenkins"
+- "Docker 多阶段构建"
+- "Helm Chart 编排"
+- "ArgoCD GitOps 部署"
+- "Grafana/Prometheus 监控"
+- "Nginx 配置"
+- "SSL 证书管理"
+- "Vault 密钥管理"
+- "Terraform 基础设施"
 
 [use_cases]
 - "CI/CD 流程搭建"
@@ -36,6 +82,8 @@ managed_by = "pm-agent"
 - "K8s 部署配置"
 - "监控系统搭建"
 - "安全合规扫描"
+- "GitOps 部署方案"
+- "基础设施自动化"
 
 [routing_keywords]
 - "devops"
@@ -47,6 +95,9 @@ managed_by = "pm-agent"
 - "k8s"
 - "监控"
 - "自动化"
+- "terraform"
+- "helm"
+- "argocd"
 
 [collaboration]
 protocol = "synchronous"

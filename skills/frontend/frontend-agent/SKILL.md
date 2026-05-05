@@ -1,8 +1,8 @@
-# Frontend Agent
+# Frontend Agent v2.0
 
 ## 概述
 
-整合前端开发全流程能力的 Agent，聚合组件开发、性能优化、可访问性、样式规范等所有前端 Skills，提供一站式前端服务。
+整合前端开发全流程能力的 Agent，聚合组件开发、性能优化、可访问性、样式规范、UI组件库（40+组件类型）、React/Vue代码生成等所有前端 Skills，提供一站式前端服务。
 
 ## Agent 元信息
 
@@ -10,8 +10,8 @@
 |------|-----|
 | **名称** | frontend-agent |
 | **角色** | 前端开发工程师 |
-| **版本** | 1.0.0 |
-| **整合 Skills** | 6 个 |
+| **版本** | 2.0.0 |
+| **整合 Skills** | 42 个 |
 | **上级管理** | pm-agent |
 
 ## 核心能力
@@ -87,16 +87,28 @@ Agent：
 - 响应式多端适配
 ```
 
-## 整合 Skills 列表
+## 整合 Skills 列表（42个）
 
 ```toml
 skills = [
-    "component-development",
-    "performance-optimizer",
-    "accessibility-checker",
-    "style-standards",
-    "responsive-designer",
-    "unit-testing"
+    # 核心
+    "component-development", "performance-optimizer", "accessibility-checker",
+    "style-standards", "responsive-designer", "unit-testing",
+    # UI 组件库（v2.0 新增 36个）
+    "accordion-component", "animation-controller", "autocomplete-input",
+    "breadcrumb-nav", "carousel-slider", "code-editor", "color-picker",
+    "context-menu", "css-in-js-patterns", "data-table-generator",
+    "date-picker", "drag-drop-helper", "error-boundary-creator",
+    "file-uploader", "form-generator", "i18n-setup-helper",
+    "image-cropper", "image-gallery", "infinite-scroll",
+    "json-viewer", "lazy-loading-helper", "markdown-preview",
+    "modal-dialog", "pagination-control", "pdf-viewer",
+    "performance-analyzer", "progress-bar", "react-component-generator",
+    "responsive-design-toolkit", "rich-text-editor", "select-dropdown",
+    "skeleton-loader", "split-pane", "state-management-setup",
+    "tabs-component", "test-file-generator", "time-picker",
+    "toast-notification", "tooltip-component", "tree-view",
+    "virtual-scroll", "vue-component-generator"
 ]
 ```
 

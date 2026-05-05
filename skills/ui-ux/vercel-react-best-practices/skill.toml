@@ -1,0 +1,26 @@
+[skill]
+id = "vercel-react-best-practices"
+name = "Vercel React Best Practices"
+name_zh = "React/Next.js 最佳实践"
+description = "React and Next.js performance optimization guide covering server components, streaming and ISR"
+description_zh = "React/Next.js 性能优化指南，涵盖服务端组件、流式渲染和ISR增量静态生成"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+server_components = "React Server Components 最佳实践"
+streaming_ssr = "流式渲染和 Suspense 边界"
+isr_strategy = "增量静态生成(ISR)策略"
+performance_optimization = "性能分析与优化技巧"
+
+[skill.triggers]
+keywords = [
+  "React", "Next.js", "服务端组件", "RSC",
+  "server components", "SSR", "ISR",
+  "流式渲染", "streaming", "Suspense",
+  "性能优化", "performance", "App Router"
+]

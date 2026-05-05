@@ -1,15 +1,18 @@
 name = "ui-ux-agent"
-description = "UI/UX 设计 Agent - 整合设计系统、原型、可访问性等全流程能力，提供一站式设计服务"
-version = "1.0.0"
+description = "UI/UX 设计 Agent - 整合设计系统、原型、可访问性、前端设计规范、CSS布局、3D渲染等全流程能力，提供一站式设计服务"
+version = "2.0.0"
 author = "Ethan Auto-Pilot"
-tags = ["ui", "ux", "design", "agent", "原型", "设计系统"]
+tags = ["ui", "ux", "design", "agent", "原型", "设计系统", "Tailwind", "Three.js", "CSS", "React", "Vue"]
 location = "d:/AIProject/skills/ui-ux/ui-ux-agent"
 agent = true
 role = "UI/UX 设计师"
 
 [integrated_skills]
+# 设计基础
 - name = "design-system-builder"
   path = "d:/AIProject/skills/ui-ux/design-system-builder"
+- name = "design-system-generator"
+  path = "d:/AIProject/skills/ui-ux/design-system-generator"
 - name = "wireframe-generator"
   path = "d:/AIProject/skills/ui-ux/wireframe-generator"
 - name = "prototype-designer"
@@ -20,14 +23,56 @@ role = "UI/UX 设计师"
   path = "d:/AIProject/skills/ui-ux/design-token-manager"
 - name = "ui-component-library"
   path = "d:/AIProject/skills/ui-ux/ui-component-library"
+# 设计规范（v2.0 新增）
+- name = "web-design-guidelines"
+  path = "d:/AIProject/skills/ui-ux/web-design-guidelines"
+- name = "frontend-design"
+  path = "d:/AIProject/skills/ui-ux/frontend-design"
+# CSS 与布局（v2.0 新增）
+- name = "tailwind-guidelines"
+  path = "d:/AIProject/skills/ui-ux/tailwind-guidelines"
+- name = "css-modern-layouts"
+  path = "d:/AIProject/skills/ui-ux/css-modern-layouts"
+# 组件模式（v2.0 新增）
+- name = "vercel-composition-patterns"
+  path = "d:/AIProject/skills/ui-ux/vercel-composition-patterns"
+# 3D 与视频（v2.0 新增）
+- name = "threejs-essentials"
+  path = "d:/AIProject/skills/ui-ux/threejs-essentials"
+- name = "remotion-best-practices"
+  path = "d:/AIProject/skills/ui-ux/remotion-best-practices"
+# 框架最佳实践（v2.0 新增）
+- name = "vercel-react-best-practices"
+  path = "d:/AIProject/skills/ui-ux/vercel-react-best-practices"
+- name = "vue-best-practices"
+  path = "d:/AIProject/skills/ui-ux/vue-best-practices"
+- name = "nuxt-best-practices"
+  path = "d:/AIProject/skills/ui-ux/nuxt-best-practices"
 
 [capabilities]
+# 设计基础
 - "设计系统构建"
+- "设计系统生成"
 - "线框图设计"
 - "原型设计"
 - "可访问性检查"
 - "设计令牌管理"
 - "组件库建设"
+# 设计规范（v2.0 新增）
+- "Vercel 网页设计审查（100+ UI/UX 规则）"
+- "Anthropic 前端设计规范（告别紫色渐变套路）"
+# CSS 与布局（v2.0 新增）
+- "Tailwind CSS 原子化样式指南"
+- "现代 CSS 布局（Grid/Flexbox/响应式）"
+# 组件模式（v2.0 新增）
+- "React 组合模式（复合组件/Props 设计）"
+# 3D 与视频（v2.0 新增）
+- "Three.js 3D 渲染与动画"
+- "Remotion 程序化视频制作"
+# 框架最佳实践（v2.0 新增）
+- "React/Next.js 性能优化（RSC/ISR）"
+- "Vue.js 组合式 API 与组件设计"
+- "Nuxt SSR/SSG 最佳实践"
 
 [use_cases]
 - "新产品 UI 设计规划"
@@ -35,3 +80,8 @@ role = "UI/UX 设计师"
 - "设计规范审计"
 - "可访问性改进"
 - "组件库搭建"
+- "3D 网页效果实现"
+- "CSS 布局方案设计"
+- "Tailwind 样式优化"
+- "React/Vue 组件架构设计"
+- "程序化视频制作"

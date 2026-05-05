@@ -1,0 +1,25 @@
+[skill]
+id = "tailwind-guidelines"
+name = "Tailwind CSS Guidelines"
+name_zh = "Tailwind CSS 指南"
+description = "Professional Tailwind CSS usage guide covering atomic CSS best practices and responsive design patterns"
+description_zh = "Tailwind CSS 专业使用指南，涵盖原子化CSS的最佳实践和响应式设计模式"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 82
+
+[skill.capabilities]
+atomic_css = "原子化CSS最佳实践与类名组织"
+responsive_design = "响应式设计断点策略和布局模式"
+custom_theme = "Tailwind配置定制和主题扩展"
+component_patterns = "常见UI组件的Tailwind实现模式"
+
+[skill.triggers]
+keywords = [
+  "Tailwind", "tailwind", "CSS", "原子化CSS", "响应式",
+  "utility classes", "原子类", "样式指南",
+  "responsive", "custom theme", "tailwind config"
+]

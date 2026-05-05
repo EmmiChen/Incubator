@@ -1,0 +1,26 @@
+[skill]
+id = "frontend-design"
+name = "Frontend Design"
+name_zh = "前端设计规范"
+description = "Anthropic's official frontend design specification to help AI break away from stereotypical purple gradient + white backgrounds"
+description_zh = "Anthropic官方前端设计规范，帮助AI告别'紫色渐变+白底'的套路化设计，提供专业的设计原则和模式"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 88
+
+[skill.capabilities]
+color_strategy = "提供多样化的配色方案，不依赖单一紫色渐变"
+layout_diversity = "超越简单居中布局的更多排版可能性"
+interaction_design = "丰富的微交互和动画效果设计"
+typography_system = "专业字体层级和排版规范"
+
+[skill.triggers]
+keywords = [
+  "前端设计", "frontend design", "UI设计", "色彩策略",
+  "配色方案", "交互设计", "微交互", "排版",
+  "设计规范", "color palette", "typography",
+  "设计模式", "design patterns"
+]

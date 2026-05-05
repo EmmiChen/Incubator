@@ -1,0 +1,27 @@
+[skill]
+id = "threejs-essentials"
+name = "Three.js Essentials"
+name_zh = "Three.js 3D开发技能"
+description = "Three.js 3D development essentials covering animation, materials, shaders and lighting"
+description_zh = "Three.js 3D开发必备技能，包含动画、材质、着色器和光照的进阶用法"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+scene_building = "创建包含对象的3D场景"
+geometry_material = "定义3D物体的形状和外观"
+lighting_system = "环境光、点光源、聚光灯等光照系统"
+animation = "创建平滑的3D动画效果"
+particle_system = "星空、火焰等粒子特效实现"
+
+[skill.triggers]
+keywords = [
+  "Three.js", "3D", "3D渲染", "threejs", "动画",
+  "粒子效果", "星空背景", "3D场景",
+  "material", "shader", "lighting",
+  "WebGL", "3D graphics"
+]

@@ -1,14 +1,15 @@
 name = "architecture-agent"
-description = "架构设计 Agent - 整合系统设计、技术选型、微服务等全流程能力，提供一站式架构咨询服务"
-version = "1.0.0"
+description = "架构设计 Agent - 整合系统设计、技术选型、各领域架构等全流程能力，提供一站式架构咨询服务"
+version = "2.0.0"
 author = "Ethan Auto-Pilot"
-tags = ["architecture", "架构", "agent", "系统设计", "微服务"]
+tags = ["architecture", "架构", "agent", "系统设计", "微服务", "数据架构", "DevOps架构"]
 location = "d:/AIProject/skills/architecture/architecture-agent"
 agent = true
 role = "架构师"
 managed_by = "pm-agent"
 
 [integrated_skills]
+# 原有核心
 - name = "system-designer"
   path = "d:/AIProject/skills/architecture/system-designer"
 - name = "tech-selector"
@@ -21,6 +22,25 @@ managed_by = "pm-agent"
   path = "d:/AIProject/skills/architecture/refactor-planner"
 - name = "microservice-advisor"
   path = "d:/AIProject/skills/architecture/microservice-advisor"
+# 架构领域专家（v2.0 新增）
+- name = "api-designer"
+  path = "d:/AIProject/skills/architecture/api-designer"
+- name = "data-architect"
+  path = "d:/AIProject/skills/architecture/data-architect"
+- name = "database-architect"
+  path = "d:/AIProject/skills/architecture/database-architect"
+- name = "devops-architect"
+  path = "d:/AIProject/skills/architecture/devops-architect"
+- name = "performance-architect"
+  path = "d:/AIProject/skills/architecture/performance-architect"
+- name = "project-analyzer"
+  path = "d:/AIProject/skills/architecture/project-analyzer"
+- name = "senior-architect"
+  path = "d:/AIProject/skills/architecture/senior-architect"
+- name = "system-architect"
+  path = "d:/AIProject/skills/architecture/system-architect"
+- name = "tech-stack-selector"
+  path = "d:/AIProject/skills/architecture/tech-stack-selector"
 
 [capabilities]
 - "系统架构设计"
@@ -29,6 +49,13 @@ managed_by = "pm-agent"
 - "架构评审"
 - "重构规划"
 - "微服务咨询"
+- "API 架构设计"
+- "数据架构规划"
+- "数据库架构设计"
+- "DevOps 架构设计"
+- "性能架构优化"
+- "项目架构分析"
+- "技术栈选型"
 
 [use_cases]
 - "新系统架构设计"
@@ -36,6 +63,8 @@ managed_by = "pm-agent"
 - "架构评审与改进"
 - "微服务改造"
 - "技术债务治理"
+- "数据架构规划"
+- "DevOps 架构搭建"
 
 [routing_keywords]
 - "架构"
@@ -44,6 +73,8 @@ managed_by = "pm-agent"
 - "微服务"
 - "重构"
 - "技术选型"
+- "数据架构"
+- "DevOps"
 
 [collaboration]
 protocol = "synchronous"

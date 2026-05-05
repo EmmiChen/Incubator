@@ -1,0 +1,26 @@
+[skill]
+id = "vercel-composition-patterns"
+name = "Vercel Composition Patterns"
+name_zh = "Vercel 组合模式"
+description = "React composition pattern best practices covering compound components, prop design and state sharing for React 19"
+description_zh = "React组合模式最佳实践，涵盖复合组件、属性设计和状态共享等React 19的最新模式"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 82
+
+[skill.capabilities]
+compound_components = "复合组件模式的设计与实现"
+prop_design = "属性接口设计最佳实践"
+state_sharing = "组件间状态共享策略"
+render_props = "Render Props 和 Hooks 组合模式"
+
+[skill.triggers]
+keywords = [
+  "组合模式", "composition patterns", "React组件",
+  "复合组件", "compound components", "prop设计",
+  "状态共享", "state sharing", "render props",
+  "组件复用", "component composition", "React 19"
+]

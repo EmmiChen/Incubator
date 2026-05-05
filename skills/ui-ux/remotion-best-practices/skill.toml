@@ -1,0 +1,25 @@
+[skill]
+id = "remotion-best-practices"
+name = "Remotion Best Practices"
+name_zh = "Remotion 视频制作技能"
+description = "Best practices for creating programmatic videos with React using Remotion framework"
+description_zh = "使用React创建程序化视频的Remotion框架最佳实践指南"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+video_composition = "Remotion视频合成与组件设计"
+animation_timing = "动画时间线和关键帧控制"
+audio_integration = "音频同步与背景音乐集成"
+rendering_optimization = "视频渲染性能优化策略"
+
+[skill.triggers]
+keywords = [
+  "Remotion", "视频制作", "程序化视频", "video",
+  "动画合成", "动态视频", "React视频",
+  "programmatic video", "motion graphics"
+]

@@ -1,0 +1,25 @@
+[skill]
+id = "nuxt-best-practices"
+name = "Nuxt Best Practices"
+name_zh = "Nuxt 最佳实践"
+description = "Official Nuxt framework best practices covering SSR, performance optimization and module ecosystem"
+description_zh = "Nuxt框架官方最佳实践技能，涵盖SSR渲染策略、性能优化和模块生态"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 78
+
+[skill.capabilities]
+ssr_strategy = "Nuxt SSR/SSG 渲染策略配置"
+module_guide = "Nuxt Module 生态使用指南"
+performance_tuning = "Nuxt 应用性能调优"
+data_fetching = "Nuxt 数据获取模式 (useAsyncData/useFetch)"
+
+[skill.triggers]
+keywords = [
+  "Nuxt", "Nuxt.js", "Nuxt 3", "SSR",
+  "Vue服务端渲染", "SSG", "useAsyncData",
+  "Vue框架", "Vue SSR", "服务端渲染"
+]

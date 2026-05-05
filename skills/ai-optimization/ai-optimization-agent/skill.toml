@@ -1,14 +1,15 @@
 name = "ai-optimization-agent"
-description = "AI 优化 Agent - 整合性能优化、上下文管理、防崩溃等全流程能力，提供专业 AI 系统调优服务"
-version = "1.0.0"
+description = "AI 优化 Agent - 整合性能优化、上下文管理、Token管理、缓存策略等全流程能力，提供专业 AI 系统调优服务"
+version = "2.0.0"
 author = "Ethan Auto-Pilot"
-tags = ["ai", "优化", "agent", "性能", "响应速度", "稳定性"]
+tags = ["ai", "优化", "agent", "性能", "响应速度", "稳定性", "Token", "缓存"]
 location = "d:/AIProject/skills/ai-optimization/ai-optimization-agent"
 agent = true
 role = "AI 系统优化工程师"
 managed_by = "pm-agent"
 
 [integrated_skills]
+# 原有核心
 - name = "response-optimizer"
   path = "d:/AIProject/skills/ai-optimization/response-optimizer"
 - name = "context-manager"
@@ -19,6 +20,23 @@ managed_by = "pm-agent"
   path = "d:/AIProject/skills/ai-optimization/retry-engine"
 - name = "logging-tracer"
   path = "d:/AIProject/skills/ai-optimization/logging-tracer"
+# v2.0 新增
+- name = "cache-manager"
+  path = "d:/AIProject/skills/ai-optimization/cache-manager"
+- name = "context-cleaner"
+  path = "d:/AIProject/skills/ai-optimization/context-cleaner"
+- name = "error-recovery"
+  path = "d:/AIProject/skills/ai-optimization/error-recovery"
+- name = "format-optimizer"
+  path = "d:/AIProject/skills/ai-optimization/format-optimizer"
+- name = "memory-optimizer"
+  path = "d:/AIProject/skills/ai-optimization/memory-optimizer"
+- name = "parallel-controller"
+  path = "d:/AIProject/skills/ai-optimization/parallel-controller"
+- name = "prefetch-planner"
+  path = "d:/AIProject/skills/ai-optimization/prefetch-planner"
+- name = "token-budget-manager"
+  path = "d:/AIProject/skills/ai-optimization/token-budget-manager"
 
 [capabilities]
 - "LLM 响应优化"
@@ -26,6 +44,14 @@ managed_by = "pm-agent"
 - "系统稳定性保障"
 - "错误处理与恢复"
 - "可观测性建设"
+- "缓存策略管理"
+- "上下文清理优化"
+- "错误恢复策略"
+- "输出格式优化"
+- "内存优化"
+- "并行控制"
+- "预取规划"
+- "Token 预算管理"
 
 [use_cases]
 - "AI 响应延迟优化"
@@ -33,6 +59,9 @@ managed_by = "pm-agent"
 - "AI 服务稳定性保障"
 - "系统故障恢复"
 - "问题追踪与诊断"
+- "Token 成本优化"
+- "缓存策略设计"
+- "并行请求优化"
 
 [routing_keywords]
 - "优化"
@@ -43,6 +72,9 @@ managed_by = "pm-agent"
 - "上下文"
 - "崩溃"
 - "日志"
+- "Token"
+- "缓存"
+- "并行"
 
 [collaboration]
 protocol = "synchronous"

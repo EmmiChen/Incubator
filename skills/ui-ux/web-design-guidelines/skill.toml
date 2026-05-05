@@ -1,0 +1,25 @@
+[skill]
+id = "web-design-guidelines"
+name = "Web Design Guidelines"
+name_zh = "网页设计指南"
+description = "Vercel's official web design guidelines with 100+ UI/UX rules for layout, accessibility and user experience review"
+description_zh = "Vercel官方网页设计指南，包含100多条UI/UX规则，用于自动审查布局、可访问性和用户体验"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+layout_review = "自动检查页面结构、对齐方式和间距"
+accessibility_analysis = "评估色彩对比度、ARIA标签和键盘导航"
+ux_evaluation = "分析交互流程、反馈机制和用户引导"
+responsive_check = "多端布局适配性自动检测"
+
+[skill.triggers]
+keywords = [
+  "设计指南", "design guidelines", "布局审查", "可访问性",
+  "用户体验", "UX", "UI规范", "Vercel设计", "页面审查",
+  "layout review", "accessibility", "user experience"
+]

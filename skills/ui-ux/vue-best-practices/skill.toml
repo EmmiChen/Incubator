@@ -1,0 +1,26 @@
+[skill]
+id = "vue-best-practices"
+name = "Vue Best Practices"
+name_zh = "Vue.js 最佳实践"
+description = "Vue.js official best practices covering Composition API, component design and performance patterns"
+description_zh = "Vue.js官方最佳实践技能，包含组合式API、组件设计模式和性能优化"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+composition_api = "Vue 3 组合式API深度使用指南"
+component_design = "Vue组件设计模式与复用策略"
+performance = "Vue应用性能优化方案"
+typescript_integration = "TypeScript与Vue的集成实践"
+
+[skill.triggers]
+keywords = [
+  "Vue", "Vue.js", "Vue 3", "组合式API",
+  "Composition API", "Vue组件", "响应式",
+  "ref", "reactive", "computed",
+  "Vue性能优化", "Vue TypeScript"
+]

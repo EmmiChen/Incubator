@@ -1,8 +1,8 @@
 name = "qa-agent"
-description = "测试 Agent - 整合用例生成、自动化、缺陷管理等全流程能力，提供一站式测试服务"
-version = "1.0.0"
+description = "测试 Agent - 整合用例生成、自动化、覆盖率分析、缺陷管理等全流程能力，提供一站式测试服务"
+version = "2.0.0"
 author = "Ethan Auto-Pilot"
-tags = ["qa", "测试", "agent", "自动化", "性能测试"]
+tags = ["qa", "测试", "agent", "自动化", "性能测试", "覆盖率"]
 location = "d:/AIProject/skills/testing/qa-agent"
 agent = true
 role = "QA 工程师"
@@ -20,6 +20,9 @@ role = "QA 工程师"
   path = "d:/AIProject/skills/testing/performance-tester"
 - name = "regression-selector"
   path = "d:/AIProject/skills/testing/regression-selector"
+# v2.0 新增
+- name = "test-coverage-analyzer"
+  path = "d:/AIProject/skills/testing/test-coverage-analyzer"
 
 [capabilities]
 - "测试用例生成"
@@ -28,6 +31,7 @@ role = "QA 工程师"
 - "测试计划制定"
 - "性能测试设计"
 - "回归测试优化"
+- "测试覆盖率分析"
 
 [use_cases]
 - "功能测试用例编写"
@@ -35,3 +39,4 @@ role = "QA 工程师"
 - "性能测试规划"
 - "回归范围优化"
 - "测试计划制定"
+- "测试覆盖率评估"
