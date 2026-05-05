@@ -85,8 +85,14 @@ export async function fetchSkills(params?: {
       })
     }
     
+    // Pagination
+    const page = params?.page || 1
+    const limit = params?.limit || 12
+    const start = (page - 1) * limit
+    const end = start + limit
+    
     return {
-      skills: filtered,
+      skills: filtered.slice(start, end),
       total: filtered.length,
     }
   }

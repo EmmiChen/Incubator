@@ -1,35 +1,49 @@
 name = "pm-agent"
 description = "项目管理 Agent - 整合规划、资源、回顾、Agent 调度等全流程能力，提供一站式项目服务和跨 Agent 协作管理"
-version = "1.0.0"
+version = "3.0.0"
 author = "Ethan Auto-Pilot"
 tags = ["pm", "项目管理", "agent", "敏捷", "Scrum", "agent-orchestration"]
 location = "d:/AIProject/skills/project-manager/pm-agent"
 agent = true
 role = "项目经理"
-supervises = ["frontend-agent", "backend-agent", "architecture-agent", "devops-agent", "ai-ml-agent", "ai-optimization-agent", "product-agent", "productivity-agent", "ui-ux-agent", "marketing-agent", "qa-agent"]
+
+# Agent 调度优先级（v3.0 核心）：产品定义价值 → UI抓住用户 → 技术实现
+# 第一梯队：价值定义与用户体验（最高优先级）
+# 第二梯队：技术实现与基础设施
+# 第三梯队：质量保障与效率提升
+supervises = [
+  "product-agent",      # 🥇 产品定义价值方向
+  "ui-ux-agent",        # 🥇 UI抓住用户眼球
+  "frontend-agent",     # 🥈 前端技术实现
+  "backend-agent",      # 🥈 后端技术实现
+  "architecture-agent", # 🥈 架构设计支撑
+  "ai-ml-agent",        # 🥈 AI 能力增强
+  "devops-agent",       # 🥈 基础设施保障
+  "ai-optimization-agent", # 🥉 AI 系统优化
+  "productivity-agent", # 🥉 效率提升
+  "marketing-agent",    # 🥉 市场营销推广
+  "qa-agent"            # 🥉 质量保障
+]
 
 [integrated_skills]
-# 项目管理基础
-- name = "timeline-planner"
-  path = "d:/AIProject/skills/project-manager/timeline-planner"
-- name = "resource-allocator"
-  path = "d:/AIProject/skills/project-manager/resource-allocator"
-- name = "stakeholder-manager"
-  path = "d:/AIProject/skills/project-manager/stakeholder-manager"
-- name = "retrospective-facilitator"
-  path = "d:/AIProject/skills/project-manager/retrospective-facilitator"
 - name = "capacity-calculator"
   path = "d:/AIProject/skills/project-manager/capacity-calculator"
 - name = "conflict-resolver"
   path = "d:/AIProject/skills/project-manager/conflict-resolver"
-# Agent 协作调度（新）
-- name = "agent-registry"
-  path = "d:/AIProject/skills/project-manager/agent-registry"
-- name = "task-dispatcher"
-  path = "d:/AIProject/skills/project-manager/task-dispatcher"
+- name = "resource-allocator"
+  path = "d:/AIProject/skills/project-manager/resource-allocator"
 - name = "result-aggregator"
   path = "d:/AIProject/skills/project-manager/result-aggregator"
-
+- name = "retrospective-facilitator"
+  path = "d:/AIProject/skills/project-manager/retrospective-facilitator"
+- name = "stakeholder-manager"
+  path = "d:/AIProject/skills/project-manager/stakeholder-manager"
+- name = "task-dispatcher"
+  path = "d:/AIProject/skills/project-manager/task-dispatcher"
+- name = "timeline-planner"
+  path = "d:/AIProject/skills/project-manager/timeline-planner"
+- name = "agent-registry"
+  path = "d:/AIProject/skills/project-manager/agent-registry"
 [capabilities]
 # 项目管理基础
 - "项目时间规划"
@@ -38,12 +52,24 @@ supervises = ["frontend-agent", "backend-agent", "architecture-agent", "devops-a
 - "Sprint 回顾主持"
 - "团队容量计算"
 - "冲突协调解决"
-# Agent 协作调度（新）
+# Agent 协作调度
 - "Agent 注册与发现"
 - "任务分解与路由"
 - "跨 Agent 协作编排"
 - "结果收集与汇总"
 - "项目全流程管控"
+# 工作流优先级策略（v3.0 新增）
+- "产品优先调度策略"
+- "UI 优先决策权"
+- "价值驱动任务排序"
+
+[priority_strategy]
+# v3.0 核心策略：产品+UI 优先
+# 任何新项目/功能，必须先经过 product-agent 定义价值，再经 ui-ux-agent 设计体验，最后才进入技术实现
+first_stage = ["product-agent", "ui-ux-agent"]  # 价值定义 + 体验设计
+second_stage = ["frontend-agent", "backend-agent", "architecture-agent", "ai-ml-agent", "devops-agent"]  # 技术实现
+third_stage = ["ai-optimization-agent", "productivity-agent", "marketing-agent", "qa-agent"]  # 优化与保障
+routing_rule = "任何新项目必须先由 product-agent 产出 PRD/规格文档，再由 ui-ux-agent 产出设计规范/原型，然后才分发到技术 Agent"
 
 [use_cases]
 # 项目管理基础
@@ -52,7 +78,7 @@ supervises = ["frontend-agent", "backend-agent", "architecture-agent", "devops-a
 - "资源冲突协调"
 - "干系人沟通"
 - "进度风险评估"
-# Agent 协作（新）
+# Agent 协作
 - "复杂项目多 Agent 协作"
 - "跨角色任务调度"
 - "项目全流程管理"

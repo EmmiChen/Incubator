@@ -1,0 +1,33 @@
+{
+  "name": "creat-workflow",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "AI Workflow Generator - 一键生成 AI 编辑器工作流指令",
+  "keywords": [
+    "ai-workflow",
+    "cli",
+    "codebuddy",
+    "cursor",
+    "copilot",
+    "prompt-generator"
+  ],
+  "author": "EmmiChen",
+  "license": "MIT",
+  "bin": {
+    "creat": "./bin/creat.js"
+  },
+  "main": "./src/auto.js",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "start": "node bin/creat.js",
+    "auto": "node bin/creat.js auto",
+    "test": "echo \"TODO: add tests\" && exit 0"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.9.1",
+"commander": "^12.0.0",
+    "picocolors": "^1.1.1"
+  }
+}

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { useAuthStore } from '@/stores/authStore'
+import { authToasts } from '@/lib/toast'
 import { useState } from 'react'
 
 export function LoginPage() {
@@ -16,8 +17,28 @@ export function LoginPage() {
     e.preventDefault()
     setIsLoading(true)
     
-    // Simulate login
+    // Simulate login with validation
     setTimeout(() => {
+      // Basic validation
+      if (!email || !password) {
+        authToasts.login.error('请填写邮箱和密码')
+        setIsLoading(false)
+        return
+      }
+
+      if (!email.includes('@')) {
+        authToasts.login.error('请输入有效的邮箱地址')
+        setIsLoading(false)
+        return
+      }
+
+      if (password.length < 6) {
+        authToasts.login.error('密码长度至少为 6 位')
+        setIsLoading(false)
+        return
+      }
+
+      // Success
       login({
         id: '1',
         name: email.split('@')[0],
@@ -26,8 +47,14 @@ export function LoginPage() {
         favorites: [],
         createdAt: new Date().toISOString(),
       })
+      
+      authToasts.login.success()
       setIsLoading(false)
-      window.location.href = '/'
+      
+      // Redirect after a short delay to show toast
+      setTimeout(() => {
+        window.location.href = '/'
+      }, 500)
     }, 1000)
   }
 
@@ -62,6 +89,7 @@ export function LoginPage() {
                     onChange={(e) => setEmail(e.target.value)}
                     className="pl-10"
                     required
+                    disabled={isLoading}
                   />
                 </div>
               </div>
@@ -77,6 +105,7 @@ export function LoginPage() {
                     onChange={(e) => setPassword(e.target.value)}
                     className="pl-10"
                     required
+                    disabled={isLoading}
                   />
                 </div>
               </div>

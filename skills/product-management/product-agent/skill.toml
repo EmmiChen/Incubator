@@ -1,15 +1,31 @@
 name = "product-agent"
-description = "产品 Agent - 整合产品战略、用户洞察、产品设计、数据驱动等全流程能力，提供一站式产品服务"
-version = "1.0.0"
+description = "产品 Agent - 整合产品战略、用户洞察、产品设计、数据驱动等全流程能力，提供一站式产品服务（最高优先级 Agent）"
+version = "2.0.0"
 author = "Ethan Auto-Pilot"
-tags = ["product", "产品", "agent", "产品经理", "PRD", "用户研究"]
+tags = ["product", "产品", "agent", "产品经理", "PRD", "用户研究", "最高优先级"]
 location = "d:/AIProject/skills/product-management/product-agent"
 agent = true
 role = "产品经理"
 managed_by = "pm-agent"
+priority_tier = 1  # 第一梯队：价值定义
+
+[execution]
+auto_execute = false
+priority = 95  # 最高优先级
 
 [integrated_skills]
-# 产品战略
+- name = "01-product-strategy"
+  path = "d:/AIProject/skills/product-management/01-product-strategy"
+- name = "02-user-insight"
+  path = "d:/AIProject/skills/product-management/02-user-insight"
+- name = "03-product-design"
+  path = "d:/AIProject/skills/product-management/03-product-design"
+- name = "04-project-execution"
+  path = "d:/AIProject/skills/product-management/04-project-execution"
+- name = "05-data-driven"
+  path = "d:/AIProject/skills/product-management/05-data-driven"
+- name = "06-docs-collaboration"
+  path = "d:/AIProject/skills/product-management/06-docs-collaboration"
 - name = "market-analyzer"
   path = "d:/AIProject/skills/product-management/01-product-strategy/market-analyzer"
 - name = "competitor-analyzer"
@@ -20,7 +36,6 @@ managed_by = "pm-agent"
   path = "d:/AIProject/skills/product-management/01-product-strategy/requirement-pool"
 - name = "prioritization-tool"
   path = "d:/AIProject/skills/product-management/01-product-strategy/prioritization-tool"
-# 用户洞察
 - name = "user-persona-builder"
   path = "d:/AIProject/skills/product-management/02-user-insight/user-persona-builder"
 - name = "journey-mapper"
@@ -29,7 +44,6 @@ managed_by = "pm-agent"
   path = "d:/AIProject/skills/product-management/02-user-insight/research-analyzer"
 - name = "feedback-cluster"
   path = "d:/AIProject/skills/product-management/02-user-insight/feedback-cluster"
-# 产品设计
 - name = "prd-generator"
   path = "d:/AIProject/skills/product-management/03-product-design/prd-generator"
 - name = "spec-generator"
@@ -38,7 +52,6 @@ managed_by = "pm-agent"
   path = "d:/AIProject/skills/product-management/03-product-design/ia-designer"
 - name = "ux-spec-generator"
   path = "d:/AIProject/skills/product-management/03-product-design/ux-spec-generator"
-# 数据驱动
 - name = "kpi-definer"
   path = "d:/AIProject/skills/product-management/05-data-driven/kpi-definer"
 - name = "event-tracker"
@@ -47,7 +60,6 @@ managed_by = "pm-agent"
   path = "d:/AIProject/skills/product-management/05-data-driven/funnel-analyzer"
 - name = "ab-test-designer"
   path = "d:/AIProject/skills/product-management/05-data-driven/ab-test-designer"
-# 文档协作
 - name = "prd-template"
   path = "d:/AIProject/skills/product-management/06-docs-collaboration/prd-template"
 - name = "tech-doc-template"
@@ -56,7 +68,6 @@ managed_by = "pm-agent"
   path = "d:/AIProject/skills/product-management/06-docs-collaboration/meeting-minutes"
 - name = "changelog-manager"
   path = "d:/AIProject/skills/product-management/06-docs-collaboration/changelog-manager"
-# 项目执行
 - name = "sprint-planner"
   path = "d:/AIProject/skills/product-management/04-project-execution/sprint-planner"
 - name = "wbs-generator"
@@ -65,7 +76,6 @@ managed_by = "pm-agent"
   path = "d:/AIProject/skills/product-management/04-project-execution/milestone-tracker"
 - name = "risk-register"
   path = "d:/AIProject/skills/product-management/04-project-execution/risk-register"
-
 [capabilities]
 - "产品战略规划"
 - "市场与竞品分析"

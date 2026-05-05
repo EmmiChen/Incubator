@@ -1,19 +1,29 @@
 import { Link } from 'react-router-dom'
-import { Heart, ArrowLeft } from 'lucide-react'
+import { Heart } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { SkillGrid } from '@/components/skills/SkillGrid'
+import { NoFavorites } from '@/components/ui/empty-state'
+import { SkeletonList } from '@/components/ui/skeleton'
 import { useAuthStore } from '@/stores/authStore'
 import { useQuery } from '@tanstack/react-query'
 import { fetchSkills } from '@/api/skills'
 
 export function FavoritesPage() {
-  const { user, isAuthenticated } = useAuthStore()
+  const { user, isAuthenticated, addFavorite, removeFavorite } = useAuthStore()
 
   const { data, isLoading } = useQuery({
     queryKey: ['skills', 'all'],
     queryFn: () => fetchSkills({ limit: 100 }),
     enabled: isAuthenticated,
   })
+
+  const handleFavorite = (skillId: string) => {
+    if (user?.favorites.includes(skillId)) {
+      removeFavorite(skillId)
+    } else {
+      addFavorite(skillId)
+    }
+  }
 
   if (!isAuthenticated) {
     return (
@@ -40,23 +50,26 @@ export function FavoritesPage() {
     <div className="min-h-screen py-8">
       <div className="container mx-auto px-4">
         {/* Header */}
-        <div className="flex items-center gap-4 mb-8">
-          <Link to="/" className="text-muted-foreground hover:text-primary transition-colors">
-            <ArrowLeft className="w-5 h-5" />
-          </Link>
-          <div>
-            <h1 className="text-3xl font-bold mb-2">我的收藏</h1>
-            <p className="text-muted-foreground">
-              你收藏了 {favoriteSkills.length} 个 Skills
-            </p>
-          </div>
+        <div className="mb-8">
+          <h1 className="text-3xl font-bold mb-2">我的收藏</h1>
+          <p className="text-muted-foreground">
+            你收藏了 {favoriteSkills.length} 个 Skills
+          </p>
         </div>
 
-        {/* Skills Grid */}
-        <SkillGrid
-          skills={favoriteSkills}
-          isLoading={isLoading}
-        />
+        {/* Content */}
+        {isLoading ? (
+          <SkeletonList count={6} />
+        ) : favoriteSkills.length === 0 ? (
+          <NoFavorites />
+        ) : (
+          <SkillGrid
+            skills={favoriteSkills}
+            isLoading={isLoading}
+            onFavorite={handleFavorite}
+            favorites={user?.favorites || []}
+          />
+        )}
       </div>
     </div>
   )

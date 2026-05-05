@@ -1,0 +1,12 @@
+// UI Components barrel export
+export { Button } from './button'
+export { Card, CardContent, CardHeader, CardTitle } from './card'
+export { Input } from './input'
+export { Badge } from './badge'
+export { Tabs, TabsList, TabsTrigger, TabsContent } from './tabs'
+export { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './select'
+export { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from './dropdown-menu'
+export { Skeleton, SkeletonCard, SkeletonList, SkeletonDetail } from './skeleton'
+export { EmptyState, NoSearchResults, NoFavorites, NoCategorySkills } from './empty-state'
+export { ErrorBoundary, useErrorHandler } from './error-boundary'
+export { Breadcrumbs, SkillBreadcrumbs, CategoryBreadcrumbs } from './breadcrumbs'

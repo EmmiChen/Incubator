@@ -1,0 +1,44 @@
+[skill]
+id = "impeccable"
+name = "Impeccable"
+name_zh = "Impeccable 专业UI设计系统"
+description = "Professional UI design skill from pbakaus/impeccable (25k+ stars) with 23 commands, 7 design domains, 27 anti-pattern rules and style guide"
+description_zh = "来自 pbakaus/impeccable（25k+ stars）的专业UI设计技能，含23个设计命令、7个设计领域、27条反模式规则和文案规范"
+version = "3.0.7"
+author = "Paul Bakaus / Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+craft = "端到端塑造并构建功能（先塑形后构建）"
+shape = "编写代码前规划 UX/UI"
+teach = "设置 PRODUCT.md 和 DESIGN.md 上下文"
+critique = "UX 设计评审（启发式评分）"
+audit = "技术质量检查（无障碍、性能、响应式）"
+polish = "发货前最终质量检查"
+bolder = "放大过于保守/平淡的设计"
+quieter = "降低过于激进/过度刺激的设计"
+distill = "剥离至本质，移除复杂性"
+harden = "生产就绪：错误、国际化、边缘情况"
+animate = "添加有目的的动画和动效"
+colorize = "为单色 UI 添加策略性颜色"
+typeset = "改善排版层级和字体"
+layout = "修复间距、节奏和视觉层级"
+delight = "添加个性和令人难忘的细节"
+clarify = "改善 UX 文案、标签和错误消息"
+adapt = "适配不同设备和屏幕尺寸"
+optimize = "诊断并修复 UI 性能"
+oklch_color = "OKLCH 色彩空间与四级颜色策略"
+anti_pattern_detection = "27条 AI 痕迹反模式检测"
+style_guide = "反 AI 风格文案编辑规范"
+
+[skill.triggers]
+keywords = [
+  "impeccable", "设计系统", "UI设计", "UX评审",
+  "设计审查", "反模式", "AI痕迹", "OKLCH",
+  "排版", "色彩策略", "动效设计", "响应式",
+  "design system", "anti-pattern", "critique",
+  "polish", "shape", "craft", "harden"
+]
