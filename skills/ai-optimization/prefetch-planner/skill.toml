@@ -1,0 +1,38 @@
+[skill]
+id = "prefetch-planner"
+name = "Prefetch Strategy Planner"
+name_zh = "预取策略规划器"
+description = "预测和预加载潜在需要的资源，减少等待时间"
+description_zh = "预取策略规划器，预测和预加载潜在需要的资源"
+version = "1.0.0"
+author = "AIOptimizationAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 78
+
+[skill.capabilities]
+pattern_learning = true
+prediction = true
+resource_preloading = true
+timing_optimization = true
+
+[skill.strategies]
+sequential = "顺序预测"
+parallel = "并行预测"
+adaptive = "自适应调整"
+conservative = "保守预取"
+
+[skill.config]
+prediction_accuracy = 0.8
+max_prefetch_items = 5
+prefetch_timeout = 3000
+
+[skill.triggers]
+keywords = [
+    "预取策略",
+    "预加载",
+    "预测加载",
+    "提前准备",
+    "资源预加载"
+]

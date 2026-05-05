@@ -1,0 +1,27 @@
+[skill]
+id = "infinite-scroll"
+name = "Infinite Scroll"
+name_zh = "无限滚动组件"
+description = "用于实现数据的自动加载和滚动展示，当用户滚动到底部时自动加载下一页数据"
+description_zh = "无限滚动组件，自动检测滚动到底部、加载下一页数据、加载状态显示"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["infinite", "scroll", "pagination", "loading", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+auto_detection = true
+pagination_loading = true
+loading_state = true
+error_handling = true
+debounce_throttle = true
+
+[skill.triggers]
+keywords = ["无限滚动", "infinite scroll", "分页", "pagination", "加载更多"]
+
+[skill.options]
+trigger_modes = ["scroll", "click", "both"]
+loading_indicators = ["spinner", "skeleton", "progress"]

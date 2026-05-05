@@ -1,0 +1,24 @@
+[skill]
+id = "multi-stage-build-helper"
+name = "Multi-Stage Build Helper"
+name_zh = "多阶段构建助手"
+description = "Create optimized multi-stage Docker builds to minimize image size and improve security"
+description_zh = "创建优化的多阶段Docker构建，减小镜像体积并提高安全性"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+multi_stage_patterns = true
+size_optimization = true
+layer_caching = true
+cross_language_support = ["node", "go", "python", "rust", "java"]
+
+[skill.triggers]
+keywords = [
+    "multi-stage", "multi stage", "builder pattern",
+    "镜像优化", "减小镜像", "构建优化"
+]

@@ -1,0 +1,34 @@
+[skill]
+id = "middleware-builder"
+name = "Middleware Builder"
+name_zh = "中间件构建器"
+description = "Generate reusable middleware for Express/Koa/Fastify including auth, logging, CORS, and error handling"
+description_zh = "为 Express/Koa/Fastify 生成可复用中间件，包含认证、日志、CORS和错误处理"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+request_logger = "Generate request logging middleware"
+cors_handler = "Create CORS configuration middleware"
+error_handler = "Build unified error handling middleware"
+body_parser = "Parse JSON and form data"
+rate_limiter = "Implement rate limiting"
+auth_middleware = "Create authentication middleware"
+timeout_handler = "Handle request timeouts"
+compression = "Add response compression"
+
+[skill.triggers]
+keywords = [
+  "middleware",
+  "中间件",
+  "express",
+  "koa",
+  "fastify",
+  "cors",
+  "logger",
+  "error handler"
+]

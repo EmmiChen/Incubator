@@ -1,0 +1,32 @@
+[skill]
+id = "migration-script-helper"
+name = "Migration Script Helper"
+name_zh = "迁移脚本助手"
+description = "Assists in creating database migration scripts, API version migrations, and framework upgrade paths with rollback support"
+description_zh = "协助创建数据库迁移脚本、API版本迁移和框架升级路径，支持回滚"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["migration", "database", "upgrade", "rollback", "schema", "api-versioning"]
+location = "d:/AIProject/skills/productivity/migration-script-helper/"
+
+[skill.capabilities]
+migration_planning = true
+schema_comparison = true
+data_transformation = true
+rollback_scripts = true
+validation_checks = true
+dry_run_mode = true
+backup_commands = true
+
+[skill.migration_types]
+database = ["sql", "nosql", "schema", "data"]
+api = ["versioning", "breaking-changes", "deprecation"]
+framework = ["react", "vue", "angular", "node", "django"]
+library = ["package-upgrade", "breaking-api"]
+
+[skill.output]
+format = "script"
+include_up_migration = true
+include_down_migration = true
+include_validation = true
+include_dry_run = true

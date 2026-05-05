@@ -1,0 +1,23 @@
+[skill]
+id = "event-sourcing-builder"
+name = "Event Sourcing Builder"
+name_zh = "事件溯源构建器"
+description = "用于构建基于事件溯源架构的应用，将所有状态变更记录为事件序列"
+description_zh = "事件溯源构建器，支持事件存储、聚合根、快照和事件回放"
+version = "1.0.0"
+author = "BackendAgent"
+tags = ["event-sourcing", "cqrs", "event", "aggregate", "backend"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+event_store = true
+aggregate_root = true
+snapshot = true
+event_replay = true
+projection = true
+
+[skill.triggers]
+keywords = ["事件溯源", "event sourcing", "cqrs", "事件驱动"]

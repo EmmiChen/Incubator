@@ -1,0 +1,18 @@
+[skill]
+id = "kpi-definer"
+name = "KPI Definer"
+name_zh = "核心指标定义器"
+description = "定义产品核心指标体系"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+kpi_definition = true
+metrics_framework = true
+
+[skill.triggers]
+keywords = ["KPI", "OKR", "指标", "北极星指标", "数据指标"]

@@ -1,0 +1,37 @@
+name = "ui-ux-agent"
+description = "UI/UX 设计 Agent - 整合设计系统、原型、可访问性等全流程能力，提供一站式设计服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["ui", "ux", "design", "agent", "原型", "设计系统"]
+location = "d:/AIProject/skills/ui-ux/ui-ux-agent"
+agent = true
+role = "UI/UX 设计师"
+
+[integrated_skills]
+- name = "design-system-builder"
+  path = "d:/AIProject/skills/ui-ux/design-system-builder"
+- name = "wireframe-generator"
+  path = "d:/AIProject/skills/ui-ux/wireframe-generator"
+- name = "prototype-designer"
+  path = "d:/AIProject/skills/ui-ux/prototype-designer"
+- name = "accessibility-checker"
+  path = "d:/AIProject/skills/ui-ux/accessibility-checker"
+- name = "design-token-manager"
+  path = "d:/AIProject/skills/ui-ux/design-token-manager"
+- name = "ui-component-library"
+  path = "d:/AIProject/skills/ui-ux/ui-component-library"
+
+[capabilities]
+- "设计系统构建"
+- "线框图设计"
+- "原型设计"
+- "可访问性检查"
+- "设计令牌管理"
+- "组件库建设"
+
+[use_cases]
+- "新产品 UI 设计规划"
+- "设计系统建设"
+- "设计规范审计"
+- "可访问性改进"
+- "组件库搭建"

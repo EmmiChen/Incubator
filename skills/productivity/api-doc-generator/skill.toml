@@ -1,0 +1,23 @@
+[skill]
+id = "api-doc-generator"
+name = "API Doc Generator"
+name_zh = "API 文档生成器"
+description = "用于从代码注释或 OpenAPI 规范自动生成 API 文档"
+description_zh = "API 文档生成器，多框架支持、OpenAPI 规范和交互式文档站点"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["api", "documentation", "swagger", "openapi", "productivity"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+multi_framework = true
+spec_generation = true
+doc_site = true
+interactive_test = true
+versioning = true
+
+[skill.triggers]
+keywords = ["API文档", "api doc", "Swagger", "OpenAPI", "文档生成"]

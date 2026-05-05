@@ -1,0 +1,23 @@
+[skill]
+id = "file-uploader"
+name = "File Uploader"
+name_zh = "文件上传组件"
+description = "用于处理文件上传，支持拖拽上传、多文件上传、进度显示、预览等功能"
+description_zh = "文件上传组件，支持拖拽上传、多文件上传、上传进度和文件预览"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["upload", "file", "drag", "drop", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+drag_drop = true
+multi_upload = true
+progress_display = true
+file_preview = true
+format_validation = true
+
+[skill.triggers]
+keywords = ["文件上传", "file upload", "上传", "upload", "拖拽上传"]

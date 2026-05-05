@@ -1,0 +1,36 @@
+name = "resource-allocator"
+description = "资源分配器 - 人力/设备/预算分配，支持冲突检测和优化建议"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["pm", "项目管理", "资源分配", "人力", "预算"]
+location = "d:/AIProject/skills/project-manager/resource-allocator"
+
+[inputs]
+- name = "resources"
+  type = "array"
+  required = true
+  description = "可用资源列表"
+
+- name = "tasks"
+  type = "array"
+  required = true
+  description = "任务列表（含资源需求）"
+
+- name = "allocation_type"
+  type = "string"
+  required = false
+  default = "balanced"
+  description = "分配策略：balanced / min_cost / fastest"
+
+[outputs]
+- name = "allocation_plan"
+  type = "markdown"
+  description = "资源分配计划"
+
+- name = "conflict_report"
+  type = "array"
+  description = "冲突报告"
+
+- name = "optimization_tips"
+  type = "array"
+  description = "优化建议"

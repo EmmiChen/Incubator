@@ -1,0 +1,23 @@
+[skill]
+id = "tabs-component"
+name = "Tabs Component"
+name_zh = "标签页组件"
+description = "用于创建标签页切换视图，通过标签切换展示不同内容区域"
+description_zh = "标签页组件，支持多种样式、懒加载、手势滑动和动态添加"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["tabs", "tab", "switch", "panel", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+tab_switch = true
+gesture_swipe = true
+lazy_render = true
+closable = true
+dynamic_add = true
+
+[skill.triggers]
+keywords = ["标签页", "tabs", "tab", "切换", "panel"]

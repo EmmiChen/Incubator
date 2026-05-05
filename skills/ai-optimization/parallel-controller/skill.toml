@@ -1,0 +1,38 @@
+[skill]
+id = "parallel-controller"
+name = "Parallel Execution Controller"
+name_zh = "并行执行控制器"
+description = "优化多任务并行执行效率，智能控制并发和依赖"
+description_zh = "并行执行控制器，优化多任务并行执行效率"
+version = "1.0.0"
+author = "AIOptimizationAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 82
+
+[skill.capabilities]
+task_scheduling = true
+concurrency_control = true
+dependency_management = true
+result_aggregation = true
+
+[skill.config]
+max_concurrency = 5
+default_timeout = 10000
+retry_count = 2
+
+[skill.modes]
+fully_parallel = "全部并行执行"
+limited_parallel = "限制并发数量"
+pipeline = "流水线模式"
+adaptive = "自适应调整"
+
+[skill.triggers]
+keywords = [
+    "并行执行",
+    "并发控制",
+    "任务调度",
+    "多任务",
+    "batch"
+]

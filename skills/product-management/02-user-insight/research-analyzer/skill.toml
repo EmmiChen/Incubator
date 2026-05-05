@@ -1,0 +1,18 @@
+[skill]
+id = "research-analyzer"
+name = "Research Analyzer"
+name_zh = "需求调研分析器"
+description = "设计和分析用户需求调研"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+research_design = true
+data_analysis = true
+
+[skill.triggers]
+keywords = ["用户调研", "需求调研", "用户访谈"]

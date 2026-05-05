@@ -1,0 +1,54 @@
+name = "productivity-agent"
+description = "效率 Agent - 整合代码生成、文档处理、任务管理等全流程能力，提供一站式效率提升服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["productivity", "效率", "agent", "自动化", "工作流"]
+location = "d:/AIProject/skills/productivity/productivity-agent"
+agent = true
+role = "效率工程师"
+managed_by = "pm-agent"
+
+[integrated_skills]
+- name = "code-generator"
+  path = "d:/AIProject/skills/productivity/code-generator"
+- name = "doc-processor"
+  path = "d:/AIProject/skills/productivity/doc-processor"
+- name = "task-orchestrator"
+  path = "d:/AIProject/skills/productivity/task-orchestrator"
+- name = "code-reviewer"
+  path = "d:/AIProject/skills/productivity/code-reviewer"
+- name = "report-generator"
+  path = "d:/AIProject/skills/productivity/report-generator"
+- name = "workflow-orchestrator"
+  path = "d:/AIProject/skills/productivity/workflow-orchestrator"
+
+[capabilities]
+- "代码模板生成"
+- "文档处理与转换"
+- "任务管理与追踪"
+- "代码质量审查"
+- "报告自动生成"
+- "工作流自动化"
+
+[use_cases]
+- "重复代码自动化生成"
+- "文档格式转换"
+- "任务计划制定"
+- "代码规范审查"
+- "数据报告生成"
+- "日常工作流编排"
+
+[routing_keywords]
+- "效率"
+- "自动化"
+- "文档"
+- "任务"
+- "生成"
+- "代码审查"
+- "工作流"
+- "报告"
+
+[collaboration]
+protocol = "synchronous"
+timeout = 300
+callback = "result-aggregator"

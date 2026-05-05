@@ -1,0 +1,23 @@
+[skill]
+id = "circuit-breaker"
+name = "Circuit Breaker"
+name_zh = "熔断器实现"
+description = "用于实现熔断器模式，当服务调用失败率达到阈值时自动熔断"
+description_zh = "熔断器实现，支持状态转换、降级处理、指标监控和自动恢复"
+version = "1.0.0"
+author = "BackendAgent"
+tags = ["circuit-breaker", "resilience", "fault-tolerance", "backend"]
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+state_transition = true
+failure_counting = true
+auto_recovery = true
+fallback = true
+metrics = true
+
+[skill.triggers]
+keywords = ["熔断器", "circuit breaker", "容错", " resilience"]

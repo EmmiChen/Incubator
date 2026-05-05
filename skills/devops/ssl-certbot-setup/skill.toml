@@ -1,0 +1,30 @@
+[skill]
+id = "ssl-certbot-setup"
+name = "SSL Certbot Setup"
+name_zh = "SSL证书自动化设置"
+description = "使用Let's Encrypt自动申请和管理SSL证书"
+description_zh = "SSL证书自动化设置，使用Let's Encrypt"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+certificate_request = true
+auto_renewal = true
+multi_domain = true
+server_config = true
+
+[skill.providers]
+letsencrypt = "Let's Encrypt"
+acme = "ACME协议"
+
+[skill.triggers]
+keywords = [
+    "SSL",
+    "HTTPS",
+    "certbot",
+    "证书"
+]

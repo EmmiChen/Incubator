@@ -1,0 +1,36 @@
+name = "retrospective-facilitator"
+description = "回顾会议主持 - Sprint 回顾引导、改进计划制定"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["pm", "项目管理", "回顾", "改进", "Scrum"]
+location = "d:/AIProject/skills/project-manager/retrospective-facilitator"
+
+[inputs]
+- name = "sprint_data"
+  type = "object"
+  required = true
+  description = "Sprint 数据：velocity、燃尽图、目标"
+
+- name = "team_size"
+  type = "number"
+  required = true
+  description = "团队人数"
+
+- name = "meeting_format"
+  type = "string"
+  required = false
+  default = "4Ls"
+  description = "会议格式：4Ls / Start-Stop-Continue / Mad-Sad-Glad"
+
+[outputs]
+- name = "meeting_agenda"
+  type = "markdown"
+  description = "会议议程"
+
+- name = "meeting_minutes"
+  type = "markdown"
+  description = "会议记录"
+
+- name = "action_plan"
+  type = "array"
+  description = "改进行动计划"

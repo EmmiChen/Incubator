@@ -1,0 +1,23 @@
+[skill]
+id = "graphQL-resolver-generator"
+name = "GraphQL Resolver Generator"
+name_zh = "GraphQL 解析器生成器"
+description = "用于自动生成 GraphQL 的 resolver 函数，支持 Query、Mutation、Subscription"
+description_zh = "GraphQL 解析器生成器，自动生成 CRUD resolvers、分页和错误处理"
+version = "1.0.0"
+author = "BackendAgent"
+tags = ["graphql", "resolver", "generator", "api", "backend"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+schema_parse = true
+crud_generation = true
+relation_handling = true
+pagination = true
+error_handling = true
+
+[skill.triggers]
+keywords = ["GraphQL", "resolver", "生成器", "graphql"]

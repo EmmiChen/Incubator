@@ -1,0 +1,36 @@
+[skill]
+id = "prompt-template-designer"
+name = "Prompt Template Designer"
+name_zh = "Prompt模板设计器"
+description = "设计和优化 Prompt 模板的工具，支持变量插值、条件逻辑和示例注入"
+description_zh = "提供 Prompt 模板的创建、测试和优化功能，帮助开发者构建高质量、可复用的提示词"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+template_creation = "创建结构化 Prompt 模板"
+variable_interpolation = "支持变量插值和默认值"
+conditional_logic = "支持条件渲染逻辑"
+example_injection = "自动注入 Few-shot 示例"
+template_testing = "批量测试模板效果"
+optimization_suggestions = "提供优化建议"
+
+[skill.triggers]
+keywords = [
+    "prompt", "模板", "提示词", "template", "system prompt",
+    "few-shot", "示例", "结构化输出", "prompt工程"
+]
+
+[skill.ai_specific]
+model = "gpt-4"
+temperature = 0.3
+evaluation_rounds = 5
+
+[skill.config]
+default_variables = {}
+enable_caching = true
+cache_ttl = 3600

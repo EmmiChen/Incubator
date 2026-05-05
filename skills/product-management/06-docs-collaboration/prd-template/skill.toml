@@ -1,0 +1,17 @@
+[skill]
+id = "prd-template"
+name = "PRD Template Generator"
+name_zh = "PRD/MRD 模板生成器"
+description = "生成标准化 PRD/MRD 文档模板"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+template_generation = true
+
+[skill.triggers]
+keywords = ["PRD模板", "需求模板", "文档模板"]

@@ -1,0 +1,26 @@
+[skill]
+id = "prometheus-setup"
+name = "Prometheus Setup"
+name_zh = "Prometheus监控设置"
+description = "Configure Prometheus monitoring stack for metrics collection and alerting"
+description_zh = "配置Prometheus监控栈，用于指标采集和告警"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+scrape_config = true
+alert_rules = true
+service_discovery = true
+recording_rules = true
+remote_write = true
+kubernetes_integration = true
+
+[skill.triggers]
+keywords = [
+    "prometheus", "monitoring", "metrics", "alerting",
+    "监控", "指标采集", "告警", "SRE"
+]

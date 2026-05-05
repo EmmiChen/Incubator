@@ -1,0 +1,49 @@
+[skill]
+id = "vue-component-generator"
+name = "Vue Component Generator"
+name_zh = "Vue 组件生成器"
+description = "专业的 Vue 3 组件快速生成工具，支持 Composition API、script setup 语法、Pinia 状态管理、Vue Router 配置，自动生成 TypeScript 类型和样式文件"
+description_zh = "用于快速生成 Vue 3 组件，支持单文件组件 (SFC)、Composable 组合式函数、Pinia Store、页面组件，自动生成 TypeScript 类型定义和样式"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["vue", "component", "generator", "typescript", "pinia", "frontend"]
+location = "d:/AIProject/skills/frontend/vue-component-generator/"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+sfc_generation = true
+script_setup = true
+composition_api = true
+options_api = true
+typescript_support = true
+pinia_store = true
+composable_generation = true
+vue_router = true
+scss_support = true
+less_support = true
+tailwind_css = true
+vitest_test = true
+
+[skill.triggers]
+keywords = ["vue", "component", "生成", "create", "composable", "pinia", "store", "页面"]
+
+[skill.options]
+component_types = ["component", "page", "composable", "layout"]
+style_types = ["scss", "less", "tailwind", "unocss", "none"]
+
+[skill.examples]
+example1_name = "基础组件"
+example1_command = "/vue-component-generator --name Button --type component --style scss"
+
+example2_name = "Composable 函数"
+example2_command = "/vue-component-generator --name useCounter --type composable --typescript"
+
+example3_name = "带 Store 的页面"
+example3_command = "/vue-component-generator --name UserProfile --type page --with-store --with-router"
+
+[skill.references]
+best_practices = "references/vue-patterns.md"
+pinia_guide = "references/pinia-guide.md"

@@ -1,0 +1,33 @@
+[skill]
+id = "auth-jwt-implementation"
+name = "JWT Authentication Implementation"
+name_zh = "JWT认证实现"
+description = "Complete JWT authentication system with token generation, verification, and refresh mechanism"
+description_zh = "完整的JWT认证系统，包含Token生成、验证和刷新机制"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+token_generation = "Generate access and refresh tokens"
+token_verification = "Verify and decode JWT tokens"
+token_refresh = "Implement token refresh mechanism"
+token_blacklist = "Support token blacklisting for logout"
+password_hashing = "Hash passwords with bcrypt/argon2"
+rate_limiting = "Rate limit authentication endpoints"
+session_management = "Manage user sessions"
+
+[skill.triggers]
+keywords = [
+  "jwt",
+  "认证",
+  "auth",
+  "token",
+  "登录",
+  "authentication",
+  "authorization",
+  "json web token"
+]

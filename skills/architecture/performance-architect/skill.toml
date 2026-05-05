@@ -1,0 +1,37 @@
+[skill]
+id = "performance-architect"
+name = "Performance Architect"
+name_zh = "性能架构师"
+description = "专业的性能分析与优化技能，帮助系统达到最佳性能和稳定性，涵盖性能测试、瓶颈分析、缓存架构、异步处理和限流熔断"
+description_zh = "用于性能架构设计，包括性能测试策略、瓶颈分析方法、缓存架构设计、异步处理方案和限流熔断策略"
+version = "1.0.0"
+author = "AI Team"
+tags = ["performance", "testing", "caching", "async", "rate-limiting", "circuit-breaker", "apm"]
+location = "d:/AIProject/skills/architecture/performance-architect/"
+
+[skill.capabilities]
+performance_testing = true
+bottleneck_analysis = true
+cache_design = true
+async_architecture = true
+rate_limiting = true
+circuit_breaker = true
+
+[skill.test_types]
+load_testing = true
+stress_testing = true
+capacity_testing = true
+endurance_testing = true
+spike_testing = true
+
+[skill.tools]
+apm = ["Skywalking", "Pinpoint", "Jaeger", "Zipkin"]
+profiling = ["Arthas", "async-profiler", "perf"]
+load_test = ["k6", "JMeter", "Locust", "Gatling"]
+
+[skill.references]
+testing_strategies = "references/testing-strategies.md"
+bottleneck_analysis = "references/bottleneck-analysis.md"
+cache_architecture = "references/cache-architecture.md"
+async_patterns = "references/async-patterns.md"
+rate_limiting_patterns = "references/rate-limiting.md"

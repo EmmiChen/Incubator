@@ -1,0 +1,35 @@
+name = "stakeholder-manager"
+description = "干系人管理器 - 干系人分析、期望管理、沟通计划制定"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["pm", "项目管理", "干系人", "沟通", "期望管理"]
+location = "d:/AIProject/skills/project-manager/stakeholder-manager"
+
+[inputs]
+- name = "stakeholders"
+  type = "array"
+  required = true
+  description = "干系人列表"
+
+- name = "project_scope"
+  type = "string"
+  required = true
+  description = "项目范围说明"
+
+- name = "project_constraints"
+  type = "object"
+  required = false
+  description = "项目约束条件"
+
+[outputs]
+- name = "stakeholder_map"
+  type = "markdown"
+  description = "干系人分析矩阵"
+
+- name = "register"
+  type = "markdown"
+  description = "干系人登记册"
+
+- name = "communication_plan"
+  type = "markdown"
+  description = "沟通计划"

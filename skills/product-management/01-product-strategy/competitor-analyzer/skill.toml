@@ -1,0 +1,32 @@
+[skill]
+id = "competitor-analyzer"
+name = "Competitor Analyzer"
+name_zh = "竞品分析框架"
+description = "系统化分析竞争对手产品，制定差异化策略"
+description_zh = "竞品分析框架，多维度对比分析"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+feature_comparison = true
+pricing_analysis = true
+ux_evaluation = true
+positioning_map = true
+
+[skill.output]
+format = "markdown"
+includes_template = true
+
+[skill.triggers]
+keywords = [
+    "竞品分析",
+    "竞争对手",
+    "竞品对比",
+    "差异化",
+    "competitor analysis",
+    "竞品调研"
+]

@@ -1,0 +1,35 @@
+name = "wireframe-generator"
+description = "线框图生成器 - 快速生成低保真原型，表达界面布局和结构"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["ui", "ux", "wireframe", "原型", "线框图"]
+location = "d:/AIProject/skills/ui-ux/wireframe-generator"
+
+[inputs]
+- name = "page_type"
+  type = "string"
+  required = true
+  description = "页面类型：login / home / list / detail / form / dashboard"
+
+- name = "platform"
+  type = "string"
+  required = true
+  description = "平台：web / mobile / desktop"
+
+- name = "key_features"
+  type = "array"
+  required = true
+  description = "核心功能列表"
+
+[outputs]
+- name = "wireframe_ascii"
+  type = "text"
+  description = "ASCII 线框图"
+
+- name = "layout_structure"
+  type = "markdown"
+  description = "布局结构说明"
+
+- name = "elements_list"
+  type = "array"
+  description = "元素清单"

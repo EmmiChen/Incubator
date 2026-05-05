@@ -1,0 +1,39 @@
+[skill]
+id = "chain-of-thought-builder"
+name = "Chain of Thought Builder"
+name_zh = "思维链构建器"
+description = "构建 Chain of Thought 提示的工具，支持多种思维模式和验证机制"
+description_zh = "帮助创建逐步推理的 Prompt，通过引导模型思考过程提升复杂任务的表现"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+cot_generation = "生成思维链提示"
+multi_mode = "支持多种思维模式"
+verification = "内置验证机制"
+template_customization = "自定义思维模板"
+step_extraction = "提取结构化推理步骤"
+quality_scoring = "评估思维链质量"
+
+[skill.triggers]
+keywords = [
+    "chain of thought", "cot", "思维链", "逐步推理",
+    "step by step", "推理", "reasoning", "思考过程"
+]
+
+[skill.ai_specific]
+model = "gpt-4"
+temperature = 0.3
+max_steps = 10
+
+[skill.config]
+supported_modes = [
+    "basic", "self-verification", "debate", 
+    "tree-of-thought", "contrastive"
+]
+default_mode = "basic"
+include_confidence = true

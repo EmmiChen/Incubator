@@ -1,0 +1,18 @@
+[skill]
+id = "wbs-generator"
+name = "WBS Generator"
+name_zh = "任务分解器"
+description = "将需求拆解为可执行的工作任务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+task_breakdown = true
+dependency_mapping = true
+
+[skill.triggers]
+keywords = ["WBS", "任务分解", "工作分解"]

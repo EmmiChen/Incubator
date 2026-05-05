@@ -1,0 +1,35 @@
+name = "design-token-manager"
+description = "设计令牌管理器 - 管理设计变量系统，支持多平台、多主题设计到代码的衔接"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["ui", "ux", "design-token", "设计变量", "主题"]
+location = "d:/AIProject/skills/ui-ux/design-token-manager"
+
+[inputs]
+- name = "categories"
+  type = "array"
+  required = true
+  description = "Token 分类：colors / typography / spacing / shadows / border-radius / animation"
+
+- name = "platforms"
+  type = "array"
+  required = false
+  description = "目标平台：css / ios / android / flutter"
+
+- name = "themes"
+  type = "array"
+  required = false
+  description = "主题列表：light / dark"
+
+[outputs]
+- name = "tokens_css"
+  type = "code"
+  description = "CSS 变量定义"
+
+- name = "tokens_json"
+  type = "json"
+  description = "JSON 格式 Token"
+
+- name = "platform_export"
+  type = "object"
+  description = "各平台导出代码"

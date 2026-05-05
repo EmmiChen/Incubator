@@ -1,0 +1,27 @@
+[skill]
+id = "agent-test"
+name = "Agent Collaboration Test"
+name_zh = "Agent 协作测试"
+description = "验证多 Agent 协作机制的测试 Skill，包含路由测试、消息传递测试、效率测量"
+version = "1.0.0"
+
+[skill.execution]
+auto_execute = false
+test_mode = true
+log_level = "verbose"
+
+[skill.capabilities]
+task_dispatch_tracking = true
+message_passing_tracking = true
+execution_time_measurement = true
+collaboration_chain_visualization = true
+
+[skill.test_scenarios]
+simple_route = { input = "分析项目", expected_agent = "architecture-agent" }
+multi_agent = { input = "设计电商系统", expected_agents = ["architecture-agent", "ai-optimization-agent"] }
+parallel_execute = { input = "分析架构和性能", expected_parallel = true }
+
+[skill.metrics]
+target_dispatch_latency = 500
+target_agent_response_time = 5000
+target_success_rate = 100

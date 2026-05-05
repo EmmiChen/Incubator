@@ -1,0 +1,50 @@
+[skill]
+id = "react-component-generator"
+name = "React Component Generator"
+name_zh = "React 组件生成器"
+description = "专业的 React 组件快速生成工具，支持函数组件、类组件、HOC、Render Props 等多种模式，自动生成 TypeScript 类型、Props 接口和样式文件"
+description_zh = "用于快速生成 React 组件，支持多种组件类型（函数组件、类组件、HOC、ForwardRef），自动生成 TypeScript 类型定义、CSS Modules 样式和测试文件"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["react", "component", "generator", "typescript", "frontend"]
+location = "d:/AIProject/skills/frontend/react-component-generator/"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+functional_component = true
+class_component = true
+pure_component = true
+forward_ref = true
+hoc_creation = true
+render_props = true
+typescript_support = true
+prop_types = true
+css_modules = true
+styled_components = true
+tailwind_css = true
+test_generation = true
+storybook_stories = true
+
+[skill.triggers]
+keywords = ["react", "component", "生成", "create", "button", "card", "modal", "组件"]
+
+[skill.options]
+component_types = ["functional", "class", "pure", "forwardRef", "hoc", "renderProps"]
+style_types = ["css", "css-modules", "styled", "tailwind", "none"]
+
+[skill.examples]
+example1_name = "基础函数组件"
+example1_command = "/react-component-generator --name Button --type functional --style css-modules"
+
+example2_name = "TypeScript 组件"
+example2_command = "/react-component-generator --name UserCard --type functional --typescript --style tailwind"
+
+example3_name = "带测试的组件"
+example3_command = "/react-component-generator --name DataTable --type functional --typescript --with-test --with-story"
+
+[skill.references]
+best_practices = "references/best-practices.md"
+patterns = "references/component-patterns.md"

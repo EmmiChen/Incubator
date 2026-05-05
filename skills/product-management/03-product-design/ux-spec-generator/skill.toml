@@ -1,0 +1,17 @@
+[skill]
+id = "ux-spec-generator"
+name = "UX Spec Generator"
+name_zh = "交互设计规范生成器"
+description = "生成交互设计规范"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+ux_spec_generation = true
+
+[skill.triggers]
+keywords = ["UX规范", "交互规范", "设计规范"]

@@ -1,0 +1,54 @@
+name = "ai-ml-agent"
+description = "AI/ML Agent - 整合模型开发、训练优化、LLM 应用等全流程能力，提供一站式 AI 服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["ai", "ml", "人工智能", "agent", "机器学习", "大模型", "llm"]
+location = "d:/AIProject/skills/ai-ml/ai-ml-agent"
+agent = true
+role = "AI/ML 工程师"
+managed_by = "pm-agent"
+
+[integrated_skills]
+- name = "model-developer"
+  path = "d:/AIProject/skills/ai-ml/model-developer"
+- name = "training-optimizer"
+  path = "d:/AIProject/skills/ai-ml/training-optimizer"
+- name = "model-deployer"
+  path = "d:/AIProject/skills/ai-ml/model-deployer"
+- name = "llm-app-builder"
+  path = "d:/AIProject/skills/ai-ml/llm-app-builder"
+- name = "model-evaluator"
+  path = "d:/AIProject/skills/ai-ml/model-evaluator"
+- name = "ai-safety-checker"
+  path = "d:/AIProject/skills/ai-ml/ai-safety-checker"
+
+[capabilities]
+- "机器学习模型开发"
+- "训练优化与调参"
+- "模型部署与服务化"
+- "大语言模型应用"
+- "模型评估与分析"
+- "AI 安全审计"
+
+[use_cases]
+- "机器学习项目开发"
+- "LLM 应用构建"
+- "模型优化与部署"
+- "AI 安全评估"
+- "RAG 系统设计"
+
+[routing_keywords]
+- "ai"
+- "ml"
+- "机器学习"
+- "深度学习"
+- "大模型"
+- "llm"
+- "模型"
+- "训练"
+- "prompt"
+
+[collaboration]
+protocol = "synchronous"
+timeout = 900
+callback = "result-aggregator"

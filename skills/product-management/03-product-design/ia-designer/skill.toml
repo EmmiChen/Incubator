@@ -1,0 +1,17 @@
+[skill]
+id = "ia-designer"
+name = "IA Designer"
+name_zh = "信息架构设计器"
+description = "设计产品信息架构"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+ia_design = true
+
+[skill.triggers]
+keywords = ["信息架构", "IA", "导航设计"]

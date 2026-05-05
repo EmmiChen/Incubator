@@ -1,0 +1,30 @@
+[skill]
+id = "test-case-generator"
+name = "Test Case Generator"
+name_zh = "测试用例生成器"
+description = "Intelligent test case generator that creates comprehensive unit tests, integration tests, and edge case coverage based on code analysis"
+description_zh = "智能测试用例生成器，基于代码分析创建全面的单元测试、集成测试和边界用例覆盖"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["testing", "unit-test", "integration-test", "tdd", "coverage"]
+location = "d:/AIProject/skills/productivity/test-case-generator/"
+
+[skill.capabilities]
+unit_test_generation = true
+integration_test_generation = true
+edge_case_detection = true
+boundary_value_analysis = true
+mock_stub_generation = true
+assertion_suggestions = true
+coverage_analysis = true
+
+[skill.test_frameworks]
+javascript = ["jest", "mocha", "vitest"]
+python = ["pytest", "unittest", "nose2"]
+java = ["junit", "testng"]
+go = ["testing", "ginkgo", "goconvey"]
+
+[skill.output]
+format = "source_code"
+include_setup_teardown = true
+include_descriptive_names = true

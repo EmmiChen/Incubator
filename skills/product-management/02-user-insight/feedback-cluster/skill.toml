@@ -1,0 +1,18 @@
+[skill]
+id = "feedback-cluster"
+name = "Feedback Cluster Analyzer"
+name_zh = "用户反馈聚类分析器"
+description = "聚类分析用户反馈"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+feedback_clustering = true
+sentiment_analysis = true
+
+[skill.triggers]
+keywords = ["用户反馈", "反馈分析", "聚类"]

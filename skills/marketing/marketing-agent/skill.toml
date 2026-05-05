@@ -1,0 +1,35 @@
+name = "marketing-agent"
+description = "市场营销 Agent - 整合用户画像、营销活动、内容策略等能力，提供一站式营销服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["marketing", "营销", "agent", "市场分析", "内容营销"]
+location = "d:/AIProject/skills/marketing/marketing-agent"
+agent = true
+role = "市场营销专员"
+
+[integrated_skills]
+- name = "persona-creator"
+  path = "d:/AIProject/skills/marketing/persona-creator"
+- name = "campaign-designer"
+  path = "d:/AIProject/skills/marketing/campaign-designer"
+- name = "seo-analyzer"
+  path = "d:/AIProject/skills/marketing/seo-analyzer"
+- name = "content-calendar"
+  path = "d:/AIProject/skills/marketing/content-calendar"
+- name = "competitor-intel"
+  path = "d:/AIProject/skills/marketing/competitor-intel"
+
+[capabilities]
+- "用户画像分析"
+- "营销活动策划"
+- "SEO 优化"
+- "内容日历规划"
+- "竞品情报收集"
+- "市场洞察"
+
+[use_cases]
+- "新市场进入策略"
+- "产品发布营销"
+- "内容营销规划"
+- "竞品分析"
+- "增长优化诊断"

@@ -1,0 +1,32 @@
+[skill]
+id = "code-snippet-library"
+name = "Code Snippet Library"
+name_zh = "代码片段库"
+description = "Organized collection of reusable code snippets for common programming tasks, searchable and categorized by language and use case"
+description_zh = "可复用代码片段的有序集合，按编程语言和使用场景分类，可搜索"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["snippets", "templates", "boilerplate", "common-patterns", "reuse"]
+location = "d:/AIProject/skills/productivity/code-snippet-library/"
+
+[skill.capabilities]
+snippet_search = true
+language_filter = true
+category_browse = true
+template_rendering = true
+snippet_preview = true
+
+[skill.categories]
+algorithms = ["sorting", "searching", "graph", "dynamic-programming"]
+data_structures = ["linked-list", "tree", "hash-map", "stack", "queue"]
+patterns = ["singleton", "factory", "observer", "strategy", "decorator"]
+utilities = ["date", "string", "validation", "encoding"]
+api = ["fetch", "rest-client", "graphql", "websockets"]
+database = ["crud", "migration", "query-builder"]
+
+[skill.languages]
+supported = ["javascript", "typescript", "python", "java", "go", "rust", "csharp", "sql", "bash"]
+
+[skill.output]
+include_comments = true
+include_tests = true

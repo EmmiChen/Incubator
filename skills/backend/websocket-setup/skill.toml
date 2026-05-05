@@ -1,0 +1,31 @@
+[skill]
+id = "websocket-setup"
+name = "WebSocket Setup"
+name_zh = "WebSocket设置助手"
+description = "快速配置WebSocket实时通信"
+description_zh = "WebSocket设置助手，快速配置实时通信"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 55
+
+[skill.capabilities]
+server_setup = true
+client_generation = true
+heartbeat = true
+reconnection = true
+
+[skill.frameworks]
+ws = "原生WebSocket"
+socket_io = "Socket.IO"
+primus = "统一封装"
+
+[skill.triggers]
+keywords = [
+    "WebSocket",
+    "实时通信",
+    "websocket",
+    "长连接"
+]

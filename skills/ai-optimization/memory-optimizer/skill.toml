@@ -1,0 +1,33 @@
+[skill]
+id = "memory-optimizer"
+name = "Memory Efficiency Optimizer"
+name_zh = "内存效率优化器"
+description = "通过智能管理对话历史提升长期对话质量"
+description_zh = "内存效率优化器，智能压缩对话历史，维护上下文连贯性"
+version = "1.0.0"
+author = "AIOptimizationAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 88
+
+[skill.capabilities]
+history_compression = true
+intent_preservation = true
+decision_tracking = true
+summary_generation = true
+
+[skill.strategies]
+preserve_first = 2
+preserve_last = 3
+preserve_decisions = true
+preserve_constraints = true
+
+[skill.triggers]
+keywords = [
+    "优化记忆",
+    "历史压缩",
+    "上下文整理",
+    "记忆管理",
+    "对话优化"
+]

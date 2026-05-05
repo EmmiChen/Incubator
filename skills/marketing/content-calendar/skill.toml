@@ -1,0 +1,40 @@
+name = "content-calendar"
+description = "内容日历 - 规划排期内容营销，支持多渠道、多类型内容管理"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["marketing", "内容营销", "内容日历", "排期", "规划"]
+location = "d:/AIProject/skills/marketing/content-calendar"
+
+[inputs]
+- name = "month"
+  type = "string"
+  required = true
+  description = "目标月份 YYYY-MM"
+
+- name = "channels"
+  type = "array"
+  required = true
+  description = "发布渠道列表"
+
+- name = "content_themes"
+  type = "array"
+  required = false
+  description = "月度主题"
+
+- name = "team_capacity"
+  type = "object"
+  required = false
+  description = "团队产能"
+
+[outputs]
+- name = "content_calendar"
+  type = "markdown"
+  description = "内容日历"
+
+- name = "content_themes"
+  type = "markdown"
+  description = "主题规划"
+
+- name = "resource_plan"
+  type = "markdown"
+  description = "资源规划"

@@ -1,0 +1,32 @@
+[skill]
+id = "rate-limiter-implementation"
+name = "Rate Limiter Implementation"
+name_zh = "限流器实现"
+description = "提供多种限流算法和存储后端"
+description_zh = "限流器实现，提供多种限流算法和存储后端"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+fixed_window = true
+sliding_window = true
+token_bucket = true
+leaky_bucket = true
+
+[skill.algorithms]
+fixed = "固定窗口"
+sliding = "滑动窗口"
+token_bucket = "令牌桶"
+leaky_bucket = "漏桶"
+
+[skill.triggers]
+keywords = [
+    "限流",
+    "rate limit",
+    "流量控制",
+    "API限制"
+]

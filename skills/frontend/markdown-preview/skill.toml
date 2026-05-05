@@ -1,0 +1,23 @@
+[skill]
+id = "markdown-preview"
+name = "Markdown Preview"
+name_zh = "Markdown 预览组件"
+description = "用于实时预览 Markdown 渲染效果，支持 GFM 语法、数学公式、流程图等"
+description_zh = "Markdown 预览组件，支持 GFM、代码高亮、数学公式和流程图"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["markdown", "preview", "render", "gfm", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+gfm_support = true
+code_highlight = true
+math_formula = true
+flowchart = true
+toc_navigation = true
+
+[skill.triggers]
+keywords = ["markdown", "预览", "preview", "md", "渲染"]

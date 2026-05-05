@@ -1,0 +1,23 @@
+[skill]
+id = "agent-registry"
+name = "Agent Registry"
+name_zh = "Agent 注册中心"
+description = "用于自动扫描和注册所有可用 Agents，维护 Agent 元信息"
+description_zh = "Agent 注册中心，自动扫描、健康检查、负载均衡和动态注册"
+version = "1.0.0"
+author = "PMAgent"
+tags = ["agent", "registry", "discovery", "health", "pm"]
+
+[skill.execution]
+auto_execute = false
+priority = 95
+
+[skill.capabilities]
+auto_scan = true
+metadata_management = true
+health_check = true
+load_balance = true
+dynamic_register = true
+
+[skill.triggers]
+keywords = ["Agent 注册", "agent registry", "Agent 发现", "Agent 管理"]

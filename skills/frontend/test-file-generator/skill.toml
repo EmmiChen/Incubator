@@ -1,0 +1,49 @@
+[skill]
+id = "test-file-generator"
+name = "Test File Generator"
+name_zh = "测试文件生成"
+description = "专业的单元测试和集成测试文件生成工具，支持 Jest、Vitest、React Testing Library、Vue Test Utils、Playwright，自动生成测试用例、Mock 配置和覆盖率报告"
+description_zh = "用于生成前端测试文件，支持 Jest、Vitest、React Testing Library 等测试框架，自动生成组件测试、Hook 测试、API Mock 等测试用例"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["test", "jest", "vitest", "testing-library", "playwright", "frontend"]
+location = "d:/AIProject/skills/frontend/test-file-generator/"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+react_testing = true
+vue_testing = true
+jest = true
+vitest = true
+react_testing_library = true
+vue_test_utils = true
+playwright = true
+cypress = true
+msw = true
+mock_generation = true
+coverage_report = true
+
+[skill.triggers]
+keywords = ["test", "testing", "jest", "vitest", "测试", "单元测试", "e2e", "playwright"]
+
+[skill.options]
+frameworks = ["react", "vue", "vanilla"]
+test_frameworks = ["jest", "vitest", "mocha"]
+test_types = ["unit", "integration", "e2e", "snapshot"]
+
+[skill.examples]
+example1_name = "React 组件测试"
+example1_command = "/test-file-generator --framework react --test-framework jest --file src/components/Button.tsx --type unit"
+
+example2_name = "Vue Hook 测试"
+example2_command = "/test-file-generator --framework vue --test-framework vitest --file src/composables/useCounter.ts --type unit"
+
+example3_name = "E2E 测试"
+example3_command = "/test-file-generator --framework react --test-framework playwright --file login.spec.ts --type e2e"
+
+[skill.references]
+best_practices = "references/testing-patterns.md"
+mocks = "references/mock-patterns.md"

@@ -1,0 +1,48 @@
+[skill]
+id = "i18n-setup-helper"
+name = "i18n Setup Helper"
+name_zh = "国际化设置"
+description = "完整的国际化解决方案，支持 React Intl、Vue I18n、react-i18next 等主流库，自动配置语言包、动态切换、复数处理、日期/货币格式化等国际化功能"
+description_zh = "用于初始化前端国际化，支持 react-i18next、vue-i18n 等库，自动配置多语言切换、复数规则、日期数字格式化等完整的 i18n 解决方案"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["i18n", "internationalization", "i18next", "react-intl", "translation", "frontend"]
+location = "d:/AIProject/skills/frontend/i18n-setup-helper/"
+
+[skill.execution]
+auto_execute = false
+priority = 45
+
+[skill.capabilities]
+react_support = true
+vue_support = true
+i18next = true
+react_intl = true
+vue_i18n = true
+intl_api = true
+language_detection = true
+dynamic_switching = true
+plural_processing = true
+date_formatting = true
+number_formatting = true
+lazy_loading = true
+ssr_support = true
+
+[skill.triggers]
+keywords = ["i18n", "internationalization", "翻译", "locale", "language", "多语言", "react-intl"]
+
+[skill.options]
+frameworks = ["react", "vue", "vanilla", "next", "nuxt"]
+libraries = ["i18next", "react-intl", "vue-i18n", "intl"]
+locales = ["en", "zh", "ja", "ko", "es", "fr", "de", "ar"]
+
+[skill.examples]
+example1_name = "React i18next"
+example1_command = "/i18n-setup-helper --framework react --library i18next --locales en,zh,ja --with-plural"
+
+example2_name = "Vue I18n"
+example2_command = "/i18n-setup-helper --framework vue --library vue-i18n --locales en,zh --with-datetime"
+
+[skill.references]
+best_practices = "references/i18n-patterns.md"
+plurals = "references/plural-rules.md"

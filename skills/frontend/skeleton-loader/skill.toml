@@ -1,0 +1,23 @@
+[skill]
+id = "skeleton-loader"
+name = "Skeleton Loader"
+name_zh = "骨架屏组件"
+description = "用于在内容加载时显示占位骨架，提供更好的加载体验"
+description_zh = "骨架屏组件，支持多种骨架类型、动画效果和主题适配"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["skeleton", "loader", "loading", "placeholder", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+skeleton_animation = true
+component_skeleton = true
+paragraph_skeleton = true
+custom_skeleton = true
+theme_adapt = true
+
+[skill.triggers]
+keywords = ["骨架屏", "skeleton", "loading", "placeholder", "骨架"]

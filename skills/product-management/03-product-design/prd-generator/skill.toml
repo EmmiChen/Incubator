@@ -1,0 +1,18 @@
+[skill]
+id = "prd-generator"
+name = "PRD Generator"
+name_zh = "PRD 文档生成器"
+description = "生成结构完整的产品需求文档"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+prd_generation = true
+user_story_writing = true
+
+[skill.triggers]
+keywords = ["PRD", "产品需求", "需求文档", "MRD"]

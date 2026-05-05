@@ -1,0 +1,35 @@
+name = "performance-tester"
+description = "性能测试器 - 设计负载/压力/稳定性测试，识别性能瓶颈"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["qa", "测试", "性能测试", "压力测试", "JMeter"]
+location = "d:/AIProject/skills/testing/performance-tester"
+
+[inputs]
+- name = "test_scenarios"
+  type = "array"
+  required = true
+  description = "测试场景列表"
+
+- name = "expected_load"
+  type = "object"
+  required = true
+  description = "预期负载指标"
+
+- name = "sla_requirements"
+  type = "object"
+  required = false
+  description = "SLA 要求"
+
+[outputs]
+- name = "test_design"
+  type = "markdown"
+  description = "测试设计方案"
+
+- name = "jmx_template"
+  type = "xml"
+  description = "JMeter 脚本模板"
+
+- name = "report_template"
+  type = "markdown"
+  description = "性能报告模板"

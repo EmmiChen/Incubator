@@ -1,0 +1,18 @@
+[skill]
+id = "funnel-analyzer"
+name = "Funnel Analyzer"
+name_zh = "漏斗分析生成器"
+description = "定义和分析转化漏斗"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+funnel_definition = true
+conversion_analysis = true
+
+[skill.triggers]
+keywords = ["漏斗", "funnel", "转化率", "流失分析"]

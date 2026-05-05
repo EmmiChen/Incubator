@@ -1,0 +1,32 @@
+[skill]
+id = "vector-db-setup"
+name = "Vector DB Setup"
+name_zh = "向量数据库设置"
+description = "配置和管理向量数据库"
+description_zh = "向量数据库设置，支持多种向量存储"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 65
+
+[skill.capabilities]
+db_setup = true
+index_management = true
+similarity_search = true
+data_persistence = true
+
+[skill.providers]
+qdrant = "开源向量数据库"
+pinecone = "云端向量服务"
+weaviate = "开源向量搜索引擎"
+chroma = "轻量级向量库"
+
+[skill.triggers]
+keywords = [
+    "向量数据库",
+    "vector db",
+    "相似度搜索",
+    "向量存储"
+]

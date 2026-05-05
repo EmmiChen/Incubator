@@ -1,0 +1,47 @@
+[skill]
+id = "form-generator"
+name = "Form Generator"
+name_zh = "表单生成器"
+description = "专业的表单生成工具，支持 React Hook Form、React Final Form、Vue VeeValidate 等主流表单库，自动生成表单结构、验证规则、错误提示和提交处理逻辑"
+description_zh = "用于快速生成表单，支持 React Hook Form、VeeValidate 等表单库，自动生成字段定义、Zod/Yup 验证规则、错误处理和提交逻辑"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["form", "validation", "react-hook-form", "veevalidate", "input", "frontend"]
+location = "d:/AIProject/skills/frontend/form-generator/"
+
+[skill.execution]
+auto_execute = false
+priority = 55
+
+[skill.capabilities]
+react_support = true
+vue_support = true
+vanilla_support = true
+react_hook_form = true
+final_form = true
+vee_validate = true
+zod_validation = true
+yup_validation = true
+field_types = true
+array_fields = true
+nested_fields = true
+conditional_fields = true
+
+[skill.triggers]
+keywords = ["form", "表单", "input", "validation", "react-hook-form", "veevalidate", "验证"]
+
+[skill.options]
+frameworks = ["react", "vue", "vanilla"]
+libraries = ["react-hook-form", "final-form", "veevalidate"]
+ui_libraries = ["tailwind", "chakra", "antd", "mui"]
+
+[skill.examples]
+example1_name = "React Hook Form"
+example1_command = "/form-generator --framework react --library react-hook-form --form-name login --ui-library tailwind"
+
+example2_name = "Vue VeeValidate"
+example2_command = "/form-generator --framework vue --library veevalidate --form-name contact"
+
+[skill.references]
+validation_rules = "references/validation-rules.md"
+patterns = "references/form-patterns.md"

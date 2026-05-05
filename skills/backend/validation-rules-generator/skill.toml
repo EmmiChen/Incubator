@@ -1,0 +1,34 @@
+[skill]
+id = "validation-rules-generator"
+name = "Validation Rules Generator"
+name_zh = "验证规则生成"
+description = "Generate comprehensive validation rules for API inputs with multiple validators and internationalization"
+description_zh = "生成API输入验证规则，支持多种验证器和国际化错误消息"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+zod_schemas = "Zod schema generation"
+joi_schemas = "Joi schema generation"
+express_middleware = "Express validation middleware"
+string_validation = "String format validations"
+number_validation = "Number range validations"
+array_validation = "Array and nested validation"
+date_validation = "Date and time validations"
+custom_validators = "Custom validation functions"
+i18n_messages = "Internationalized error messages"
+
+[skill.triggers]
+keywords = [
+  "validation",
+  "验证",
+  "validator",
+  "zod",
+  "joi",
+  "validate",
+  "schema"
+]

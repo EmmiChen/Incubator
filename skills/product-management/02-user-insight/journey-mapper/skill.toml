@@ -1,0 +1,18 @@
+[skill]
+id = "journey-mapper"
+name = "Journey Mapper"
+name_zh = "用户旅程地图生成器"
+description = "绘制用户完整旅程，识别触点/情感/痛点/机会"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+journey_mapping = true
+touchpoint_analysis = true
+
+[skill.triggers]
+keywords = ["用户旅程", "journey", "触点", "用户流程"]

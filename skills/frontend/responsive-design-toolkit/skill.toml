@@ -1,0 +1,43 @@
+[skill]
+id = "responsive-design-toolkit"
+name = "Responsive Design Toolkit"
+name_zh = "响应式设计工具包"
+description = "全面的响应式设计解决方案，提供断点系统、媒体查询助手、容器查询、网格系统、自动布局算法，帮助开发者快速构建适配多端设备的前端界面"
+description_zh = "用于构建响应式前端界面，提供预定义断点、媒体查询 hooks、容器查询支持、Flexbox/Grid 布局工具，自动适配移动端、平板、桌面等设备"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["responsive", "css", "grid", "flexbox", "media-query", "frontend"]
+location = "d:/AIProject/skills/frontend/responsive-design-toolkit/"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+breakpoint_system = true
+media_queries = true
+container_queries = true
+grid_system = true
+flexbox_layout = true
+react_hooks = true
+vue_composables = true
+tailwind_support = true
+vanilla_support = true
+
+[skill.triggers]
+keywords = ["responsive", "responsive", "media", "breakpoint", "grid", "flexbox", "响应式", "断点"]
+
+[skill.options]
+frameworks = ["react", "vue", "vanilla"]
+presets = ["bootstrap", "tailwind", "material", "custom"]
+
+[skill.examples]
+example1_name = "React 响应式 Hooks"
+example1_command = "/responsive-design-toolkit --framework react --preset tailwind --with-hooks"
+
+example2_name = "Vue 组合式函数"
+example2_command = "/responsive-design-toolkit --framework vue --with-grid"
+
+[skill.references]
+patterns = "references/layout-patterns.md"
+css_grid_guide = "references/css-grid.md"

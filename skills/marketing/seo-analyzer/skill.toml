@@ -1,0 +1,23 @@
+[skill]
+id = "seo-analyzer"
+name = "SEO Analyzer"
+name_zh = "SEO 分析工具"
+description = "用于分析网页的 SEO 优化情况，提供改进建议，帮助提升搜索引擎排名"
+description_zh = "SEO 分析工具，页面分析、关键词分析、竞品对比和优化建议"
+version = "1.0.0"
+author = "MarketingAgent"
+tags = ["seo", "search", "optimization", "marketing", "analytics"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+page_analysis = true
+keyword_analysis = true
+competitor_compare = true
+suggestion = true
+report_export = true
+
+[skill.triggers]
+keywords = ["SEO", "搜索引擎优化", "SEO 分析", "排名优化"]

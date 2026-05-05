@@ -1,0 +1,23 @@
+[skill]
+id = "message-queue-handler"
+name = "Message Queue Handler"
+name_zh = "消息队列处理器"
+description = "用于创建消息队列的消费者和生产者，支持 RabbitMQ、Kafka、Redis"
+description_zh = "消息队列处理器，支持多队列类型、消息发布消费、重试和死信队列"
+version = "1.0.0"
+author = "BackendAgent"
+tags = ["queue", "mq", "rabbitmq", "kafka", "backend"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+multi_type = true
+publish = true
+consume = true
+retry = true
+dead_letter = true
+
+[skill.triggers]
+keywords = ["消息队列", "message queue", "rabbitmq", "kafka", "mq"]

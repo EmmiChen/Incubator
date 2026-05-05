@@ -1,0 +1,32 @@
+[skill]
+id = "api-versioning-helper"
+name = "API Versioning Helper"
+name_zh = "API版本管理"
+description = "Complete API versioning solution supporting path, header, query, and media-type based versioning strategies"
+description_zh = "完整的API版本管理解决方案，支持路径、Header、查询参数和媒体类型版本策略"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 60
+
+[skill.capabilities]
+path_versioning = "URL path based versioning (e.g., /api/v1/)"
+header_versioning = "Custom header based versioning"
+query_versioning = "Query parameter versioning"
+media_type_versioning = "Accept header content negotiation"
+deprecation_management = "Version deprecation with sunset headers"
+version_middleware = "Express middleware for version routing"
+versioned_routes = "Separate route handlers per version"
+migration_guides = "Automated migration guide links"
+
+[skill.triggers]
+keywords = [
+  "api versioning",
+  "版本管理",
+  "api版本",
+  "versioning",
+  "rest api version",
+  "deprecation"
+]

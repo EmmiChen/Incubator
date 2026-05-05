@@ -1,0 +1,23 @@
+[skill]
+id = "prompt-injection-detector"
+name = "Prompt Injection Detector"
+name_zh = "提示词注入检测器"
+description = "用于检测和防御 LLM 应用中的提示词注入攻击"
+description_zh = "提示词注入检测器，识别注入模式、评估风险、提供防御建议"
+version = "1.0.0"
+author = "AIMLAgent"
+tags = ["prompt", "injection", "security", "llm", "ai"]
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+injection_detection = true
+pattern_matching = true
+output_filtering = true
+risk_assessment = true
+defense_suggestion = true
+
+[skill.triggers]
+keywords = ["提示词注入", "prompt injection", "安全检测", "llm安全"]

@@ -1,0 +1,23 @@
+[skill]
+id = "task-dispatcher"
+name = "Task Dispatcher"
+name_zh = "任务派发器"
+description = "用于将复杂任务智能分解并派发到合适的 Agent，支持并行执行和依赖管理"
+description_zh = "任务派发器，智能分解、Agent 路由、并行执行和结果汇总"
+version = "1.0.0"
+author = "PMAgent"
+tags = ["task", "dispatcher", "agent", "parallel", "pm"]
+
+[skill.execution]
+auto_execute = false
+priority = 95
+
+[skill.capabilities]
+task_decompose = true
+agent_routing = true
+parallel_execution = true
+dependency_management = true
+result_aggregate = true
+
+[skill.triggers]
+keywords = ["任务派发", "task dispatcher", "任务分解", "派发任务"]

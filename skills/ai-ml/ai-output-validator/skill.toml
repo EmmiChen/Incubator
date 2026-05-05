@@ -1,0 +1,42 @@
+[skill]
+id = "ai-output-validator"
+name = "AI Output Validator"
+name_zh = "AI输出验证器"
+description = "验证 AI 模型输出质量的工具，支持多维度评估和自定义规则"
+description_zh = "提供事实准确性、格式合规性、毒性检测等验证能力，确保 AI 输出安全可靠"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+factual_check = "事实准确性核查"
+format_validation = "格式合规性验证"
+toxicity_detection = "毒性内容检测"
+hallucination_check = "幻觉检测"
+consistency_check = "输出一致性检查"
+custom_rules = "自定义验证规则"
+batch_validation = "批量验证"
+report_generation = "验证报告生成"
+
+[skill.triggers]
+keywords = [
+    "validator", "验证", "validation", "quality check",
+    "fact check", "准确性", "毒性检测", "格式检查"
+]
+
+[skill.ai_specific]
+model = "gpt-4"
+temperature = 0.0
+validation_llm = "gpt-4"
+
+[skill.config]
+supported_rules = [
+    "factual_accuracy", "format_compliance", "toxicity",
+    "hallucination", "consistency", "relevance"
+]
+default_threshold = 0.7
+enable_explanation = true
+cache_results = true

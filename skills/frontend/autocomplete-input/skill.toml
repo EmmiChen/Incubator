@@ -1,0 +1,23 @@
+[skill]
+id = "autocomplete-input"
+name = "Autocomplete Input"
+name_zh = "自动完成输入框"
+description = "在用户输入时提供建议选项，支持本地数据和远程 API"
+description_zh = "自动完成输入框，支持实时建议、模糊匹配、远程搜索和高亮显示"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["autocomplete", "suggestion", "search", "input", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+realtime_suggestion = true
+fuzzy_matching = true
+remote_search = true
+highlight_match = true
+keyboard_navigation = true
+
+[skill.triggers]
+keywords = ["自动完成", "autocomplete", "搜索建议", "suggestion", "输入联想"]

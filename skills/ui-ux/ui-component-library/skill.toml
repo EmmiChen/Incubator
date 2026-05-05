@@ -1,0 +1,31 @@
+name = "ui-component-library"
+description = "UI 组件库 - 提供常用 UI 组件模板和规范，加速界面开发"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["ui", "component", "library", "组件库", "模板"]
+location = "d:/AIProject/skills/ui-ux/ui-component-library"
+
+[inputs]
+- name = "component_type"
+  type = "string"
+  required = true
+  description = "组件类型：basic / display / feedback / navigation / form"
+
+- name = "framework"
+  type = "string"
+  required = false
+  default = "html"
+  description = "目标框架：html / react / vue / angular"
+
+[outputs]
+- name = "component_spec"
+  type = "markdown"
+  description = "组件规格文档"
+
+- name = "component_code"
+  type = "code"
+  description = "组件代码"
+
+- name = "usage_example"
+  type = "markdown"
+  description = "使用示例"

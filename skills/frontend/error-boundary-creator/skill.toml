@@ -1,0 +1,25 @@
+[skill]
+id = "error-boundary-creator"
+name = "Error Boundary Creator"
+name_zh = "错误边界创建"
+description = "专业的 React 错误边界组件生成工具，支持组件错误捕获、降级 UI、日志上报、错误恢复、重试机制，帮助构建健壮的前端应用"
+description_zh = "用于创建 React 错误边界组件，支持捕获渲染错误、自定义降级 UI、错误日志上报、自动重试等错误处理功能"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["error", "boundary", "react", "error-handling", "fallback", "frontend"]
+location = "d:/AIProject/skills/frontend/error-boundary-creator/"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+error_capture = true
+fallback_ui = true
+error_logging = true
+retry_mechanism = true
+nested_boundaries = true
+typescript_support = true
+nextjs_support = true
+sentry_integration = true
+</syntax>

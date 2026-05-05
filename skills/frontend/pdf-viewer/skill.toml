@@ -1,0 +1,23 @@
+[skill]
+id = "pdf-viewer"
+name = "PDF Viewer"
+name_zh = "PDF 查看器"
+description = "用于在网页中展示 PDF 文档，支持翻页、缩放、搜索、全文下载等功能"
+description_zh = "PDF 查看器，支持分页浏览、缩放控制、全文搜索和下载打印"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["pdf", "viewer", "document", "viewer", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+page_navigation = true
+zoom_control = true
+text_search = true
+page_jump = true
+download_print = true
+
+[skill.triggers]
+keywords = ["PDF 查看器", "pdf viewer", "PDF", "文档", "pdf"]

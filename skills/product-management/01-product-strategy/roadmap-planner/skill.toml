@@ -1,0 +1,31 @@
+[skill]
+id = "roadmap-planner"
+name = "Product Roadmap Planner"
+name_zh = "产品路线图规划器"
+description = "制定产品短期/中期/长期发展规划"
+description_zh = "产品路线图规划器，Now/Next/Later框架"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+now_next_later = true
+theme_grouping = true
+goal_mapping = true
+resource_planning = true
+
+[skill.output]
+format = "markdown"
+includes_template = true
+
+[skill.triggers]
+keywords = [
+    "产品路线图",
+    "roadmap",
+    "产品规划",
+    "季度规划",
+    "年度规划"
+]

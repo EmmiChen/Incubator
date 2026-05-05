@@ -1,0 +1,37 @@
+[skill]
+id = "refactor-suggestion-engine"
+name = "Refactor Suggestion Engine"
+name_zh = "重构建议引擎"
+description = "Intelligent code refactoring advisor that identifies code smells, anti-patterns, and suggests improvements with prioritized recommendations"
+description_zh = "智能代码重构顾问，识别代码异味、反模式并提供优先级建议的改进方案"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["refactoring", "code-smell", "anti-pattern", "clean-code", "maintainability"]
+location = "d:/AIProject/skills/productivity/refactor-suggestion-engine/"
+
+[skill.capabilities]
+smell_detection = true
+anti_pattern_identification = true
+complexity_analysis = true
+duplication_detection = true
+dependency_analysis = true
+prioritized_suggestions = true
+risk_assessment = true
+
+[skill.code_smells]
+long_method = true
+large_class = true
+duplicate_code = true
+dead_code = true
+god_class = true
+feature_envy = true
+data_clumps = true
+primitive_obsession = true
+switch_statements = true
+parallel_inheritance = true
+
+[skill.output]
+format = "markdown"
+include_risk_level = true
+include_effort_estimate = true
+include_before_after = true

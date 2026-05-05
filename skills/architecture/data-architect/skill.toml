@@ -1,0 +1,37 @@
+[skill]
+id = "data-architect"
+name = "Data Architect"
+name_zh = "数据架构师"
+description = "专业的数据架构设计与治理技能，覆盖从建模到数据资产的完整生命周期，涵盖数据建模、数据管道、数据治理和数据质量"
+description_zh = "用于数据架构设计，包括数据建模方法、ETL 数据管道设计、数据治理框架和数据质量保障体系"
+version = "1.0.0"
+author = "AI Team"
+tags = ["data", "data-modeling", "etl", "data-lake", "data-warehouse", "data-governance", "data-quality"]
+location = "d:/AIProject/skills/architecture/data-architect/"
+
+[skill.capabilities]
+data_modeling = true
+etl_design = true
+stream_processing = true
+data_governance = true
+data_quality = true
+data_lake_design = true
+metadata_management = true
+
+[skill.modeling]
+dimensional = true
+normalization = true
+data-vault = false
+
+[skill.tools]
+etl = ["Airflow", "Dagster", "Kettle", "DataX"]
+streaming = ["Flink", "Spark Streaming", "Kafka Streams"]
+warehouse = ["Snowflake", "BigQuery", "Redshift", "ClickHouse"]
+lakes = ["Delta Lake", "Iceberg", "Hudi"]
+
+[skill.references]
+modeling_methods = "references/modeling-methods.md"
+etl_patterns = "references/etl-patterns.md"
+streaming_architectures = "references/streaming-architectures.md"
+governance_framework = "references/governance-framework.md"
+data_quality_checks = "references/data-quality-checks.md"

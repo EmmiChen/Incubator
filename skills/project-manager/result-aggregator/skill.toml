@@ -1,0 +1,35 @@
+name = "result-aggregator"
+description = "结果聚合器 - 收集和汇总来自各 Agents 的执行结果，提供统一的输出格式和状态报告"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["aggregator", "result", "pm", "callback", "summary"]
+location = "d:/AIProject/skills/project-manager/result-aggregator"
+skill_type = "aggregation"
+
+[aggregation_config]
+# 聚合模式
+mode = "collect-all"  # 等待全部完成 / collect-first / collect-any
+
+# 超时配置
+wait_timeout = 600  # 等待全部完成的超时时间
+partial_result = true  # 超时时返回已收集的结果
+
+[storage]
+# 结果存储
+enable_cache = true
+cache_ttl = 86400  # 24 小时
+store_artifacts = true
+artifacts_path = "d:/AIProject/execution-logs/artifacts"
+
+[report]
+# 报告生成
+format = "json"
+include_logs = true
+include_artifacts = true
+include_metrics = true
+
+[callbacks]
+# 注册回调端点
+endpoints = [
+  "pm-agent"
+]

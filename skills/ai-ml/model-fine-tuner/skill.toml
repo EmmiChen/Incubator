@@ -1,0 +1,23 @@
+[skill]
+id = "model-fine-tuner"
+name = "Model Fine Tuner"
+name_zh = "模型微调助手"
+description = "用于帮助用户完成大语言模型的微调流程，从数据准备到模型训练"
+description_zh = "模型微调助手，支持数据准备、LoRA 微调、训练监控和模型评估"
+version = "1.0.0"
+author = "AIMLAgent"
+tags = ["fine-tune", "lora", "training", "model", "ai"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+data_preparation = true
+training_config = true
+lora_support = true
+training_monitor = true
+model_evaluation = true
+
+[skill.triggers]
+keywords = ["模型微调", "fine tune", "lora", "训练", "ai"]

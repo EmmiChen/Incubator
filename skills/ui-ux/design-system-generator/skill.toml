@@ -1,0 +1,23 @@
+[skill]
+id = "design-system-generator"
+name = "Design System Generator"
+name_zh = "设计系统生成器"
+description = "用于创建完整的设计系统，包括设计令牌、组件库、文档站点的一站式解决方案"
+description_zh = "设计系统生成器，设计令牌、组件生成、样式生成和文档站点"
+version = "1.0.0"
+author = "UIXAgent"
+tags = ["design-system", "tokens", "component", "ui", "ux"]
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+design_tokens = true
+component_generation = true
+style_generation = true
+doc_site = true
+multi_framework = true
+
+[skill.triggers]
+keywords = ["设计系统", "design system", "设计令牌", "组件库", "tokens"]

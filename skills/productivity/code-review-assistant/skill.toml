@@ -1,0 +1,35 @@
+[skill]
+id = "code-review-assistant"
+name = "Code Review Assistant"
+name_zh = "代码审查助手"
+description = "Professional code review assistant that analyzes code quality, identifies potential bugs, security issues, and provides actionable improvement suggestions"
+description_zh = "专业的代码审查助手，分析代码质量、识别潜在bug、安全问题并提供可执行的改进建议"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["code-review", "quality", "security", "bug-detection", "best-practices"]
+location = "d:/AIProject/skills/productivity/code-review-assistant/"
+
+[skill.capabilities]
+syntax_analysis = true
+security_scan = true
+bug_detection = true
+performance_hints = true
+style_check = true
+best_practices = true
+readability_score = true
+complexity_analysis = true
+
+[skill.review_areas]
+security = true
+performance = true
+maintainability = true
+testability = true
+readability = true
+
+[skill.languages]
+supported = ["javascript", "typescript", "python", "java", "go", "rust", "csharp"]
+
+[skill.output]
+format = "markdown"
+include_line_numbers = true
+severity_levels = ["critical", "high", "medium", "low", "info"]

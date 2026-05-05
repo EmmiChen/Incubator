@@ -1,0 +1,40 @@
+name = "test-plan-creator"
+description = "测试计划制定器 - 制定测试范围、策略、资源规划和风险评估"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["qa", "测试", "测试计划", "策略", "规划"]
+location = "d:/AIProject/skills/testing/test-plan-creator"
+
+[inputs]
+- name = "project_info"
+  type = "object"
+  required = true
+  description = "项目信息"
+
+- name = "scope"
+  type = "object"
+  required = true
+  description = "测试范围定义"
+
+- name = "timeline"
+  type = "object"
+  required = true
+  description = "时间安排"
+
+- name = "team_size"
+  type = "number"
+  required = true
+  description = "测试团队人数"
+
+[outputs]
+- name = "test_plan"
+  type = "markdown"
+  description = "完整测试计划"
+
+- name = "resource_plan"
+  type = "markdown"
+  description = "资源规划"
+
+- name = "risk_assessment"
+  type = "markdown"
+  description = "风险评估"

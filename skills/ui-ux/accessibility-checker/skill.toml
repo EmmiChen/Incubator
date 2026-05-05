@@ -1,0 +1,31 @@
+name = "accessibility-checker"
+description = "可访问性检查器 - 检查 UI 界面是否符合 WCAG 标准，支持特殊用户群体"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["ui", "ux", "accessibility", "wcag", "无障碍"]
+location = "d:/AIProject/skills/ui-ux/accessibility-checker"
+
+[inputs]
+- name = "ui_description"
+  type = "string"
+  required = true
+  description = "界面描述或代码"
+
+- name = "standard"
+  type = "string"
+  required = false
+  default = "WCAG 2.1 AA"
+  description = "检查标准：WCAG 2.0 A / WCAG 2.0 AA / WCAG 2.1 AA"
+
+[outputs]
+- name = "checklist"
+  type = "markdown"
+  description = "检查清单"
+
+- name = "issues"
+  type = "array"
+  description = "发现的问题列表"
+
+- name = "report"
+  type = "markdown"
+  description = "完整审计报告"

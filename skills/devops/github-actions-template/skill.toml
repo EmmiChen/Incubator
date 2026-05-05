@@ -1,0 +1,25 @@
+[skill]
+id = "github-actions-template"
+name = "GitHub Actions Template"
+name_zh = "GitHub Actions模板"
+description = "Generate CI/CD pipelines using GitHub Actions for automated testing and deployment"
+description_zh = "使用GitHub Actions生成CI/CD流水线，实现自动化测试和部署"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+ci_pipeline = true
+cd_pipeline = true
+multi_matrix = true
+docker_integration = true
+deployment_targets = ["aws", "gcp", "azure", "kubernetes", "heroku"]
+
+[skill.triggers]
+keywords = [
+    "github actions", "ci cd", "pipeline", "github workflow",
+    "自动化部署", "持续集成", "持续部署", "CI/CD"
+]

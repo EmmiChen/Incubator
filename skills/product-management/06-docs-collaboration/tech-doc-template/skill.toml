@@ -1,0 +1,17 @@
+[skill]
+id = "tech-doc-template"
+name = "Tech Doc Template"
+name_zh = "技术方案文档模板"
+description = "生成标准化技术设计文档"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+template_generation = true
+
+[skill.triggers]
+keywords = ["技术文档", "技术方案", "设计文档"]

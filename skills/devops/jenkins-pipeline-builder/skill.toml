@@ -1,0 +1,23 @@
+[skill]
+id = "jenkins-pipeline-builder"
+name = "Jenkins Pipeline Builder"
+name_zh = "Jenkins Pipeline 构建器"
+description = "用于创建和管理 Jenkins CI/CD Pipeline，支持声明式和脚本式 Pipeline"
+description_zh = "Jenkins Pipeline 构建器，生成声明式 Pipeline、阶段模板和通知配置"
+version = "1.0.0"
+author = "DevOpsAgent"
+tags = ["jenkins", "ci", "cd", "pipeline", "devops"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+pipeline_generation = true
+stage_template = true
+parallel_execution = true
+artifact_management = true
+notification = true
+
+[skill.triggers]
+keywords = ["Jenkins", "Pipeline", "CI/CD", "构建", "自动化"]

@@ -1,0 +1,32 @@
+[skill]
+id = "function-calling-designer"
+name = "Function Calling Designer"
+name_zh = "函数调用设计器"
+description = "设计和优化LLM函数调用"
+description_zh = "函数调用设计器，设计和优化LLM函数调用"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 65
+
+[skill.capabilities]
+function_spec = true
+parameter_design = true
+result_handling = true
+error_recovery = true
+
+[skill.principles]
+clear_description = "参数描述要明确"
+type_safety = "使用正确的类型"
+required_marking = "必填参数要声明"
+enum_constraints = "有限选项用枚举"
+
+[skill.triggers]
+keywords = [
+    "function calling",
+    "函数调用",
+    "tool design",
+    "OpenAI function"
+]

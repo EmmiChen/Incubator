@@ -1,0 +1,32 @@
+[skill]
+id = "rest-api-generator"
+name = "REST API Generator"
+name_zh = "REST API生成器"
+description = "Generate standard RESTful API endpoints with controllers, services, and routes"
+description_zh = "生成标准 RESTful API，包含控制器、服务和路由"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+generate_routes = "Generate Express/Koa/Fastify routes"
+generate_controllers = "Create controller classes with CRUD methods"
+generate_services = "Build service layer for business logic"
+add_pagination = "Add pagination support to list endpoints"
+add_filtering = "Implement filtering and search capabilities"
+generate_schemas = "Create validation schemas for request bodies"
+generate_docs = "Generate OpenAPI/Swagger documentation"
+
+[skill.triggers]
+keywords = [
+  "rest api",
+  "api生成",
+  "restful",
+  "endpoint",
+  "路由生成",
+  "crud api",
+  "api endpoints"
+]

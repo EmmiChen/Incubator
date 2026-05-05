@@ -1,0 +1,34 @@
+[skill]
+id = "market-analyzer"
+name = "Market Analyzer"
+name_zh = "市场分析报告生成器"
+description = "系统化分析市场环境，识别商业机会与潜在风险"
+description_zh = "市场分析报告生成器，PEST分析+市场规模估算"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+pest_analysis = true
+market_sizing = true
+trend_identification = true
+opportunity_detection = true
+
+[skill.output]
+format = "markdown"
+includes_template = true
+
+[skill.triggers]
+keywords = [
+    "市场分析",
+    "市场规模",
+    "TAM",
+    "SAM",
+    "SOM",
+    "市场机会",
+    "market analysis",
+    "市场调研"
+]

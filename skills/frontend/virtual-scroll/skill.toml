@@ -1,0 +1,27 @@
+[skill]
+id = "virtual-scroll"
+name = "Virtual Scroll"
+name_zh = "虚拟滚动列表"
+description = "用于渲染大量数据的列表，通过只渲染可视区域内的元素，大幅提升性能"
+description_zh = "虚拟滚动列表，支持百万级数据流畅滚动、动态高度、无限滚动"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["virtual", "scroll", "list", "performance", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+windowed_rendering = true
+dynamic_height = true
+infinite_scroll = true
+smooth_scrolling = true
+cache_buffer = true
+
+[skill.triggers]
+keywords = ["虚拟滚动", "virtual scroll", "长列表", "large list", "性能优化"]
+
+[skill.options]
+height_types = ["fixed", "dynamic", "estimated"]
+scroll_modes = ["smooth", "auto", "instant"]

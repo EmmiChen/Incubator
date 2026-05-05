@@ -1,0 +1,50 @@
+[skill]
+id = "state-management-setup"
+name = "State Management Setup"
+name_zh = "状态管理初始化"
+description = "快速搭建前端状态管理架构，支持 React Context、Zustand、Redux Toolkit、Vue Pinia、Jotai 等主流方案，自动生成 store 结构、actions、reducers 和测试配置"
+description_zh = "用于初始化前端状态管理，支持 Zustand、Redux Toolkit、Pinia、Jotai 等多种方案，自动生成 store 模板、中间件配置和持久化设置"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["state", "redux", "zustand", "pinia", "jotai", "context", "frontend"]
+location = "d:/AIProject/skills/frontend/state-management-setup/"
+
+[skill.execution]
+auto_execute = false
+priority = 45
+
+[skill.capabilities]
+react_support = true
+vue_support = true
+solid_support = true
+zustand = true
+redux_toolkit = true
+pinia = true
+jotai = true
+context_api = true
+typescript = true
+persistence = true
+devtools = true
+middleware = true
+test_scaffold = true
+
+[skill.triggers]
+keywords = ["state", "redux", "zustand", "store", "pinia", "jotai", "状态管理", "初始化"]
+
+[skill.options]
+frameworks = ["react", "vue", "solid"]
+solutions = ["context", "zustand", "redux", "pinia", "jotai"]
+
+[skill.examples]
+example1_name = "Zustand Store"
+example1_command = "/state-management-setup --framework react --solution zustand --store-name user --with-persist"
+
+example2_name = "Redux Toolkit"
+example2_command = "/state-management-setup --framework react --solution redux --store-name cart --with-logger"
+
+example3_name = "Pinia Store"
+example3_command = "/state-management-setup --framework vue --solution pinia --store-name settings"
+
+[skill.references]
+patterns = "references/state-patterns.md"
+migration = "references/migration-guide.md"

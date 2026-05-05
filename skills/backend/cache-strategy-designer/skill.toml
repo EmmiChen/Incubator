@@ -1,0 +1,33 @@
+[skill]
+id = "cache-strategy-designer"
+name = "Cache Strategy Designer"
+name_zh = "缓存策略设计"
+description = "Complete caching solution with multiple patterns, invalidation strategies, and distributed cache support"
+description_zh = "完整的缓存解决方案，支持多种模式、失效策略和分布式缓存"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+cache_aside = "Cache-aside pattern implementation"
+write_through = "Write-through caching"
+write_behind = "Write-behind (write-back) caching"
+multi_level = "Multi-level cache (L1/L2)"
+invalidation = "Cache invalidation strategies"
+redis_cache = "Redis-based distributed cache"
+memory_cache = "In-memory L1 cache"
+ttl_management = "TTL and expiration management"
+
+[skill.triggers]
+keywords = [
+  "cache",
+  "缓存",
+  "redis",
+  "memcached",
+  "caching",
+  "invalidation",
+  "ttl"
+]

@@ -1,0 +1,36 @@
+name = "prototype-designer"
+description = "原型设计助手 - 创建中高保真原型，支持交互设计、页面流程、状态定义"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["ui", "ux", "prototype", "原型", "交互设计"]
+location = "d:/AIProject/skills/ui-ux/prototype-designer"
+
+[inputs]
+- name = "pages"
+  type = "array"
+  required = true
+  description = "页面列表"
+
+- name = "interactions"
+  type = "array"
+  required = true
+  description = "交互定义"
+
+- name = "fidelity"
+  type = "string"
+  required = false
+  default = "medium"
+  description = "保真度：low / medium / high"
+
+[outputs]
+- name = "prototype_spec"
+  type = "markdown"
+  description = "原型规格文档"
+
+- name = "interaction_flow"
+  type = "json"
+  description = "交互流程定义"
+
+- name = "state_matrix"
+  type = "json"
+  description = "状态矩阵"

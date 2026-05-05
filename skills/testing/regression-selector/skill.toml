@@ -1,0 +1,39 @@
+name = "regression-selector"
+description = "回归测试选择器 - 智能选择回归范围，基于变更和风险最大化覆盖"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["qa", "测试", "回归测试", "智能选择", "风险分析"]
+location = "d:/AIProject/skills/testing/regression-selector"
+
+[inputs]
+- name = "change_info"
+  type = "object"
+  required = true
+  description = "变更信息：模块、类型、范围"
+
+- name = "available_time"
+  type = "number"
+  required = true
+  description = "可用测试时间（小时）"
+
+- name = "test_case_pool"
+  type = "array"
+  required = true
+  description = "候选测试用例池"
+
+[outputs]
+- name = "selected_tests"
+  type = "array"
+  description = "选中的测试用例"
+
+- name = "excluded_tests"
+  type = "array"
+  description = "排除的测试用例及原因"
+
+- name = "risk_analysis"
+  type = "markdown"
+  description = "风险分析报告"
+
+- name = "time_estimate"
+  type = "object"
+  description = "时间估算"

@@ -1,0 +1,31 @@
+[skill]
+id = "embedding-generator"
+name = "Embedding Generator"
+name_zh = "向量化生成器"
+description = "将文本转换为向量表示"
+description_zh = "向量化生成器，将文本转换为向量表示"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 65
+
+[skill.capabilities]
+text_embedding = true
+batch_processing = true
+multi_model = true
+dimension_optimization = true
+
+[skill.models]
+openai_ada = { name = "text-embedding-ada-002", dimension = 1536 }
+openai_small = { name = "text-embedding-3-small", dimension = 1536 }
+openai_large = { name = "text-embedding-3-large", dimension = 3072 }
+
+[skill.triggers]
+keywords = [
+    "embedding",
+    "向量化",
+    "文本嵌入",
+    "vector"
+]

@@ -1,0 +1,54 @@
+name = "devops-agent"
+description = "DevOps Agent - 整合 CI/CD、容器化、监控等全流程能力，提供一站式运维服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["devops", "运维", "agent", "ci/cd", "kubernetes", "docker"]
+location = "d:/AIProject/skills/devops/devops-agent"
+agent = true
+role = "运维工程师"
+managed_by = "pm-agent"
+
+[integrated_skills]
+- name = "cicd-pipeline-builder"
+  path = "d:/AIProject/skills/devops/cicd-pipeline-builder"
+- name = "containerization-expert"
+  path = "d:/AIProject/skills/devops/containerization-expert"
+- name = "k8s-deployer"
+  path = "d:/AIProject/skills/devops/k8s-deployer"
+- name = "monitoring-setup"
+  path = "d:/AIProject/skills/devops/monitoring-setup"
+- name = "security-scanner"
+  path = "d:/AIProject/skills/devops/security-scanner"
+- name = "iac-generator"
+  path = "d:/AIProject/skills/devops/iac-generator"
+
+[capabilities]
+- "CI/CD 流水线设计"
+- "容器化与镜像优化"
+- "Kubernetes 部署"
+- "监控告警配置"
+- "安全扫描"
+- "基础设施即代码"
+
+[use_cases]
+- "CI/CD 流程搭建"
+- "Docker 镜像优化"
+- "K8s 部署配置"
+- "监控系统搭建"
+- "安全合规扫描"
+
+[routing_keywords]
+- "devops"
+- "部署"
+- "ci"
+- "cd"
+- "docker"
+- "kubernetes"
+- "k8s"
+- "监控"
+- "自动化"
+
+[collaboration]
+protocol = "synchronous"
+timeout = 600
+callback = "result-aggregator"

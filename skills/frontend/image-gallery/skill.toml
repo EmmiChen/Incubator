@@ -1,0 +1,23 @@
+[skill]
+id = "image-gallery"
+name = "Image Gallery"
+name_zh = "图片画廊组件"
+description = "用于展示图片集合，支持网格布局、轮播展示、灯箱放大等功能"
+description_zh = "图片画廊组件，支持网格布局、轮播展示、灯箱放大和手势滑动"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["gallery", "image", "carousel", "lightbox", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+grid_layout = true
+carousel = true
+lightbox = true
+lazy_load = true
+gesture_support = true
+
+[skill.triggers]
+keywords = ["图片画廊", "image gallery", "相册", "gallery", "图片展示"]

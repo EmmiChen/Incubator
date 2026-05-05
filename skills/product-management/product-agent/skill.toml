@@ -1,0 +1,103 @@
+name = "product-agent"
+description = "产品 Agent - 整合产品战略、用户洞察、产品设计、数据驱动等全流程能力，提供一站式产品服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["product", "产品", "agent", "产品经理", "PRD", "用户研究"]
+location = "d:/AIProject/skills/product-management/product-agent"
+agent = true
+role = "产品经理"
+managed_by = "pm-agent"
+
+[integrated_skills]
+# 产品战略
+- name = "market-analyzer"
+  path = "d:/AIProject/skills/product-management/01-product-strategy/market-analyzer"
+- name = "competitor-analyzer"
+  path = "d:/AIProject/skills/product-management/01-product-strategy/competitor-analyzer"
+- name = "roadmap-planner"
+  path = "d:/AIProject/skills/product-management/01-product-strategy/roadmap-planner"
+- name = "requirement-pool"
+  path = "d:/AIProject/skills/product-management/01-product-strategy/requirement-pool"
+- name = "prioritization-tool"
+  path = "d:/AIProject/skills/product-management/01-product-strategy/prioritization-tool"
+# 用户洞察
+- name = "user-persona-builder"
+  path = "d:/AIProject/skills/product-management/02-user-insight/user-persona-builder"
+- name = "journey-mapper"
+  path = "d:/AIProject/skills/product-management/02-user-insight/journey-mapper"
+- name = "research-analyzer"
+  path = "d:/AIProject/skills/product-management/02-user-insight/research-analyzer"
+- name = "feedback-cluster"
+  path = "d:/AIProject/skills/product-management/02-user-insight/feedback-cluster"
+# 产品设计
+- name = "prd-generator"
+  path = "d:/AIProject/skills/product-management/03-product-design/prd-generator"
+- name = "spec-generator"
+  path = "d:/AIProject/skills/product-management/03-product-design/spec-generator"
+- name = "ia-designer"
+  path = "d:/AIProject/skills/product-management/03-product-design/ia-designer"
+- name = "ux-spec-generator"
+  path = "d:/AIProject/skills/product-management/03-product-design/ux-spec-generator"
+# 数据驱动
+- name = "kpi-definer"
+  path = "d:/AIProject/skills/product-management/05-data-driven/kpi-definer"
+- name = "event-tracker"
+  path = "d:/AIProject/skills/product-management/05-data-driven/event-tracker"
+- name = "funnel-analyzer"
+  path = "d:/AIProject/skills/product-management/05-data-driven/funnel-analyzer"
+- name = "ab-test-designer"
+  path = "d:/AIProject/skills/product-management/05-data-driven/ab-test-designer"
+# 文档协作
+- name = "prd-template"
+  path = "d:/AIProject/skills/product-management/06-docs-collaboration/prd-template"
+- name = "tech-doc-template"
+  path = "d:/AIProject/skills/product-management/06-docs-collaboration/tech-doc-template"
+- name = "meeting-minutes"
+  path = "d:/AIProject/skills/product-management/06-docs-collaboration/meeting-minutes"
+- name = "changelog-manager"
+  path = "d:/AIProject/skills/product-management/06-docs-collaboration/changelog-manager"
+# 项目执行
+- name = "sprint-planner"
+  path = "d:/AIProject/skills/product-management/04-project-execution/sprint-planner"
+- name = "wbs-generator"
+  path = "d:/AIProject/skills/product-management/04-project-execution/wbs-generator"
+- name = "milestone-tracker"
+  path = "d:/AIProject/skills/product-management/04-project-execution/milestone-tracker"
+- name = "risk-register"
+  path = "d:/AIProject/skills/product-management/04-project-execution/risk-register"
+
+[capabilities]
+- "产品战略规划"
+- "市场与竞品分析"
+- "用户研究与洞察"
+- "需求管理与优先级"
+- "PRD 与规格文档撰写"
+- "数据指标设计"
+- "项目执行管理"
+- "产品路线图规划"
+
+[use_cases]
+- "新产品的市场分析"
+- "竞品调研与对比"
+- "用户画像与旅程地图"
+- "PRD 文档撰写"
+- "Sprint 规划与跟踪"
+- "A/B 测试设计"
+- "数据指标体系搭建"
+
+[routing_keywords]
+- "产品"
+- "需求"
+- "PRD"
+- "用户"
+- "竞品"
+- "市场"
+- "路线图"
+- "Sprint"
+- "指标"
+- "A/B"
+
+[collaboration]
+protocol = "synchronous"
+timeout = 600
+callback = "result-aggregator"

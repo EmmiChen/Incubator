@@ -1,0 +1,42 @@
+[skill]
+id = "performance-analyzer"
+name = "Performance Analyzer"
+name_zh = "性能分析器"
+description = "全面的前端性能分析工具，提供性能指标采集、Core Web Vitals 监控、Lighthouse 集成、性能报告生成、React Profiler 等功能，帮助识别和解决性能瓶颈"
+description_zh = "用于分析前端性能，支持 Core Web Vitals (LCP/FID/CLS) 监控、Lighthouse 性能审计、React Profiler、内存分析等完整的性能优化工具集"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["performance", "web-vitals", "lighthouse", "profiler", "optimization", "frontend"]
+location = "d:/AIProject/skills/frontend/performance-analyzer/"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+core_web_vitals = true
+lighthouse = true
+react_profiler = true
+memory_analysis = true
+network_monitoring = true
+performance_metrics = true
+report_generation = true
+alert_system = true
+
+[skill.triggers]
+keywords = ["performance", "performance", "lighthouse", "web-vitals", "profiler", "性能", "优化", "LCP", "CLS"]
+
+[skill.options]
+frameworks = ["react", "vue", "vanilla"]
+metrics = ["lcp", "fid", "cls", "fcp", "ttfb", "inp"]
+
+[skill.examples]
+example1_name = "React 性能监控"
+example1_command = "/performance-analyzer --framework react --metrics lcp,fid,cls --with-report"
+
+example2_name = "Vue 性能监控"
+example2_command = "/performance-analyzer --framework vue --metrics lcp,cls --with-alert"
+
+[skill.references]
+metrics_guide = "references/metrics-guide.md"
+optimization = "references/optimization-tips.md"

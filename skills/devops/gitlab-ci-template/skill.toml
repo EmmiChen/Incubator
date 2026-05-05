@@ -1,0 +1,25 @@
+[skill]
+id = "gitlab-ci-template"
+name = "GitLab CI Template"
+name_zh = "GitLab CI模板"
+description = "Generate GitLab CI/CD pipelines for automated testing and deployment"
+description_zh = "为GitLab生成CI/CD流水线，实现自动化测试和部署"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+multi_stage_pipeline = true
+docker_integration = true
+kubernetes_deploy = true
+artifact_management = true
+environment_config = true
+
+[skill.triggers]
+keywords = [
+    "gitlab ci", "gitlab pipeline", ".gitlab-ci.yml",
+    "GitLab持续集成", "GitLab流水线"
+]

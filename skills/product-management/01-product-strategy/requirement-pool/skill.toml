@@ -1,0 +1,20 @@
+[skill]
+id = "requirement-pool"
+name = "Requirement Pool Manager"
+name_zh = "需求池管理系统"
+description = "集中管理来自各渠道的需求，保持需求可追溯"
+description_zh = "需求池管理系统"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+requirement_collection = true
+requirement_categorization = true
+status_tracking = true
+
+[skill.triggers]
+keywords = ["需求池", "需求管理", "需求收集"]

@@ -1,0 +1,26 @@
+[skill]
+id = "kubernetes-deployment"
+name = "Kubernetes Deployment"
+name_zh = "K8s部署配置"
+description = "Generate Kubernetes manifests for deploying applications to K8s clusters"
+description_zh = "生成Kubernetes清单文件，用于部署应用到K8s集群"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+deployment_generator = true
+service_generator = true
+hpa_generator = true
+ingress_config = true
+configmap_secrets = true
+statefulset_support = true
+
+[skill.triggers]
+keywords = [
+    "kubernetes", "k8s", "deployment", "pod", "service",
+    "K8s", "集群部署", "容器编排", "Kubernetes"
+]

@@ -1,0 +1,19 @@
+[skill]
+id = "ab-test-designer"
+name = "A/B Test Designer"
+name_zh = "A/B 测试设计方案"
+description = "设计科学的 A/B 测试方案"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+hypothesis_design = true
+sample_calculation = true
+statistical_analysis = true
+
+[skill.triggers]
+keywords = ["A/B测试", "AB test", "实验设计", "对照测试"]

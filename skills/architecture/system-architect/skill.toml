@@ -1,0 +1,45 @@
+[skill]
+id = "system-architect"
+name = "System Architect"
+name_zh = "系统架构师"
+description = "专业的系统架构设计与分析技能，提供端到端的架构咨询服务，涵盖 C4 模型绘制、ADR 管理、安全性分析、可扩展性设计和权衡分析"
+description_zh = "用于协助软件系统架构设计，涵盖架构模式选择、技术栈决策、C4模型图绘制、ADR记录创建、安全性分析和可扩展性设计"
+version = "1.0.0"
+author = "AI Team"
+tags = ["system-architecture", "c4-model", "adr", "microservices", "cloud-native", "security", "scalability"]
+location = "d:/AIProject/skills/architecture/system-architect/"
+
+[skill.capabilities]
+c4_model_generation = true
+context_diagram = true
+container_diagram = true
+component_diagram = true
+adr_management = true
+security_analysis = true
+stride_threat_modeling = true
+owasp_checklist = true
+scalability_design = true
+tradeoff_analysis = true
+
+[skill.output]
+diagram_format = "mermaid"
+adr_format = "markdown"
+report_format = "markdown"
+
+[skill.c4_levels]
+level_1_context = true
+level_2_container = true
+level_3_component = true
+level_4_code = false
+
+[skill.security_frameworks]
+stride = true
+owasp_top10 = true
+nist = false
+
+[skill.references]
+c4_templates = "references/c4-templates.md"
+adr_template = "references/adr-template.md"
+security_checklist = "references/security-checklist.md"
+scalability_patterns = "references/scalability-patterns.md"
+tradeoff_matrix = "references/tradeoff-matrix.md"

@@ -1,0 +1,32 @@
+[skill]
+id = "error-handling-pattern"
+name = "Error Handling Pattern"
+name_zh = "错误处理模式"
+description = "Complete error handling system with custom error classes, middleware, and standardized error responses"
+description_zh = "完整的错误处理系统，包含自定义错误类、中间件和标准化的错误响应"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+custom_errors = "Custom error class hierarchy"
+error_middleware = "Express error handling middleware"
+async_handler = "Async route handler wrapper"
+error_logging = "Structured error logging"
+error_responses = "Standardized error response format"
+sentry_integration = "Sentry error tracking integration"
+domain_errors = "Domain-specific error types"
+error_recovery = "Error recovery and fallback strategies"
+
+[skill.triggers]
+keywords = [
+  "error handling",
+  "错误处理",
+  "error handler",
+  "exception",
+  "middleware",
+  "try-catch"
+]

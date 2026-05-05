@@ -1,0 +1,40 @@
+[skill]
+id = "specification-generator"
+name = "Specification Document Generator"
+name_zh = "规格说明书生成器"
+description = "根据需求自动生成技术规格文档"
+description_zh = "规格说明书生成器，根据需求自动生成技术规格文档"
+version = "1.0.0"
+author = "ProductivityAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+requirement_extraction = true
+spec_generation = true
+template_support = true
+multi_format_export = true
+
+[skill.templates]
+technical_spec = "技术规格说明书"
+api_spec = "API规格文档"
+data_dictionary = "数据字典"
+user_manual = "用户手册"
+test_plan = "测试计划"
+
+[skill.output_formats]
+markdown = "Markdown"
+html = "HTML"
+pdf = "PDF"
+docx = "Word文档"
+
+[skill.triggers]
+keywords = [
+    "规格说明书",
+    "技术文档",
+    "需求文档",
+    "规格生成",
+    "文档自动化"
+]

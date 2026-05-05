@@ -1,0 +1,36 @@
+name = "automation-framework"
+description = "自动化测试框架 - 框架选型、脚本开发、CI/CD 集成"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["qa", "测试", "自动化", "框架", "Playwright", "Appium"]
+location = "d:/AIProject/skills/testing/automation-framework"
+
+[inputs]
+- name = "test_type"
+  type = "string"
+  required = true
+  description = "测试类型：web / mobile / api / unit"
+
+- name = "language"
+  type = "string"
+  required = false
+  default = "python"
+  description = "编程语言：python / java / javascript"
+
+- name = "framework"
+  type = "string"
+  required = false
+  description = "指定框架"
+
+[outputs]
+- name = "framework_design"
+  type = "markdown"
+  description = "框架设计文档"
+
+- name = "code_templates"
+  type = "object"
+  description = "代码模板"
+
+- name = "ci_cd_config"
+  type = "yaml"
+  description = "CI/CD 配置"

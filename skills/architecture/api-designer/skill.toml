@@ -1,0 +1,23 @@
+[skill]
+id = "api-designer"
+name = "API Designer"
+name_zh = "API 接口设计器"
+description = "用于设计和规范 RESTful API 接口，提供接口设计、文档生成、Mock 数据等能力"
+description_zh = "API 设计器，接口设计、OpenAPI 规范、Mock 服务和文档站点"
+version = "1.0.0"
+author = "ArchitectureAgent"
+tags = ["api", "design", "openapi", "rest", "architecture"]
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+api_design = true
+spec_generation = true
+mock_server = true
+doc_site = true
+versioning = true
+
+[skill.triggers]
+keywords = ["API 设计", "api designer", "接口设计", "REST API"]

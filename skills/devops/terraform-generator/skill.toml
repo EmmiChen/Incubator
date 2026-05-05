@@ -1,0 +1,23 @@
+[skill]
+id = "terraform-generator"
+name = "Terraform Generator"
+name_zh = "Terraform 配置生成器"
+description = "用于自动生成 Terraform 配置文件，支持常见云资源的标准化模板生成"
+description_zh = "Terraform 配置生成器，支持多云平台、资源模板和模块化配置"
+version = "1.0.0"
+author = "DevOpsAgent"
+tags = ["terraform", "iac", "aws", "azure", "devops"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+cloud_support = true
+resource_template = true
+module_generation = true
+state_management = true
+variable_handling = true
+
+[skill.triggers]
+keywords = ["Terraform", "IaC", "基础设施代码", "云配置"]

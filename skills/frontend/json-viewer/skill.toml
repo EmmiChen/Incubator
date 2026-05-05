@@ -1,0 +1,23 @@
+[skill]
+id = "json-viewer"
+name = "JSON Viewer"
+name_zh = "JSON 数据查看器"
+description = "用于美化展示 JSON 数据，支持树形视图、原始视图、路径导航等功能"
+description_zh = "JSON 数据查看器，支持树形视图、搜索定位、路径复制和类型标注"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["json", "viewer", "tree", "data", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 65
+
+[skill.capabilities]
+tree_view = true
+raw_view = true
+path_copy = true
+search_highlight = true
+type_annotation = true
+
+[skill.triggers]
+keywords = ["JSON 查看器", "json viewer", "JSON", "数据展示", "json"]

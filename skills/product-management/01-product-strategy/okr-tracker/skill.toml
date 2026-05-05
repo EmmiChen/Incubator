@@ -1,0 +1,23 @@
+[skill]
+id = "okr-tracker"
+name = "OKR Tracker"
+name_zh = "OKR 目标跟踪器"
+description = "用于创建和管理 OKR（目标与关键结果），跟踪目标进度并提供可视化报告"
+description_zh = "OKR 跟踪器，目标创建、进度跟踪、评分系统和报告生成"
+version = "1.0.0"
+author = "ProductAgent"
+tags = ["okr", "objective", "tracker", "product", "pm"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+objective_creation = true
+progress_tracking = true
+scoring_system = true
+history_record = true
+report_generation = true
+
+[skill.triggers]
+keywords = ["OKR", "目标管理", "目标跟踪", "OKR tracker"]

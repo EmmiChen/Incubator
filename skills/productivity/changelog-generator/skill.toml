@@ -1,0 +1,23 @@
+[skill]
+id = "changelog-generator"
+name = "Changelog Generator"
+name_zh = "更新日志生成器"
+description = "用于根据 Git 提交记录自动生成规范的更新日志，支持 Conventional Commits 规范"
+description_zh = "更新日志生成器，Git 集成、规范解析、分组展示和多格式输出"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["changelog", "git", "conventional", "release", "productivity"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+git_integration = true
+convention_parse = true
+grouping = true
+versioning = true
+multi_output = true
+
+[skill.triggers]
+keywords = ["更新日志", "changelog", "release notes", "Git", "版本说明"]

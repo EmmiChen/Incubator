@@ -1,0 +1,27 @@
+[skill]
+id = "drag-drop-helper"
+name = "Drag Drop Helper"
+name_zh = "拖拽功能辅助"
+description = "用于实现元素的拖拽排序、列表重排、文件上传等多种拖拽场景"
+description_zh = "拖拽功能辅助，支持列表排序、跨容器拖拽、文件上传"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["drag", "drop", "sortable", "upload", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+list_sorting = true
+cross_container = true
+file_upload = true
+placeholder_preview = true
+touch_support = true
+
+[skill.triggers]
+keywords = ["拖拽", "drag", "drop", "排序", "sortable", "上传", "upload"]
+
+[skill.options]
+drag_types = ["sortable", "cross-container", "file-drop"]
+touch_actions = ["auto", "none"]

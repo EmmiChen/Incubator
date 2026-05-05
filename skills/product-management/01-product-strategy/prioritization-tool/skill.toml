@@ -1,0 +1,21 @@
+[skill]
+id = "prioritization-tool"
+name = "Prioritization Tool"
+name_zh = "优先级排序工具"
+description = "RICE/Kano/MoSCoW/ICE 多种优先级排序方法"
+description_zh = "优先级排序工具"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+rice_scoring = true
+kano_model = true
+moscow_priority = true
+ice_scoring = true
+
+[skill.triggers]
+keywords = ["优先级", "RICE", "Kano", "MoSCoW", "排序"]

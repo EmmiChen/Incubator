@@ -1,0 +1,23 @@
+[skill]
+id = "embedding-indexer"
+name = "Embedding Indexer"
+name_zh = "向量索引构建器"
+description = "用于构建高效的向量索引，支持文本、图片等多种嵌入向量的索引和检索"
+description_zh = "向量索引构建器，支持多种嵌入模型、多种索引类型和相似度搜索"
+version = "1.0.0"
+author = "AIMLAgent"
+tags = ["embedding", "vector", "index", "search", "ai"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+multi_model_support = true
+index_building = true
+batch_processing = true
+incremental_update = true
+similarity_search = true
+
+[skill.triggers]
+keywords = ["向量索引", "embedding indexer", "向量搜索", "相似度搜索"]

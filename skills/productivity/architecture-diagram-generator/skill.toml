@@ -1,0 +1,38 @@
+[skill]
+id = "architecture-diagram-generator"
+name = "Architecture Diagram Generator"
+name_zh = "架构图生成器"
+description = "自动生成系统架构图和C4模型图"
+description_zh = "架构图生成器，自动生成系统架构图和C4模型图"
+version = "1.0.0"
+author = "ProductivityAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 55
+
+[skill.capabilities]
+c4_generation = true
+component_mapping = true
+deployment_diagram = true
+multi_format_export = true
+
+[skill.c4_levels]
+context = "系统上下文"
+container = "容器/应用"
+component = "组件"
+code = "代码细节"
+
+[skill.export_formats]
+svg = "矢量图"
+png = "位图"
+mermaid = "Mermaid源码"
+
+[skill.triggers]
+keywords = [
+    "架构图",
+    "C4模型",
+    "系统结构",
+    "组件图",
+    "部署图"
+]

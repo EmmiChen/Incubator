@@ -1,0 +1,18 @@
+[skill]
+id = "event-tracker"
+name = "Event Tracker"
+name_zh = "数据埋点设计器"
+description = "设计数据埋点方案"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+event_design = true
+property_definition = true
+
+[skill.triggers]
+keywords = ["埋点", "数据采集", "事件设计", "tracking"]

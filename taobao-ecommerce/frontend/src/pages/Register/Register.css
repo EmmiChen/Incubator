@@ -1,0 +1,77 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
+  padding: 40px 20px;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.register-card {
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.register-card .ant-card-body {
+  padding: 40px;
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.register-header h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 8px;
+}
+
+.register-header p {
+  color: #999;
+  margin: 0;
+}
+
+.register-form .ant-input-affix-wrapper {
+  border-radius: 8px;
+}
+
+.register-form .ant-input {
+  font-size: 15px;
+}
+
+.register-btn {
+  height: 48px;
+  border-radius: 8px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
+  border: none;
+}
+
+.register-btn:hover {
+  background: linear-gradient(135deg, #ff5252 0%, #ff7a3d 100%) !important;
+}
+
+.register-footer {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.register-footer span {
+  color: #999;
+}
+
+.register-footer a {
+  color: #ff6b6b;
+  margin-left: 8px;
+  font-weight: 500;
+}

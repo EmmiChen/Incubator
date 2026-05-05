@@ -1,0 +1,23 @@
+[skill]
+id = "distributed-lock"
+name = "Distributed Lock"
+name_zh = "分布式锁实现"
+description = "用于实现分布式环境下的互斥锁，支持 Redis、ZooKeeper、etcd 等多种实现"
+description_zh = "分布式锁实现，支持互斥锁、可重入、自动续期和红锁"
+version = "1.0.0"
+author = "BackendAgent"
+tags = ["lock", "distributed", "redis", "mutex", "backend"]
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+mutex = true
+reentrant = true
+auto_renew = true
+fair_lock = true
+red_lock = true
+
+[skill.triggers]
+keywords = ["分布式锁", "distributed lock", "redis lock", "互斥"]

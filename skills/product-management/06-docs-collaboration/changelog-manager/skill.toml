@@ -1,0 +1,18 @@
+[skill]
+id = "changelog-manager"
+name = "Changelog Manager"
+name_zh = "变更日志管理工具"
+description = "追踪产品变更，保持透明沟通"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+changelog_generation = true
+version_tracking = true
+
+[skill.triggers]
+keywords = ["变更日志", "changelog", "版本说明"]

@@ -1,0 +1,23 @@
+[[skill]]
+id = "database-architect"
+name = "Database Architect"
+name_zh = "数据库架构师"
+description = "用于设计和优化数据库架构，支持关系型数据库、NoSQL 数据库的选择和设计"
+description_zh = "数据库架构师，数据库选型、ER 图设计、表结构设计和索引优化"
+version = "1.0.0"
+author = "ArchitectureAgent"
+tags = ["database", "architecture", "schema", "er-diagram", "architecture"]
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+db_selection = true
+er_design = true
+table_design = true
+index_optimization = true
+sharding = true
+
+[skill.triggers]
+keywords = ["数据库设计", "database architect", "ER图", "表结构"]

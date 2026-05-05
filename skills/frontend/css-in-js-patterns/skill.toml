@@ -1,0 +1,43 @@
+[skill]
+id = "css-in-js-patterns"
+name = "CSS-in-JS Patterns"
+name_zh = "CSS-in-JS 模式库"
+description = "专业的 CSS-in-JS 解决方案，支持 Styled Components、Emotion、Goober、JSS 等库，提供主题系统、组件样式抽象、动画定义等完整的设计系统基础设施"
+description_zh = "用于构建 CSS-in-JS 样式系统，支持 Styled Components、Emotion 等库，提供主题配置、组件变体、动画定义、响应式样式等完整的样式工具集"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["css", "styled-components", "emotion", "css-in-js", "theme", "frontend"]
+location = "d:/AIProject/skills/frontend/css-in-js-patterns/"
+
+[skill.execution]
+auto_execute = false
+priority = 45
+
+[skill.capabilities]
+styled_components = true
+emotion = true
+goober = true
+jss = true
+theme_system = true
+variant_system = true
+animation_system = true
+responsive_styles = true
+css_prop = true
+
+[skill.triggers]
+keywords = ["css", "styled-components", "emotion", "css-in-js", "样式", "主题", "动画"]
+
+[skill.options]
+frameworks = ["react", "vue", "vanilla"]
+libraries = ["styled-components", "emotion", "goober", "jss"]
+
+[skill.examples]
+example1_name = "Styled Components"
+example1_command = "/css-in-js-patterns --framework react --library styled-components --with-theme --with-variant"
+
+example2_name = "Emotion"
+example2_command = "/css-in-js-patterns --framework react --library emotion --with-animation"
+
+[skill.references]
+patterns = "references/css-in-js-patterns.md"
+animations = "references/animations.md"

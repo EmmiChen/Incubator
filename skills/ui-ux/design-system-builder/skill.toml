@@ -1,0 +1,43 @@
+name = "design-system-builder"
+description = "设计系统构建器 - 帮助建立完整的 UI 设计规范体系，包含色彩、字体、间距、组件等"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["ui", "ux", "design-system", "规范", "设计"]
+location = "d:/AIProject/skills/ui-ux/design-system-builder"
+
+[inputs]
+- name = "product_type"
+  type = "string"
+  required = true
+  description = "产品类型：web / mobile / desktop"
+
+- name = "brand_colors"
+  type = "array"
+  required = false
+  description = "品牌色彩数组，格式 #RRGGBB"
+
+- name = "complexity"
+  type = "string"
+  required = false
+  default = "medium"
+  description = "复杂度：simple / medium / complex"
+
+[outputs]
+- name = "design_system_doc"
+  type = "markdown"
+  description = "完整的设计系统规范文档"
+
+- name = "css_variables"
+  type = "code"
+  description = "CSS 变量定义"
+
+- name = "component_specs"
+  type = "json"
+  description = "组件规格定义"
+
+[examples]
+- input = { product_type = "mobile", complexity = "medium" }
+  output = "完整的移动端设计系统规范"
+
+- input = { product_type = "web", complexity = "simple" }
+  output = "简洁的 Web 设计系统"

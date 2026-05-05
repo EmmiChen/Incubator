@@ -1,0 +1,18 @@
+[skill]
+id = "risk-register"
+name = "Risk Register"
+name_zh = "风险登记表生成器"
+description = "识别和管理项目风险"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+risk_identification = true
+risk_assessment = true
+
+[skill.triggers]
+keywords = ["风险", "risk", "风险管理", "风险评估"]

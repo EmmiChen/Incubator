@@ -1,0 +1,32 @@
+[skill]
+id = "crud-service-generator"
+name = "CRUD Service Generator"
+name_zh = "CRUD服务生成器"
+description = "Generate standard CRUD service layer with pagination, filtering, and soft delete support"
+description_zh = "生成标准CRUD服务层，支持分页、过滤和软删除"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+generate_crud = "Generate Create, Read, Update, Delete methods"
+add_pagination = "Add paginated list queries"
+add_filtering = "Implement query filters"
+add_sorting = "Add sort capabilities"
+soft_delete = "Support soft delete pattern"
+relations = "Handle model relations and joins"
+transactions = "Wrap operations in transactions"
+
+[skill.triggers]
+keywords = [
+  "crud",
+  "服务层",
+  "service",
+  "数据库",
+  "repository",
+  "增删改查",
+  "orm"
+]

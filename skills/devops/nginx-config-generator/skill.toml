@@ -1,0 +1,32 @@
+[skill]
+id = "nginx-config-generator"
+name = "Nginx Config Generator"
+name_zh = "Nginx配置生成器"
+description = "快速生成生产级Nginx配置"
+description_zh = "Nginx配置生成器，快速生成生产级Nginx配置"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 55
+
+[skill.capabilities]
+reverse_proxy = true
+load_balancer = true
+cache_config = true
+security_hardening = true
+
+[skill.templates]
+reverse_proxy = "反向代理"
+load_balancer = "负载均衡"
+static_server = "静态文件服务"
+api_gateway = "API网关"
+
+[skill.triggers]
+keywords = [
+    "Nginx",
+    "nginx",
+    "反向代理",
+    "负载均衡"
+]

@@ -1,0 +1,28 @@
+[skill]
+id = "animation-controller"
+name = "Animation Controller"
+name_zh = "动画控制器"
+description = "用于创建和管理 CSS/JS 动画，支持过渡动画、关键帧动画、FLIP 动画等多种动画模式"
+description_zh = "动画控制器，管理 CSS/JS 动画、过渡效果、手势驱动动画和动画序列编排"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["animation", "transition", "css", "javascript", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+transition_animation = true
+keyframe_animation = true
+flip_animation = true
+gesture_animation = true
+sequence_orchestration = true
+
+[skill.triggers]
+keywords = ["动画", "animation", "transition", "过渡", "keyframes", "flip", "手势"]
+
+[skill.options]
+animation_types = ["transition", "keyframe", "flip", "gesture"]
+easing_functions = ["ease", "ease-in", "ease-out", "ease-in-out", "linear", "cubic-bezier"]
+trigger_modes = ["auto", "hover", "click", "scroll", "gesture"]

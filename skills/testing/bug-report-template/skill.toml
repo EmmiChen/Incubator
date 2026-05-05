@@ -1,0 +1,26 @@
+name = "bug-report-template"
+description = "缺陷报告模板 - 规范缺陷描述格式，提高缺陷沟通效率"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["qa", "测试", "缺陷", "bug", "报告"]
+location = "d:/AIProject/skills/testing/bug-report-template"
+
+[inputs]
+- name = "bug_type"
+  type = "string"
+  required = false
+  description = "缺陷类型：functional / ui / performance / security / compatibility"
+
+- name = "severity"
+  type = "string"
+  required = false
+  description = "严重程度：p0 / p1 / p2 / p3 / p4"
+
+[outputs]
+- name = "bug_report"
+  type = "markdown"
+  description = "缺陷报告模板"
+
+- name = "severity_guide"
+  type = "markdown"
+  description = "严重程度定义指南"

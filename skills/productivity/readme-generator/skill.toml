@@ -1,0 +1,30 @@
+[skill]
+id = "readme-generator"
+name = "README Generator"
+name_zh = "README生成器"
+description = "Auto-generates comprehensive README documentation for projects, including installation, usage, configuration, and contribution guidelines"
+description_zh = "为项目自动生成全面的README文档，包括安装、使用、配置和贡献指南"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["documentation", "readme", "project-setup", "contributing", "badges"]
+location = "d:/AIProject/skills/productivity/readme-generator/"
+
+[skill.capabilities]
+structure_generation = true
+badges_generation = true
+toc_generation = true
+installation_guide = true
+usage_examples = true
+api_reference = true
+contributing_guide = true
+license_section = true
+
+[skill.sections]
+required = ["title", "description", "installation", "usage"]
+optional = ["badges", "toc", "configuration", "api", "contributing", "license", "changelog", "credits"]
+
+[skill.output]
+format = "markdown"
+include_buttons = true
+include_badges = true
+include_toc = true

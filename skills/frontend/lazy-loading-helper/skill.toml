@@ -1,0 +1,43 @@
+[skill]
+id = "lazy-loading-helper"
+name = "Lazy Loading Helper"
+name_zh = "懒加载辅助"
+description = "全面的懒加载解决方案，支持组件懒加载、图片懒加载、路由懒加载、数据预取、骨架屏等技术，帮助优化应用性能和首屏加载速度"
+description_zh = "用于实现前端性能优化，提供组件懒加载、图片懒加载、路由代码分割、数据预取、骨架屏等完整的懒加载技术方案"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["lazy", "loading", "performance", "code-splitting", "skeleton", "frontend"]
+location = "d:/AIProject/skills/frontend/lazy-loading-helper/"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+component_lazy_load = true
+route_lazy_load = true
+image_lazy_load = true
+data_prefetch = true
+skeleton_screens = true
+virtual_list = true
+intersection_observer = true
+code_splitting = true
+preload = true
+
+[skill.triggers]
+keywords = ["lazy", "loading", "性能优化", "code-splitting", "skeleton", "图片懒加载"]
+
+[skill.options]
+frameworks = ["react", "vue", "next", "nuxt"]
+types = ["component", "route", "image", "data", "list"]
+
+[skill.examples]
+example1_name = "React 组件懒加载"
+example1_command = "/lazy-loading-helper --framework react --type component --component HeavyChart"
+
+example2_name = "图片懒加载"
+example2_command = "/lazy-loading-helper --framework react --type image --placeholder"
+
+[skill.references]
+patterns = "references/lazy-patterns.md"
+performance = "references/performance-tips.md"

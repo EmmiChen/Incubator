@@ -1,0 +1,23 @@
+[skill]
+id = "progress-bar"
+name = "Progress Bar"
+name_zh = "进度条组件"
+description = "用于展示任务进度，支持线性进度、圆形进度、动态进度等功能"
+description_zh = "进度条组件，支持线性、圆形、仪表盘多种样式和动态动画"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["progress", "bar", "loading", "percent", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+line_progress = true
+circle_progress = true
+dashboard = true
+animation = true
+status_display = true
+
+[skill.triggers]
+keywords = ["进度条", "progress", "loading", "percent", "进度"]

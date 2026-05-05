@@ -1,0 +1,18 @@
+[skill]
+id = "user-persona-builder"
+name = "User Persona Builder"
+name_zh = "用户画像构建器"
+description = "基于用户研究构建代表性用户画像"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+persona_generation = true
+user_research_integration = true
+
+[skill.triggers]
+keywords = ["用户画像", "persona", "用户研究", "目标用户"]

@@ -1,0 +1,52 @@
+name = "backend-agent"
+description = "后端开发 Agent - 整合 API 设计、数据库建模、安全加固等全流程能力，提供一站式后端服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["backend", "后端", "agent", "api", "数据库", "安全"]
+location = "d:/AIProject/skills/backend/backend-agent"
+agent = true
+role = "后端开发工程师"
+managed_by = "pm-agent"
+
+[integrated_skills]
+- name = "api-designer"
+  path = "d:/AIProject/skills/backend/api-designer"
+- name = "database-modeler"
+  path = "d:/AIProject/skills/backend/database-modeler"
+- name = "security-hardener"
+  path = "d:/AIProject/skills/backend/security-hardener"
+- name = "performance-tuner"
+  path = "d:/AIProject/skills/backend/performance-tuner"
+- name = "mq-integrator"
+  path = "d:/AIProject/skills/backend/mq-integrator"
+- name = "api-testing"
+  path = "d:/AIProject/skills/backend/api-testing"
+
+[capabilities]
+- "RESTful API 设计"
+- "数据库建模与优化"
+- "安全审计与加固"
+- "性能调优"
+- "消息队列集成"
+- "后端测试覆盖"
+
+[use_cases]
+- "API 设计与实现"
+- "数据库设计与优化"
+- "安全漏洞修复"
+- "性能瓶颈分析"
+- "微服务架构设计"
+
+[routing_keywords]
+- "后端"
+- "API"
+- "数据库"
+- "服务端"
+- "接口"
+- "安全"
+- "性能"
+
+[collaboration]
+protocol = "synchronous"
+timeout = 300
+callback = "result-aggregator"

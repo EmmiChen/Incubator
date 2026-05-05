@@ -1,0 +1,40 @@
+[skill]
+id = "conversation-manager"
+name = "Conversation Manager"
+name_zh = "对话管理器"
+description = "管理多轮对话上下文的工具，支持记忆机制和上下文优化"
+description_zh = "提供会话状态管理、记忆存储、上下文窗口优化等功能，构建具有连续记忆的 AI 应用"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+message_history = "消息历史管理"
+context_window = "上下文窗口优化"
+state_management = "对话状态管理"
+long_term_memory = "长期记忆存储"
+conversation_summary = "对话摘要生成"
+memory_retrieval = "记忆检索"
+session_persistence = "会话持久化"
+
+[skill.triggers]
+keywords = [
+    "conversation", "对话", "context", "上下文", "记忆",
+    "memory", "history", "chat history", "多轮对话"
+]
+
+[skill.ai_specific]
+model = "gpt-4"
+temperature = 0.0
+summary_model = "gpt-3.5-turbo"
+
+[skill.config]
+default_mode = "hybrid"
+max_history = 20
+max_tokens = 16000
+summarize_after = 15
+enable_long_term_memory = true
+memory_importance_threshold = 0.7

@@ -1,0 +1,37 @@
+[skill]
+id = "llm-api-caller"
+name = "LLM API Caller"
+name_zh = "LLM API调用器"
+description = "标准化的大语言模型 API 调用工具，支持 OpenAI、Anthropic、Google 等多提供商"
+description_zh = "提供统一接口调用各种大语言模型 API，支持多提供商集成、错误处理和流式输出"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+call_llm = "调用各种 LLM 提供商的 API"
+multi_provider = "支持多提供商 (OpenAI, Anthropic, Google, Azure, Ollama)"
+stream_output = "支持流式输出"
+error_handling = "内置重试和错误处理机制"
+cost_tracking = "Token 使用量追踪"
+message_history = "支持多轮对话上下文管理"
+
+[skill.triggers]
+keywords = [
+    "llm", "openai", "anthropic", "gpt", "claude", "gemini",
+    "api调用", "大模型", "语言模型", "chatgpt", "ai接口"
+]
+
+[skill.ai_specific]
+model = "gpt-4"
+temperature = 0.7
+max_tokens = 4096
+
+[skill.config]
+default_provider = "openai"
+default_model = "gpt-4"
+timeout = 60
+max_retries = 3

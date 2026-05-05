@@ -1,0 +1,23 @@
+[skill]
+id = "select-dropdown"
+name = "Select Dropdown"
+name_zh = "下拉选择组件"
+description = "用于创建下拉选择框，支持单选、多选、搜索过滤、分组等高级功能"
+description_zh = "下拉选择组件，支持单选多选、搜索过滤、选项分组和远程数据"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["select", "dropdown", "picker", "form", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+single_select = true
+multi_select = true
+search_filter = true
+option_group = true
+remote_data = true
+
+[skill.triggers]
+keywords = ["下拉选择", "select", "dropdown", "选择框", "picker"]

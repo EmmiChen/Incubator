@@ -1,0 +1,23 @@
+[skill]
+id = "tree-view"
+name = "Tree View"
+name_zh = "树形视图组件"
+description = "用于展示层级结构数据，支持展开/收起、勾选、多选、异步加载等功能"
+description_zh = "树形视图组件，支持多种选择模式、拖拽排序和异步加载"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["tree", "view", "hierarchy", "nested", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+tree_display = true
+expand_collapse = true
+checkbox_select = true
+draggable = true
+async_load = true
+
+[skill.triggers]
+keywords = ["树形视图", "tree view", "tree", "层级", "组织结构"]

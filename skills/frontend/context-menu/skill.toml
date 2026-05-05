@@ -1,0 +1,23 @@
+[skill]
+id = "context-menu"
+name = "Context Menu"
+name_zh = "右键菜单组件"
+description = "用于创建自定义右键菜单，支持多级菜单、图标、分隔线、分组等功能"
+description_zh = "右键菜单组件，支持多级菜单、图标、分组和键盘操作"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["context-menu", "menu", "right-click", "dropdown", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+right_click_trigger = true
+multi_level = true
+icon_support = true
+grouping = true
+keyboard_support = true
+
+[skill.triggers]
+keywords = ["右键菜单", "context menu", "menu", "下拉菜单"]

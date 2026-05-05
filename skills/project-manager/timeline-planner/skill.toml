@@ -1,0 +1,40 @@
+name = "timeline-planner"
+description = "时间线规划器 - 制定项目时间线，支持关键路径分析、里程碑设置、依赖管理"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["pm", "项目管理", "时间线", "里程碑", "甘特图"]
+location = "d:/AIProject/skills/project-manager/timeline-planner"
+
+[inputs]
+- name = "project_name"
+  type = "string"
+  required = true
+  description = "项目名称"
+
+- name = "phases"
+  type = "array"
+  required = true
+  description = "项目阶段列表"
+
+- name = "milestones"
+  type = "array"
+  required = false
+  description = "关键里程碑"
+
+- name = "constraints"
+  type = "object"
+  required = false
+  description = "约束条件：预算、截止日期等"
+
+[outputs]
+- name = "gantt_chart"
+  type = "markdown"
+  description = "甘特图"
+
+- name = "critical_path"
+  type = "array"
+  description = "关键路径"
+
+- name = "milestone_list"
+  type = "array"
+  description = "里程碑清单"

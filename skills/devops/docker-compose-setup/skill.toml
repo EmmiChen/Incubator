@@ -1,0 +1,25 @@
+[skill]
+id = "docker-compose-setup"
+name = "Docker Compose Setup"
+name_zh = "Docker Compose设置"
+description = "Generate Docker Compose configurations for local development and production"
+description_zh = "为本地开发和生产环境生成Docker Compose配置"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+compose_v3_support = true
+multi_service_setup = true
+environment_specific = true
+volume_management = true
+network_config = true
+
+[skill.triggers]
+keywords = [
+    "docker-compose", "docker compose", "multi-container",
+    "本地开发环境", "容器编排", "微服务部署"
+]

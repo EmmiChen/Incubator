@@ -1,0 +1,23 @@
+[skill]
+id = "modal-dialog"
+name = "Modal Dialog"
+name_zh = "模态对话框"
+description = "用于创建需要用户交互的弹出窗口，支持确认框、警告框、表单弹窗"
+description_zh = "模态对话框，支持多种类型、遮罩层、焦点管理和动画效果"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["modal", "dialog", "popup", "confirm", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 90
+
+[skill.capabilities]
+confirm_type = true
+alert_type = true
+custom_type = true
+mask_layer = true
+animation = true
+
+[skill.triggers]
+keywords = ["模态框", "modal", "dialog", "弹窗", "popup", "confirm"]

@@ -1,0 +1,37 @@
+name = "qa-agent"
+description = "测试 Agent - 整合用例生成、自动化、缺陷管理等全流程能力，提供一站式测试服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["qa", "测试", "agent", "自动化", "性能测试"]
+location = "d:/AIProject/skills/testing/qa-agent"
+agent = true
+role = "QA 工程师"
+
+[integrated_skills]
+- name = "test-case-generator"
+  path = "d:/AIProject/skills/testing/test-case-generator"
+- name = "automation-framework"
+  path = "d:/AIProject/skills/testing/automation-framework"
+- name = "bug-report-template"
+  path = "d:/AIProject/skills/testing/bug-report-template"
+- name = "test-plan-creator"
+  path = "d:/AIProject/skills/testing/test-plan-creator"
+- name = "performance-tester"
+  path = "d:/AIProject/skills/testing/performance-tester"
+- name = "regression-selector"
+  path = "d:/AIProject/skills/testing/regression-selector"
+
+[capabilities]
+- "测试用例生成"
+- "自动化框架搭建"
+- "缺陷报告规范"
+- "测试计划制定"
+- "性能测试设计"
+- "回归测试优化"
+
+[use_cases]
+- "功能测试用例编写"
+- "自动化测试体系"
+- "性能测试规划"
+- "回归范围优化"
+- "测试计划制定"

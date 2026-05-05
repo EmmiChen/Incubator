@@ -1,0 +1,39 @@
+[skill]
+id = "cache-manager"
+name = "Caching Strategy Manager"
+name_zh = "缓存策略管理器"
+description = "实现智能缓存复用提升响应效率"
+description_zh = "缓存策略管理器，智能缓存复用提升响应效率"
+version = "1.0.0"
+author = "AIOptimizationAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+cache_read = true
+cache_write = true
+eviction_policy = true
+hit_analysis = true
+
+[skill.backends]
+memory = "内存缓存"
+redis = "Redis分布式缓存"
+localStorage = "浏览器本地存储"
+
+[skill.policies]
+lru = "最近最少使用"
+lfu = "最不经常使用"
+fifo = "先进先出"
+ttl = "时间过期"
+swr = "Stale-While-Revalidate"
+
+[skill.triggers]
+keywords = [
+    "缓存策略",
+    "结果复用",
+    "性能缓存",
+    "cache",
+    "缓存命中"
+]

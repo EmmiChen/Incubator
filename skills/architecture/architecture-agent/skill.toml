@@ -1,0 +1,51 @@
+name = "architecture-agent"
+description = "架构设计 Agent - 整合系统设计、技术选型、微服务等全流程能力，提供一站式架构咨询服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["architecture", "架构", "agent", "系统设计", "微服务"]
+location = "d:/AIProject/skills/architecture/architecture-agent"
+agent = true
+role = "架构师"
+managed_by = "pm-agent"
+
+[integrated_skills]
+- name = "system-designer"
+  path = "d:/AIProject/skills/architecture/system-designer"
+- name = "tech-selector"
+  path = "d:/AIProject/skills/architecture/tech-selector"
+- name = "pattern-applier"
+  path = "d:/AIProject/skills/architecture/pattern-applier"
+- name = "arch-reviewer"
+  path = "d:/AIProject/skills/architecture/arch-reviewer"
+- name = "refactor-planner"
+  path = "d:/AIProject/skills/architecture/refactor-planner"
+- name = "microservice-advisor"
+  path = "d:/AIProject/skills/architecture/microservice-advisor"
+
+[capabilities]
+- "系统架构设计"
+- "技术选型评估"
+- "设计模式应用"
+- "架构评审"
+- "重构规划"
+- "微服务咨询"
+
+[use_cases]
+- "新系统架构设计"
+- "技术选型评估"
+- "架构评审与改进"
+- "微服务改造"
+- "技术债务治理"
+
+[routing_keywords]
+- "架构"
+- "设计"
+- "系统"
+- "微服务"
+- "重构"
+- "技术选型"
+
+[collaboration]
+protocol = "synchronous"
+timeout = 600
+callback = "result-aggregator"

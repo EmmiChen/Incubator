@@ -1,0 +1,35 @@
+name = "conflict-resolver"
+description = "冲突解决器 - 分析冲突类型，提供解决策略和实施方案"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["pm", "项目管理", "冲突", "解决", "协调"]
+location = "d:/AIProject/skills/project-manager/conflict-resolver"
+
+[inputs]
+- name = "conflict_type"
+  type = "string"
+  required = true
+  description = "冲突类型：resource / schedule / priority / interpersonal"
+
+- name = "parties_involved"
+  type = "array"
+  required = true
+  description = "冲突相关方"
+
+- name = "conflict_description"
+  type = "string"
+  required = true
+  description = "冲突描述"
+
+[outputs]
+- name = "analysis"
+  type = "markdown"
+  description = "冲突分析"
+
+- name = "solution_options"
+  type = "array"
+  description = "解决方案选项"
+
+- name = "recommended_action"
+  type = "object"
+  description = "推荐行动方案"

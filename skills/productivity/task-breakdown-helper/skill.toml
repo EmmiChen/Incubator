@@ -1,0 +1,29 @@
+[skill]
+id = "task-breakdown-helper"
+name = "Task Breakdown Helper"
+name_zh = "任务拆解助手"
+description = "Breaks down complex tasks into smaller, manageable sub-tasks with clear dependencies, estimated effort, and execution order"
+description_zh = "将复杂任务拆分为更小、可管理的子任务，明确依赖关系、工作量估算和执行顺序"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["task-management", "breakdown", "planning", "agile", "scrum", "wbs"]
+location = "d:/AIProject/skills/productivity/task-breakdown-helper/"
+
+[skill.capabilities]
+task_decomposition = true
+dependency_mapping = true
+effort_estimation = true
+priority_ranking = true
+milestone_identification = true
+time_estimation = true
+subtask_generation = true
+
+[skill.output]
+formats = ["markdown", "todo-list", "gantt", "kanban"]
+include_estimates = true
+include_dependencies = true
+include_milestones = true
+
+[skill.estimation_units]
+time = ["hours", "days", "story-points"]
+size = ["xs", "sm", "md", "lg", "xl"]

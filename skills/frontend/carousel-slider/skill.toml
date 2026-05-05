@@ -1,0 +1,23 @@
+[skill]
+id = "carousel-slider"
+name = "Carousel Slider"
+name_zh = "轮播图组件"
+description = "用于创建图片或内容的轮播展示，支持自动播放、手动切换、指示器等功能"
+description_zh = "轮播图组件，支持自动播放、手动切换、多种动画效果和指示器"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["carousel", "slider", "banner", "swiper", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+auto_play = true
+manual_switch = true
+indicators = true
+arrows = true
+infinite_loop = true
+
+[skill.triggers]
+keywords = ["轮播图", "carousel", "slider", "banner", "轮播"]

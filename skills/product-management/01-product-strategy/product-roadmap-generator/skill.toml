@@ -1,0 +1,23 @@
+[skill]
+id = "product-roadmap-generator"
+name = "Product Roadmap Generator"
+name_zh = "产品路线图生成器"
+description = "用于根据产品愿景、目标和待办事项自动生成产品路线图"
+description_zh = "产品路线图生成器，目标对齐、时间规划、依赖管理和可视化输出"
+version = "1.0.0"
+author = "ProductAgent"
+tags = ["roadmap", "planning", "strategy", "product", "pm"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+objective_alignment = true
+time_planning = true
+dependency_management = true
+visualization = true
+prioritization = true
+
+[skill.triggers]
+keywords = ["产品路线图", "roadmap", "规划", "产品策略", "roadmap"]

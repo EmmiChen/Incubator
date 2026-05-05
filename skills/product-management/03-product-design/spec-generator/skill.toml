@@ -1,0 +1,17 @@
+[skill]
+id = "spec-generator"
+name = "Spec Generator"
+name_zh = "功能规格说明书生成器"
+description = "生成详细功能规格说明书"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+spec_generation = true
+
+[skill.triggers]
+keywords = ["功能规格", "Spec", "详细设计"]

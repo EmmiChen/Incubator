@@ -1,0 +1,33 @@
+[skill]
+id = "grafana-dashboard-builder"
+name = "Grafana Dashboard Builder"
+name_zh = "Grafana仪表板构建器"
+description = "快速生成可视化监控面板"
+description_zh = "Grafana仪表板构建器，快速生成可视化监控面板"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 55
+
+[skill.capabilities]
+dashboard_generation = true
+panel_creation = true
+alert_rules = true
+template_support = true
+
+[skill.panel_types]
+graph = "时序图"
+stat = "统计值"
+gauge = "仪表盘"
+table = "表格"
+alert_list = "告警列表"
+
+[skill.triggers]
+keywords = [
+    "Grafana",
+    "仪表板",
+    "dashboard",
+    "监控面板"
+]

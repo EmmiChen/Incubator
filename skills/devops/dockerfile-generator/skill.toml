@@ -1,0 +1,25 @@
+[skill]
+id = "dockerfile-generator"
+name = "Dockerfile Generator"
+name_zh = "Dockerfile生成器"
+description = "Generate optimized Dockerfiles for various application types with best practices built-in"
+description_zh = "为各种应用类型生成优化的Dockerfile，内置最佳实践"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+generate_dockerfile = true
+detect_technology = true
+optimize_size = true
+multi_stage_support = true
+security_hardening = true
+
+[skill.triggers]
+keywords = [
+    "dockerfile", "docker", "container", "build image", 
+    "生成dockerfile", "容器镜像", "镜像构建"
+]

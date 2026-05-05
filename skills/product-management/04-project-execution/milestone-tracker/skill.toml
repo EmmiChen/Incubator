@@ -1,0 +1,18 @@
+[skill]
+id = "milestone-tracker"
+name = "Milestone Tracker"
+name_zh = "里程碑跟踪器"
+description = "跟踪项目关键里程碑"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+milestone_tracking = true
+risk_escalation = true
+
+[skill.triggers]
+keywords = ["里程碑", "milestone", "关键节点", "项目跟踪"]

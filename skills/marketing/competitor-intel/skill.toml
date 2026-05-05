@@ -1,0 +1,39 @@
+name = "competitor-intel"
+description = "竞品情报 - 收集分析竞品信息，支持市场洞察和竞争策略"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["marketing", "竞品分析", "市场洞察", "竞争策略", "市场"]
+location = "d:/AIProject/skills/marketing/competitor-intel"
+
+[inputs]
+- name = "competitors"
+  type = "array"
+  required = true
+  description = "竞品列表"
+
+- name = "analysis_dimensions"
+  type = "array"
+  required = false
+  description = "分析维度：product / pricing / marketing / market"
+
+- name = "my_product"
+  type = "string"
+  required = true
+  description = "己方产品描述"
+
+[outputs]
+- name = "competitor_report"
+  type = "markdown"
+  description = "竞品分析报告"
+
+- name = "comparison_matrix"
+  type = "markdown"
+  description = "对比矩阵"
+
+- name = "swot_analysis"
+  type = "object"
+  description = "SWOT 分析"
+
+- name = "strategic_recommendations"
+  type = "array"
+  description = "战略建议"

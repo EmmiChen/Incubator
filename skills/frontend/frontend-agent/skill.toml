@@ -1,0 +1,53 @@
+name = "frontend-agent"
+description = "前端开发 Agent - 整合组件开发、性能优化、可访问性等全流程能力，提供一站式前端服务"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["frontend", "前端", "agent", "react", "vue", "性能优化"]
+location = "d:/AIProject/skills/frontend/frontend-agent"
+agent = true
+role = "前端开发工程师"
+managed_by = "pm-agent"
+
+[integrated_skills]
+- name = "component-development"
+  path = "d:/AIProject/skills/frontend/component-development"
+- name = "performance-optimizer"
+  path = "d:/AIProject/skills/frontend/performance-optimizer"
+- name = "accessibility-checker"
+  path = "d:/AIProject/skills/frontend/accessibility-checker"
+- name = "style-standards"
+  path = "d:/AIProject/skills/frontend/style-standards"
+- name = "responsive-designer"
+  path = "d:/AIProject/skills/frontend/responsive-designer"
+- name = "unit-testing"
+  path = "d:/AIProject/skills/frontend/unit-testing"
+
+[capabilities]
+- "React/Vue 组件开发"
+- "前端性能优化"
+- "Web 可访问性审计"
+- "CSS 架构设计"
+- "响应式布局实现"
+- "单元测试覆盖"
+
+[use_cases]
+- "组件设计与开发"
+- "页面性能优化"
+- "可访问性修复"
+- "样式规范制定"
+- "响应式适配"
+
+[routing_keywords]
+- "前端"
+- "界面"
+- "组件"
+- "CSS"
+- "React"
+- "Vue"
+- "性能"
+- "可访问性"
+
+[collaboration]
+protocol = "synchronous"
+timeout = 300
+callback = "result-aggregator"

@@ -1,0 +1,23 @@
+[skill]
+id = "split-pane"
+name = "Split Pane"
+name_zh = "分屏组件"
+description = "用于创建可拖拽调整大小的分栏布局，支持水平分栏、垂直分栏、嵌套分栏"
+description_zh = "分屏组件，支持水平/垂直分栏、可拖拽调整、折叠和嵌套布局"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["split", "pane", "splitter", "layout", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+horizontal_split = true
+vertical_split = true
+draggable = true
+collapsible = true
+nested_layout = true
+
+[skill.triggers]
+keywords = ["分屏", "split pane", "splitter", "分栏", "布局"]

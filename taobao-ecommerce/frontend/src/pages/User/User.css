@@ -1,0 +1,94 @@
+.user-page {
+  padding: 24px 0;
+}
+
+.user-card {
+  min-height: 600px;
+}
+
+.user-card .ant-tabs-nav {
+  min-width: 160px;
+}
+
+/* 个人资料 */
+.profile-section {
+  padding: 0 24px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.profile-info h2 {
+  margin: 0 0 4px;
+  font-size: 24px;
+}
+
+.profile-info p {
+  margin: 0;
+  color: #999;
+}
+
+.profile-form {
+  max-width: 600px;
+}
+
+/* 收货地址 */
+.addresses-section {
+  padding: 0 24px;
+}
+
+.address-card {
+  margin-bottom: 16px;
+}
+
+.address-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.receiver {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+.default-tag {
+  margin-left: 8px;
+}
+
+.address-text {
+  color: #666;
+  margin: 0;
+}
+
+.address-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.add-address-btn {
+  height: 80px;
+  color: #999;
+}
+
+/* 订单 */
+.orders-section {
+  padding: 0 24px;
+}
+
+/* 收藏 */
+.favorites-section {
+  padding: 0 24px;
+}
+
+.manage-favorites-btn {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
+  border: none;
+}

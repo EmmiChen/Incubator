@@ -1,0 +1,39 @@
+[skill]
+id = "rag-pipeline-builder"
+name = "RAG Pipeline Builder"
+name_zh = "RAG流水线构建器"
+description = "构建 Retrieval-Augmented Generation 流水线的完整工具，支持文档处理、向量存储和混合检索"
+description_zh = "提供 RAG 应用的全流程解决方案，从文档加载到向量检索再到答案生成"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+document_loading = "支持多种文档格式加载"
+text_chunking = "多种文本分块策略"
+embedding = "多模型向量化支持"
+vector_storage = "多种向量数据库集成"
+hybrid_retrieval = "混合检索策略"
+reranking = "结果重排序"
+pipeline_evaluation = "流水线评估工具"
+
+[skill.triggers]
+keywords = [
+    "rag", "retrieval", "retrieval-augmented", "知识库",
+    "向量检索", "文档检索", "qa", "问答系统", "embedding"
+]
+
+[skill.ai_specific]
+model = "gpt-4"
+embedding_model = "text-embedding-ada-002"
+temperature = 0.0
+
+[skill.config]
+default_chunk_size = 1000
+default_chunk_overlap = 200
+default_top_k = 4
+supported_vector_stores = ["chroma", "pinecone", "faiss", "milvus", "weaviate"]
+supported_embed_models = ["openai", "huggingface", "cohere"]

@@ -1,0 +1,23 @@
+[skill]
+id = "semantic-search-engine"
+name = "Semantic Search Engine"
+name_zh = "语义搜索引擎"
+description = "用于构建语义搜索系统，理解查询意图而不仅是关键词匹配"
+description_zh = "语义搜索引擎，支持向量搜索、混合搜索、重排序和多语言搜索"
+version = "1.0.0"
+author = "AIMLAgent"
+tags = ["semantic", "search", "vector", "rerank", "ai"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+semantic_understanding = true
+vector_search = true
+hybrid_search = true
+reranking = true
+multi_language = true
+
+[skill.triggers]
+keywords = ["语义搜索", "semantic search", "向量搜索", "搜索引擎"]

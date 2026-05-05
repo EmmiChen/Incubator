@@ -1,0 +1,32 @@
+[skill]
+id = "token-budget-manager"
+name = "Token Budget Manager"
+name_zh = "Token预算管理器"
+description = "精确控制和优化AI对话的Token消耗，实时监控预算分配"
+description_zh = "Token预算管理器，用于精确控制和优化AI对话的Token消耗"
+version = "1.0.0"
+author = "AIOptimizationAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+token_monitoring = true
+budget_allocation = true
+threshold_alerts = true
+usage_reporting = true
+
+[skill.triggers]
+keywords = [
+    "token预算",
+    "token控制",
+    "token分配",
+    "消耗优化",
+    "token管理"
+]
+
+[skill.config]
+default_max_tokens = 4000
+warning_threshold = 0.8
+critical_threshold = 0.95

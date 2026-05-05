@@ -1,0 +1,32 @@
+[skill]
+id = "token-optimizer"
+name = "Token Optimizer"
+name_zh = "Token优化器"
+description = "优化LLM调用的Token消耗"
+description_zh = "Token优化器，优化LLM调用的Token消耗"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+token_estimation = true
+prompt_compression = true
+response_caching = true
+budget_control = true
+
+[skill.compression_strategies]
+remove_redundancy = "移除冗余"
+shorten_examples = "精简示例"
+use_markers = "使用标记"
+summarize = "摘要压缩"
+
+[skill.triggers]
+keywords = [
+    "token优化",
+    "token optimizer",
+    "压缩prompt",
+    "成本优化"
+]

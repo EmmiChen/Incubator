@@ -1,0 +1,18 @@
+[skill]
+id = "meeting-minutes"
+name = "Meeting Minutes Generator"
+name_zh = "会议纪要生成器"
+description = "生成标准化会议纪要"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+minutes_generation = true
+action_tracking = true
+
+[skill.triggers]
+keywords = ["会议纪要", "meeting", "会议记录"]

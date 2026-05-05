@@ -1,0 +1,23 @@
+[skill]
+id = "breadcrumb-nav"
+name = "Breadcrumb Nav"
+name_zh = "面包屑导航"
+description = "用于展示当前页面在网站中的位置路径，支持点击跳转、分隔符配置"
+description_zh = "面包屑导航，展示当前位置路径，支持点击跳转和省略显示"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["breadcrumb", "navigation", "path", "navigate", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 65
+
+[skill.capabilities]
+path_display = true
+click_navigate = true
+separator_config = true
+ellipsis = true
+responsive = true
+
+[skill.triggers]
+keywords = ["面包屑", "breadcrumb", "导航", "navigation", "路径"]

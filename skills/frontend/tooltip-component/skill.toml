@@ -1,0 +1,23 @@
+[skill]
+id = "tooltip-component"
+name = "Tooltip Component"
+name_zh = "工具提示组件"
+description = "用于在鼠标悬停或聚焦时显示简短提示信息"
+description_zh = "工具提示组件，支持多方向显示、自动位置调整和延迟显示"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["tooltip", "tip", "hint", "hover", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+multi_direction = true
+auto_position = true
+delay_show = true
+theme_support = true
+rich_content = true
+
+[skill.triggers]
+keywords = ["工具提示", "tooltip", "tip", "hint", "提示"]

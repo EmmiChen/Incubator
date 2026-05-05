@@ -1,0 +1,23 @@
+[skill]
+id = "date-picker"
+name = "Date Picker"
+name_zh = "日期选择器"
+description = "用于选择日期的 UI 组件，支持单个日期、日期范围、日历视图等功能"
+description_zh = "日期选择器，支持日期范围选择、快捷操作、禁用控制和多种显示格式"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["date", "picker", "calendar", "datetime", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+single_date = true
+date_range = true
+calendar_view = true
+quick_actions = true
+disable_control = true
+
+[skill.triggers]
+keywords = ["日期选择", "date picker", "日历", "calendar", "date", "日期"]

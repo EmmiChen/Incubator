@@ -1,0 +1,45 @@
+[skill]
+id = "data-table-generator"
+name = "Data Table Generator"
+name_zh = "数据表格生成器"
+description = "功能强大的数据表格生成工具，支持排序、分页、筛选、行选择、虚拟滚动、Excel 导出等功能，集成 TanStack Table、AG Grid、Vue Table 等主流表格库"
+description_zh = "用于快速生成数据表格，支持 TanStack Table、AG Grid 等库，自动实现排序、分页、筛选、选择、虚拟滚动、导出等复杂表格功能"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["table", "grid", "data", "tanstack", "ag-grid", "pagination", "frontend"]
+location = "d:/AIProject/skills/frontend/data-table-generator/"
+
+[skill.execution]
+auto_execute = false
+priority = 50
+
+[skill.capabilities]
+sorting = true
+pagination = true
+filtering = true
+row_selection = true
+virtual_scrolling = true
+excel_export = true
+csv_export = true
+fixed_columns = true
+editable_cells = true
+column_resize = true
+row_drag = true
+
+[skill.triggers]
+keywords = ["table", "grid", "data", "列表", "排序", "分页", "ag-grid", "tanstack"]
+
+[skill.options]
+frameworks = ["react", "vue"]
+libraries = ["tanstack", "ag-grid", "vue-table"]
+
+[skill.examples]
+example1_name = "TanStack Table"
+example1_command = "/data-table-generator --framework react --library tanstack --table-name user --features sort,pagination,selection"
+
+example2_name = "AG Grid"
+example2_command = "/data-table-generator --framework react --library ag-grid --table-name product --features export,editable"
+
+[skill.references]
+patterns = "references/table-patterns.md"
+performance = "references/virtual-scroll.md"

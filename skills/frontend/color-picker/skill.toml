@@ -1,0 +1,23 @@
+[skill]
+id = "color-picker"
+name = "Color Picker"
+name_zh = "颜色选择器"
+description = "用于选择颜色的 UI 组件，支持色相选择、透明度调节、预设颜色、历史记录"
+description_zh = "颜色选择器，支持多种颜色格式、透明度调节和预设面板"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["color", "picker", "palette", "HSL", "RGB", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 60
+
+[skill.capabilities]
+hue_selection = true
+alpha_channel = true
+preset_colors = true
+history_tracking = true
+multiple_formats = true
+
+[skill.triggers]
+keywords = ["颜色选择", "color picker", "取色器", "色板", "color"]

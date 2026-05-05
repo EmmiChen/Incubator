@@ -1,0 +1,36 @@
+[skill]
+id = "response-optimizer"
+name = "Response Optimizer"
+name_zh = "响应优化器"
+description = "AI 对话响应优化技能，通过智能策略提升响应速度和质量，减少延迟，优化工具调用效率"
+description_zh = "用于 AI 对话系统优化，包括响应策略选择、工具调用优化、Token 效率提升和缓存复用"
+version = "1.0.0"
+author = "AI Team"
+tags = ["optimization", "performance", "response", "token", "caching"]
+location = "d:/AIProject/skills/ai-optimization/response-optimizer/"
+
+[skill.execution]
+auto_execute = true
+trigger_on_start = true
+priority = 100
+
+[skill.capabilities]
+strategy_selection = true
+tool_optimization = true
+token_efficiency = true
+result_caching = true
+prefetch = true
+
+[skill.modes]
+lean = { token_limit = 500, parallel_calls = 2 }
+full = { token_limit = 4000, parallel_calls = 5 }
+fast = { token_limit = 200, parallel_calls = 3 }
+
+[skill.metrics]
+first_response_target = 1000
+tool_call_reduction = 30
+token_efficiency_gain = 20
+
+[skill.references]
+optimization_rules = "references/optimization-rules.md"
+performance_guide = "references/performance-guide.md"

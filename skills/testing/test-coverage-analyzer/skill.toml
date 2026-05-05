@@ -1,0 +1,23 @@
+[skill]
+id = "test-coverage-analyzer"
+name = "Test Coverage Analyzer"
+name_zh = "测试覆盖率分析器"
+description = "用于分析代码测试覆盖率，生成详细的覆盖率报告，帮助识别测试盲区"
+description_zh = "测试覆盖率分析器，行覆盖、分支覆盖、函数覆盖和趋势分析"
+version = "1.0.0"
+author = "QAAgent"
+tags = ["coverage", "test", "analysis", "quality", "qa"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+line_coverage = true
+branch_coverage = true
+function_coverage = true
+report_generation = true
+trend_analysis = true
+
+[skill.triggers]
+keywords = ["测试覆盖", "coverage", "覆盖率", "分析", "test coverage"]

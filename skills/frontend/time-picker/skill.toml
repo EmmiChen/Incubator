@@ -1,0 +1,23 @@
+[skill]
+id = "time-picker"
+name = "Time Picker"
+name_zh = "时间选择器"
+description = "用于选择时间的 UI 组件，支持 12/24 小时制、时间范围、分钟间隔等配置"
+description_zh = "时间选择器，支持多种时间格式、快捷选项和键盘输入"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["time", "picker", "datetime", "clock", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+time_selection = true
+twelve_hour = true
+time_range = true
+minute_step = true
+keyboard_input = true
+
+[skill.triggers]
+keywords = ["时间选择", "time picker", "时间", "clock", "时刻"]

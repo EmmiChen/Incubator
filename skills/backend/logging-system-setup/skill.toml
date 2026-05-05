@@ -1,0 +1,33 @@
+[skill]
+id = "logging-system-setup"
+name = "Logging System Setup"
+name_zh = "日志系统设置"
+description = "Enterprise logging system with structured logs, multiple transports, rotation, and ELK integration"
+description_zh = "企业级日志系统，支持结构化日志、多输出目标、轮转和ELK集成"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 65
+
+[skill.capabilities]
+structured_logging = "JSON structured logging"
+log_rotation = "Daily log rotation with size limits"
+multi_transport = "Console, file, and custom transports"
+request_logging = "HTTP request/response logging"
+error_tracking = "Error logging with stack traces"
+elk_integration = "Elasticsearch integration for centralized logging"
+log_levels = "Multiple log levels (debug, info, warn, error)"
+context_injection = "Inject request context into logs"
+
+[skill.triggers]
+keywords = [
+  "logging",
+  "日志",
+  "winston",
+  "pino",
+  "log rotation",
+  "structured log",
+  "ELK"
+]

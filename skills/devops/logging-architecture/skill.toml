@@ -1,0 +1,33 @@
+[skill]
+id = "logging-architecture"
+name = "Logging Architecture"
+name_zh = "日志架构设计器"
+description = "设计集中式日志收集系统"
+description_zh = "日志架构设计器，设计集中式日志收集系统"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 55
+
+[skill.capabilities]
+architecture_design = true
+collector_config = true
+format_definition = true
+storage_setup = true
+
+[skill.components]
+filebeat = "日志采集"
+fluentd = "日志转发"
+elasticsearch = "日志存储"
+kibana = "日志展示"
+loki = "日志聚合"
+
+[skill.triggers]
+keywords = [
+    "日志架构",
+    "ELK",
+    "日志收集",
+    "集中式日志"
+]

@@ -1,0 +1,47 @@
+[skill]
+id = "context-cleaner"
+name = "Context Cleaner"
+name_zh = "上下文清理器"
+description = "AI 对话上下文管理技能，防止对话崩溃，保持系统稳定，涵盖上下文监控、智能压缩、摘要生成和溢出防护"
+description_zh = "用于 AI 对话系统优化，包括对话上下文清理、摘要生成、状态重置和内存管理，防止对话崩溃"
+version = "1.0.0"
+author = "AI Team"
+tags = ["optimization", "context", "memory", "cleanup", "stability"]
+location = "d:/AIProject/skills/ai-optimization/context-cleaner/"
+
+[skill.execution]
+auto_execute = true
+trigger_on_conversation = true
+priority = 99
+safety_mode = true
+
+[skill.capabilities]
+context_monitoring = true
+smart_compression = true
+summary_generation = true
+state_reset = true
+overflow_protection = true
+
+[skill.levels]
+light = { rounds = "15-20", action = "compress_repetitive" }
+medium = { rounds = "20-30", action = "archive_and_reset" }
+heavy = { rounds = ">30", action = "full_summary_and_prompt" }
+
+[skill.thresholds]
+rounds_warning = 15
+rounds_critical = 25
+token_warning = 70
+token_critical = 90
+files_warning = 15
+files_critical = 25
+
+[skill.safety]
+auto_backup = true
+preserve_intent = true
+preserve_decisions = true
+prompt_new_session = true
+
+[skill.references]
+cleanup_rules = "references/cleanup-rules.md"
+summary_templates = "references/summary-templates.md"
+risk_matrix = "references/risk-matrix.md"

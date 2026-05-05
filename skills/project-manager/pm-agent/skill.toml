@@ -1,0 +1,58 @@
+name = "pm-agent"
+description = "项目管理 Agent - 整合规划、资源、回顾、Agent 调度等全流程能力，提供一站式项目服务和跨 Agent 协作管理"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["pm", "项目管理", "agent", "敏捷", "Scrum", "agent-orchestration"]
+location = "d:/AIProject/skills/project-manager/pm-agent"
+agent = true
+role = "项目经理"
+supervises = ["frontend-agent", "backend-agent", "architecture-agent", "devops-agent", "ai-ml-agent", "ai-optimization-agent", "product-agent", "productivity-agent", "ui-ux-agent", "marketing-agent", "qa-agent"]
+
+[integrated_skills]
+# 项目管理基础
+- name = "timeline-planner"
+  path = "d:/AIProject/skills/project-manager/timeline-planner"
+- name = "resource-allocator"
+  path = "d:/AIProject/skills/project-manager/resource-allocator"
+- name = "stakeholder-manager"
+  path = "d:/AIProject/skills/project-manager/stakeholder-manager"
+- name = "retrospective-facilitator"
+  path = "d:/AIProject/skills/project-manager/retrospective-facilitator"
+- name = "capacity-calculator"
+  path = "d:/AIProject/skills/project-manager/capacity-calculator"
+- name = "conflict-resolver"
+  path = "d:/AIProject/skills/project-manager/conflict-resolver"
+# Agent 协作调度（新）
+- name = "agent-registry"
+  path = "d:/AIProject/skills/project-manager/agent-registry"
+- name = "task-dispatcher"
+  path = "d:/AIProject/skills/project-manager/task-dispatcher"
+- name = "result-aggregator"
+  path = "d:/AIProject/skills/project-manager/result-aggregator"
+
+[capabilities]
+# 项目管理基础
+- "项目时间规划"
+- "资源分配优化"
+- "干系人管理"
+- "Sprint 回顾主持"
+- "团队容量计算"
+- "冲突协调解决"
+# Agent 协作调度（新）
+- "Agent 注册与发现"
+- "任务分解与路由"
+- "跨 Agent 协作编排"
+- "结果收集与汇总"
+- "项目全流程管控"
+
+[use_cases]
+# 项目管理基础
+- "新项目启动规划"
+- "Sprint 规划与回顾"
+- "资源冲突协调"
+- "干系人沟通"
+- "进度风险评估"
+# Agent 协作（新）
+- "复杂项目多 Agent 协作"
+- "跨角色任务调度"
+- "项目全流程管理"

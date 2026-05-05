@@ -1,0 +1,32 @@
+[skill]
+id = "format-optimizer"
+name = "Response Format Optimizer"
+name_zh = "响应格式优化器"
+description = "统一和规范化AI输出格式，包括JSON、Markdown、代码块"
+description_zh = "响应格式优化器，统一规范化AI输出格式"
+version = "1.0.0"
+author = "AIOptimizationAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+json_formatting = true
+markdown_normalization = true
+error_formatting = true
+code_block_formatting = true
+
+[skill.templates]
+json_response = "references/json-template.md"
+error_response = "references/error-template.md"
+markdown = "references/markdown-template.md"
+
+[skill.triggers]
+keywords = [
+    "格式化输出",
+    "响应格式",
+    "JSON规范化",
+    "输出模板",
+    "格式统一"
+]

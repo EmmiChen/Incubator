@@ -1,0 +1,23 @@
+[skill]
+id = "dependency-updater"
+name = "Dependency Updater"
+name_zh = "依赖更新助手"
+description = "用于管理和更新项目依赖，自动检查更新、安全漏洞并生成更新 PR"
+description_zh = "依赖更新助手，更新检查、安全扫描、兼容性和自动 PR"
+version = "1.0.0"
+author = "ProductivityAgent"
+tags = ["dependency", "update", "npm", "security", "productivity"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+update_check = true
+security_scan = true
+compatibility_check = true
+auto_update = true
+pr_generation = true
+
+[skill.triggers]
+keywords = ["依赖更新", "dependency update", "npm", "package", "版本更新"]

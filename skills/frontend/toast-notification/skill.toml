@@ -1,0 +1,23 @@
+[skill]
+id = "toast-notification"
+name = "Toast Notification"
+name_zh = "通知提示组件"
+description = "用于在页面顶部或底部显示临时通知消息，支持多种类型和自动关闭"
+description_zh = "通知提示组件，支持成功/警告/错误/信息多种类型和自动关闭"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["toast", "notification", "message", "alert", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+multi_type = true
+auto_close = true
+manual_close = true
+stacking = true
+progress_indicator = true
+
+[skill.triggers]
+keywords = ["通知", "toast", "alert", "message", "提示"]

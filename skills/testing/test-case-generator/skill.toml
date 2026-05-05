@@ -1,0 +1,36 @@
+name = "test-case-generator"
+description = "测试用例生成器 - 根据需求生成测试用例，支持边界值、等价类、场景法"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["qa", "测试", "测试用例", "等价类", "边界值"]
+location = "d:/AIProject/skills/testing/test-case-generator"
+
+[inputs]
+- name = "requirement"
+  type = "string"
+  required = true
+  description = "功能需求描述"
+
+- name = "test_methods"
+  type = "array"
+  required = false
+  description = "测试方法：equivalence / boundary / scenario / decision"
+
+- name = "priority"
+  type = "string"
+  required = false
+  default = "all"
+  description = "用例优先级：all / p0 / p1"
+
+[outputs]
+- name = "test_cases"
+  type = "markdown"
+  description = "测试用例集"
+
+- name = "test_matrix"
+  type = "markdown"
+  description = "测试矩阵"
+
+- name = "test_summary"
+  type = "object"
+  description = "用例统计摘要"

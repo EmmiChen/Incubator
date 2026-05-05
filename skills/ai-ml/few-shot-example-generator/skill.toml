@@ -1,0 +1,39 @@
+[skill]
+id = "few-shot-example-generator"
+name = "Few-shot Example Generator"
+name_zh = "Few-shot示例生成器"
+description = "自动生成高质量 Few-shot 学习示例，支持多种任务类型和多样性控制"
+description_zh = "帮助开发者快速创建用于 Few-shot 学习的示例集，支持分类、提取、转换等任务"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+example_generation = "自动生成多样化示例"
+task_types = "支持多种任务类型"
+diversity_control = "控制示例多样性"
+quality_evaluation = "评估示例质量"
+format_conversion = "转换不同格式"
+batch_processing = "批量生成示例"
+
+[skill.triggers]
+keywords = [
+    "few-shot", "fewshot", "示例生成", "样本生成", 
+    "example generation", "training examples", "训练样本"
+]
+
+[skill.ai_specific]
+model = "gpt-4"
+temperature = 0.8
+num_examples_default = 5
+
+[skill.config]
+supported_tasks = [
+    "classification", "extraction", "transformation", 
+    "generation", "qa", "summarization"
+]
+max_examples_per_batch = 20
+quality_threshold = 0.7

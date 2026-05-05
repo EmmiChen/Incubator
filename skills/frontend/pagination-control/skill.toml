@@ -1,0 +1,23 @@
+[skill]
+id = "pagination-control"
+name = "Pagination Control"
+name_zh = "分页组件"
+description = "用于分页展示数据，支持页码跳转、每页条数选择、总数显示等功能"
+description_zh = "分页组件，支持多种显示模式、条数选择和快速跳转"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["pagination", "pager", "page", "split", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+page_number = true
+page_size = true
+prev_next = true
+first_last = true
+total_display = true
+
+[skill.triggers]
+keywords = ["分页", "pagination", "pager", "page", "分页器"]

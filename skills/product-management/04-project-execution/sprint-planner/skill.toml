@@ -1,0 +1,18 @@
+[skill]
+id = "sprint-planner"
+name = "Sprint Planner"
+name_zh = "Sprint 规划助手"
+description = "辅助团队进行 Sprint 规划"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+sprint_planning = true
+capacity_planning = true
+
+[skill.triggers]
+keywords = ["Sprint", "冲刺", "敏捷规划", "迭代"]

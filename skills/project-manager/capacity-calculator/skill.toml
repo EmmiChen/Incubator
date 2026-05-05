@@ -1,0 +1,47 @@
+name = "capacity-calculator"
+description = "容量计算器 - 团队容量规划、燃尽图、velocity 预测"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["pm", "项目管理", "容量", "velocity", "燃尽图"]
+location = "d:/AIProject/skills/project-manager/capacity-calculator"
+
+[inputs]
+- name = "team_size"
+  type = "number"
+  required = true
+  description = "团队人数"
+
+- name = "sprint_days"
+  type = "number"
+  required = true
+  description = "Sprint 天数"
+
+- name = "hours_per_day"
+  type = "number"
+  required = false
+  default = 6
+  description = "每人每天可用工时"
+
+- name = "utilization"
+  type = "number"
+  required = false
+  default = 0.8
+  description = "产能利用率 0-1"
+
+- name = "historical_velocity"
+  type = "array"
+  required = false
+  description = "历史 velocity 数据"
+
+[outputs]
+- name = "capacity_plan"
+  type = "markdown"
+  description = "容量规划"
+
+- name = "burndown_baseline"
+  type = "markdown"
+  description = "燃尽图基准"
+
+- name = "velocity_prediction"
+  type = "object"
+  description = "Velocity 预测"

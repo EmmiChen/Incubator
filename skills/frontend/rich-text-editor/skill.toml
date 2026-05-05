@@ -1,0 +1,23 @@
+[skill]
+id = "rich-text-editor"
+name = "Rich Text Editor"
+name_zh = "富文本编辑器"
+description = "用于创建支持富文本编辑的组件，支持加粗、斜体、标题、列表、代码块等多种格式"
+description_zh = "富文本编辑器，支持富文本格式、标题、列表、代码块、图片和链接"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["rich-text", "editor", "wysiwyg", "content", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+text_format = true
+heading_levels = true
+list_support = true
+code_block = true
+link_image = true
+
+[skill.triggers]
+keywords = ["富文本编辑器", "rich text editor", "wysiwyg", "内容编辑", "editor"]

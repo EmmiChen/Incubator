@@ -1,0 +1,32 @@
+[skill]
+id = "database-migration-helper"
+name = "Database Migration Helper"
+name_zh = "数据库迁移助手"
+description = "Database migration workflow support with version control, rollback, and seed data generation"
+description_zh = "数据库迁移工作流支持，包含版本控制、回滚和数据种子生成"
+version = "1.0.0"
+author = "BackendAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+migration_creation = "Generate migration files for Prisma/TypeORM/Sequelize"
+version_control = "Track migration history and status"
+rollback = "Support migration rollback"
+seed_generation = "Generate seed data for testing"
+zero_downtime = "Zero-downtime migration strategies"
+schema_diff = "Compare and generate schema changes"
+
+[skill.triggers]
+keywords = [
+  "migration",
+  "数据库迁移",
+  "migrate",
+  "schema",
+  "种子数据",
+  "seeding",
+  "rollback",
+  "回滚"
+]

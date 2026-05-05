@@ -1,0 +1,25 @@
+[skill]
+id = "helm-chart-generator"
+name = "Helm Chart Generator"
+name_zh = "Helm Chart生成"
+description = "Generate production-ready Helm charts for Kubernetes applications with templating"
+description_zh = "为Kubernetes应用生成生产就绪的Helm charts，支持模板化配置"
+version = "1.0.0"
+author = "DevOpsAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+chart_generation = true
+template_engine = true
+values_management = true
+dependency_resolution = true
+release_management = true
+
+[skill.triggers]
+keywords = [
+    "helm", "helm chart", "charts", "k8s template",
+    "Helm Charts", "Kubernetes模板", "包管理器"
+]

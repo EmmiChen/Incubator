@@ -1,0 +1,23 @@
+[skill]
+id = "accordion-component"
+name = "Accordion Component"
+name_zh = "手风琴组件"
+description = "用于创建可折叠面板，支持单个展开或多个同时展开"
+description_zh = "手风琴组件，支持单选/多选展开、平滑动画和懒加载"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["accordion", "collapse", "panel", "expand", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 75
+
+[skill.capabilities]
+fold_expand = true
+single_mode = true
+multi_mode = true
+animation = true
+lazy_load = true
+
+[skill.triggers]
+keywords = ["手风琴", "accordion", "折叠", "collapse", "panel"]

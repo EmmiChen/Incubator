@@ -1,0 +1,23 @@
+[skill]
+id = "cqrs-implementation"
+name = "CQRS Implementation"
+name_zh = "CQRS 模式实现"
+description = "用于实现命令查询职责分离模式，将读写操作分离到不同的模型"
+description_zh = "CQRS 模式实现，支持命令处理、查询处理、事件驱动同步"
+version = "1.0.0"
+author = "BackendAgent"
+tags = ["cqrs", "command", "query", "architecture", "backend"]
+
+[skill.execution]
+auto_execute = false
+priority = 85
+
+[skill.capabilities]
+command_handler = true
+query_handler = true
+sync_mechanism = true
+event_driven = true
+projection = true
+
+[skill.triggers]
+keywords = ["CQRS", "命令查询分离", "command", "query"]

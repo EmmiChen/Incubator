@@ -1,0 +1,32 @@
+[skill]
+id = "agent-tool-integrator"
+name = "Agent Tool Integrator"
+name_zh = "Agent工具集成器"
+description = "为AI Agent集成外部工具"
+description_zh = "Agent工具集成器，为AI Agent集成外部工具"
+version = "1.0.0"
+author = "AIMLAgent"
+
+[skill.execution]
+auto_execute = false
+priority = 70
+
+[skill.capabilities]
+tool_definition = true
+tool_registration = true
+parameter_validation = true
+result_formatting = true
+
+[skill.tool_types]
+function = "函数调用"
+api = "API调用"
+search = "搜索工具"
+calculator = "计算工具"
+
+[skill.triggers]
+keywords = [
+    "tool use",
+    "工具集成",
+    "function calling",
+    "agent工具"
+]

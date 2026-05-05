@@ -1,0 +1,32 @@
+[skill]
+id = "senior-architect"
+name = "Senior Architect"
+name_zh = "高级架构师"
+description = "系统架构设计与分析技能，帮助做出技术决策，包括生成架构图、分析项目依赖、评估架构模式和代码质量"
+description_zh = "用于系统架构设计和分析，帮助做出技术决策，包括生成架构图、分析项目依赖、评估架构模式和代码质量，适用于单体与微服务架构的决策"
+version = "1.0.0"
+author = "AI Team"
+tags = ["architecture", "design", "analysis", "microservices"]
+location = "d:/AIProject/skills/architecture/senior-architect/"
+
+[skill.capabilities]
+architecture_design = true
+dependency_analysis = true
+pattern_evaluation = true
+code_quality_assessment = true
+diagram_generation = true
+
+[skill.structured_output]
+output_format = "mermaid"
+supports_adr = true
+supports_metrics = true
+
+[skill.limits]
+max_depth = 10
+max_components = 500
+timeout_seconds = 300
+
+[skill.references]
+patterns = "references/patterns.md"
+metrics = "references/metrics.md"
+templates = "references/templates/"

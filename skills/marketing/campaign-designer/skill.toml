@@ -1,0 +1,44 @@
+name = "campaign-designer"
+description = "营销活动设计器 - 设计完整营销方案，包括目标、渠道、预算、KPI"
+version = "1.0.0"
+author = "Ethan Auto-Pilot"
+tags = ["marketing", "营销", "活动策划", "推广", "campaign"]
+location = "d:/AIProject/skills/marketing/campaign-designer"
+
+[inputs]
+- name = "campaign_type"
+  type = "string"
+  required = true
+  description = "活动类型：brand / conversion / acquisition / retention"
+
+- name = "product"
+  type = "string"
+  required = true
+  description = "产品/服务"
+
+- name = "budget"
+  type = "number"
+  required = true
+  description = "总预算（元）"
+
+- name = "duration"
+  type = "number"
+  required = true
+  description = "活动时长（天）"
+
+[outputs]
+- name = "campaign_plan"
+  type = "markdown"
+  description = "完整活动方案"
+
+- name = "channel_strategy"
+  type = "markdown"
+  description = "渠道策略"
+
+- name = "kpi_definition"
+  type = "array"
+  description = "KPI 定义"
+
+- name = "budget_breakdown"
+  type = "object"
+  description = "预算分配"

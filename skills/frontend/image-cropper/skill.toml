@@ -1,0 +1,23 @@
+[skill]
+id = "image-cropper"
+name = "Image Cropper"
+name_zh = "图片裁剪组件"
+description = "用于实现图片的裁剪功能，支持自由裁剪、比例裁剪、旋转、缩放等操作"
+description_zh = "图片裁剪组件，支持多种裁剪比例、旋转、缩放和多种输出格式"
+version = "1.0.0"
+author = "FrontendAgent"
+tags = ["image", "crop", "cropper", "photo", "frontend"]
+
+[skill.execution]
+auto_execute = false
+priority = 65
+
+[skill.capabilities]
+free_crop = true
+aspect_ratio_crop = true
+rotation = true
+zoom = true
+multiple_formats = true
+
+[skill.triggers]
+keywords = ["图片裁剪", "image cropper", "裁剪", "crop", "头像上传", "photo"]

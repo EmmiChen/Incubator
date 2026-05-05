@@ -1,0 +1,23 @@
+[skill]
+id = "vault-config-helper"
+name = "Vault Config Helper"
+name_zh = "HashiCorp Vault 配置助手"
+description = "用于配置和管理 HashiCorp Vault，支持密钥管理、策略配置、认证方法设置"
+description_zh = "Vault 配置助手，支持密钥引擎、认证方法、策略管理和密钥轮换"
+version = "1.0.0"
+author = "DevOpsAgent"
+tags = ["vault", "secrets", "security", "hashicorp", "devops"]
+
+[skill.execution]
+auto_execute = false
+priority = 80
+
+[skill.capabilities]
+secret_engine = true
+auth_method = true
+policy_management = true
+key_rotation = true
+audit_config = true
+
+[skill.triggers]
+keywords = ["Vault", "密钥管理", "secrets", "HashiCorp", "配置"]
