@@ -47,21 +47,67 @@ export function truncate(str: string, length: number): string {
 }
 
 /**
- * 获取分类图标
+ * 获取分类图标 - 使用 Lucide React 图标
+ * 返回图标名称，组件侧渲染
  */
 export function getCategoryIcon(category: string): string {
   const icons: Record<string, string> = {
-    'ai-ml': '🤖',
-    'devops': '🚀',
-    'frontend': '🎨',
-    'backend': '⚙️',
-    'productivity': '⚡',
-    'architecture': '🏗️',
-    'project-manager': '📊',
-    'ui-ux': '✨',
-    'ai-optimization': '⚡',
+    'AI/ML': 'Brain',
+    'DevOps': 'Container',
+    'Frontend': 'Palette',
+    'Backend': 'Server',
+    'Productivity': 'Zap',
+    'Architecture': 'Blocks',
+    'Project Manager': 'BarChart3',
+    'UI/UX': 'Layers',
+    'Code Review': 'GitPullRequest',
+    'Testing': 'TestTube',
+    'Database': 'Database',
+    'API': 'Cloud',
+    'Security': 'Shield',
+    'Monitoring': 'Activity',
+    'CI/CD': 'GitBranch',
+    'Documentation': 'FileText',
+    'Data Analysis': 'PieChart',
   }
-  return icons[category] || '📦'
+  return icons[category] || 'Box'
+}
+
+/**
+ * 获取分类图标组件名称 - 用于 SkillCard
+ * 返回 Lucide 图标名称
+ */
+export function getSkillIcon(skillName: string, category: string): string {
+  // 基于 Skill 名称的智能图标映射
+  const skillIcons: Record<string, string> = {
+    'code-review': 'GitPullRequestDraft',
+    'ai-ml': 'BrainCircuit',
+    'devops': 'Container',
+    'frontend': 'Palette',
+    'backend': 'ServerCog',
+    'agent': 'Bot',
+    'assistant': 'MessageSquare',
+    'generator': 'Wand2',
+    'optimizer': 'Gauge',
+    'analyzer': 'LineChart',
+    'builder': 'Hammer',
+    'deploy': 'Rocket',
+    'test': 'TestTube2',
+    'lint': 'ShieldCheck',
+    'security': 'Lock',
+    'database': 'DatabaseZap',
+    'api': 'Webhook',
+    'cli': 'Terminal',
+  }
+
+  const lowerName = skillName.toLowerCase()
+  for (const [key, icon] of Object.entries(skillIcons)) {
+    if (lowerName.includes(key)) {
+      return icon
+    }
+  }
+
+  return getCategoryIcon(category)
 }
 
 /**

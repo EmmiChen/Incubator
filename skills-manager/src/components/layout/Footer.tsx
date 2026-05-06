@@ -1,5 +1,17 @@
 import { Link } from 'react-router-dom'
-import { Zap, Github, Twitter, Mail, Heart } from 'lucide-react'
+import { Zap, Github, Twitter, Mail, Heart, ExternalLink } from 'lucide-react'
+import { cn } from '@/lib/utils'
+
+/**
+ * Footer 组件 - Design System v3.0
+ * 
+ * 布局:
+ * 1. 品牌区域
+ * 2. 产品链接
+ * 3. 资源链接
+ * 4. 法律链接
+ * 5. 底部版权
+ */
 
 const footerLinks = {
   product: [
@@ -11,7 +23,7 @@ const footerLinks = {
   resources: [
     { label: '文档', href: '/docs' },
     { label: 'API', href: '/api' },
-    { label: 'GitHub', href: 'https://github.com' },
+    { label: 'GitHub', href: 'https://github.com', external: true },
     { label: '更新日志', href: '/changelog' },
   ],
   legal: [
@@ -21,7 +33,6 @@ const footerLinks = {
   ],
 }
 
-// Footer 组件 - Design System v2.0
 export function Footer() {
   const currentYear = new Date().getFullYear()
 
@@ -36,8 +47,8 @@ export function Footer() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12">
             {/* 品牌区域 */}
             <div className="col-span-2 md:col-span-1">
-              <Link to="/" className="flex items-center gap-2 mb-4">
-                <div className="w-10 h-10 bg-gradient-to-br from-primary via-purple-500 to-pink-500 rounded-xl flex items-center justify-center shadow-lg">
+              <Link to="/" className="flex items-center gap-2 mb-4 group">
+                <div className="w-10 h-10 bg-gradient-to-br from-primary via-purple-500 to-pink-500 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow">
                   <Zap className="w-5 h-5 text-white" />
                 </div>
                 <span className="text-xl font-bold">
@@ -101,14 +112,15 @@ export function Footer() {
               <ul className="space-y-3">
                 {footerLinks.resources.map((link) => (
                   <li key={link.href}>
-                    {link.href.startsWith('http') ? (
+                    {link.external ? (
                       <a 
                         href={link.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                        className="text-sm text-muted-foreground hover:text-primary transition-colors inline-flex items-center gap-1"
                       >
                         {link.label}
+                        <ExternalLink className="w-3 h-3" />
                       </a>
                     ) : (
                       <Link 

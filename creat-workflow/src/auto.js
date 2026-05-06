@@ -120,7 +120,7 @@ async function runAuto() {
   const spinner = clack.spinner();
   spinner.start('  正在生成工作流指令...');
 
-  const workflowPrompt = generateWorkflow(pipeline.id, bg, targetProject);
+  const workflowPrompt = await generateWorkflow(pipeline.id, bg, targetProject);
 
   await new Promise((r) => setTimeout(r, 500));
 

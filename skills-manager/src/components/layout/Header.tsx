@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router-dom'
-import { Sun, Moon, LogOut, Bookmark, Settings, Zap, Search, Menu, X } from 'lucide-react'
+import { Sun, Moon, LogOut, Bookmark, Settings, Zap, Search, Menu, X, Activity } from 'lucide-react'
 import { useState } from 'react'
-import { Button, IconButton } from '@/components/ui/button'
+import { Button } from '@/components/ui/button'
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -15,14 +15,23 @@ import { useAuthStore } from '@/stores/authStore'
 import { authToasts } from '@/lib/toast'
 import { cn } from '@/lib/utils'
 
+/**
+ * Header 组件 - Design System v3.0
+ * 
+ * 特性:
+ * 1. 毛玻璃背景
+ * 2. 响应式设计
+ * 3. 用户菜单
+ * 4. 主题切换
+ */
 const navLinks = [
   { href: '/', label: '首页' },
   { href: '/skills', label: '浏览 Skills' },
+  { href: '/tracking', label: '追踪中心', icon: Activity },
   { href: '/categories', label: '分类' },
   { href: '/about', label: '关于' },
 ]
 
-// Header 组件 - Design System v2.0
 export function Header() {
   const location = useLocation()
   const { theme, setTheme } = useUIStore()
@@ -56,7 +65,9 @@ export function Header() {
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-1">
             {navLinks.map((link) => {
-              const isActive = location.pathname === link.href
+              const isActive = location.pathname === link.href || 
+                (link.href !== '/' && location.pathname.startsWith(link.href))
+              const Icon = link.icon
               return (
                 <Link
                   key={link.href}
@@ -65,9 +76,10 @@ export function Header() {
                     'px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200',
                     isActive 
                       ? 'bg-primary/10 text-primary' 
-                      : 'text-muted-foreground hover:text-foreground hover:bg-accent/50'
+                      : 'text-muted-foreground hover:text-foreground hover:bg-accent/50',
                   )}
                 >
+                  {Icon && <Icon className="w-4 h-4 mr-1" />}
                   {link.label}
                 </Link>
               )
@@ -77,12 +89,12 @@ export function Header() {
           {/* Right Side */}
           <div className="flex items-center gap-2">
             {/* 搜索按钮 */}
-            <IconButton
-              icon={<Search className="h-5 w-5" />}
-              variant="ghost"
-              className="hidden sm:flex"
-              aria-label="搜索"
-            />
+            <Link to="/skills" className="hidden sm:block">
+              <Button variant="ghost" size="sm" className="gap-2">
+                <Search className="h-4 w-4" />
+                <span className="hidden lg:inline">搜索</span>
+              </Button>
+            </Link>
 
             {/* 主题切换 */}
             <Button
@@ -157,13 +169,15 @@ export function Header() {
             )}
 
             {/* 移动端菜单按钮 */}
-            <IconButton
-              icon={mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            <Button
               variant="ghost"
+              size="icon"
               className="md:hidden"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label="菜单"
-            />
+            >
+              {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            </Button>
           </div>
         </div>
 
@@ -173,6 +187,7 @@ export function Header() {
             <nav className="flex flex-col gap-1">
               {navLinks.map((link) => {
                 const isActive = location.pathname === link.href
+                const Icon = link.icon
                 return (
                   <Link
                     key={link.href}
@@ -182,13 +197,24 @@ export function Header() {
                       'px-4 py-3 text-sm font-medium rounded-lg transition-colors',
                       isActive 
                         ? 'bg-primary/10 text-primary' 
-                        : 'text-muted-foreground hover:text-foreground hover:bg-accent/50'
+                        : 'text-muted-foreground hover:text-foreground hover:bg-accent/50',
                     )}
                   >
+                    {Icon && <Icon className="w-4 h-4 inline mr-2" />}
                     {link.label}
                   </Link>
                 )
               })}
+              
+              {/* 移动端搜索 */}
+              <Link
+                to="/skills"
+                onClick={() => setMobileMenuOpen(false)}
+                className="px-4 py-3 text-sm font-medium rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent/50"
+              >
+                <Search className="w-4 h-4 inline mr-2" />
+                搜索
+              </Link>
               
               {!isAuthenticated && (
                 <div className="flex flex-col gap-2 mt-4 pt-4 border-t">

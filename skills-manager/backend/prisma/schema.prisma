@@ -1,0 +1,99 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  password  String
+  avatar    String?
+  role      Role     @default(USER)
+  favorites Favorite[]
+  tracking  TrackingEvent[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model Skill {
+  id          String    @id @default(cuid())
+  name        String    @unique
+  description String
+  categoryId  String
+  category    Category  @relation(fields: [categoryId], references: [id])
+  tags        Tag[]
+  author      String
+  version     String    @default("1.0.0")
+  installs    Int       @default(0)
+  rating      Float     @default(0)
+  icon        String?
+  readme      String?
+  tracking    TrackingEvent[]
+  favorites   Favorite[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@index([categoryId])
+  @@index([name])
+}
+
+model Category {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  icon        String
+  description String
+  color       String
+  skills      Skill[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Tag {
+  id     String  @id @default(cuid())
+  name   String  @unique
+  skills Skill[]
+}
+
+model Favorite {
+  id       String   @id @default(cuid())
+  userId   String
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  skillId  String
+  skill    Skill    @relation(fields: [skillId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, skillId])
+  @@index([userId])
+  @@index([skillId])
+}
+
+model TrackingEvent {
+  id           String   @id @default(cuid())
+  skillId      String
+  skill        Skill    @relation(fields: [skillId], references: [id], onDelete: Cascade)
+  userId       String?
+  user         User?    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  agentId      String?
+  duration     Int      // milliseconds
+  success      Boolean  @default(true)
+  errorMessage String?
+  taskType     String
+  inputTokens  Int      @default(0)
+  outputTokens Int       @default(0)
+  feedback     Json?
+  createdAt    DateTime @default(now())
+
+  @@index([skillId])
+  @@index([userId])
+  @@index([createdAt])
+}

@@ -10,6 +10,7 @@ import { CategoriesPage } from '@/pages/CategoriesPage'
 import { LoginPage } from '@/pages/LoginPage'
 import { FavoritesPage } from '@/pages/FavoritesPage'
 import { AboutPage } from '@/pages/AboutPage'
+import { TrackingPage } from '@/pages/TrackingPage'
 import { NotFoundPage } from '@/pages/NotFoundPage'
 
 function App() {
@@ -26,6 +27,7 @@ function App() {
             <Route path="/login" element={<LoginPage />} />
             <Route path="/favorites" element={<FavoritesPage />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/tracking" element={<TrackingPage />} />
             {/* 404 Catch-all route */}
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

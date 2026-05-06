@@ -1,11 +1,68 @@
 import { Link } from 'react-router-dom'
-import { Star, Download, Clock, Tag, ChevronRight, User } from 'lucide-react'
-import { cn, formatNumber, formatDate, getCategoryIcon, getCategoryColor } from '@/lib/utils'
-import type { Skill } from '@/types'
+import { 
+  Star, Download, Clock, Tag, ChevronRight, User, 
+  Bot, Sparkles, Code2, Container, Server, Palette,
+  GitBranch, TestTube, Database, Cloud, Shield, 
+  Lock, Terminal, LineChart, PieChart, Activity,
+  Hammer, Wand2, MessageSquare, Rocket, FileText,
+  Blocks, BarChart3, Layers, Webhook, GitPullRequestDraft,
+  Box, Cpu
+} from 'lucide-react'
+import { cn, formatNumber, formatDate, getCategoryColor } from '@/lib/utils'
+import type { FlatSkill } from '@/types'
+import type { LucideIcon } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 
+/**
+ * 根据 Skill 名称和分类获取图标组件
+ */
+function getSkillIconComponent(skillName: string, category: string): LucideIcon {
+  const lowerName = skillName.toLowerCase()
+  const lowerCategory = category.toLowerCase()
+  
+  if (lowerName.includes('code-review')) return GitPullRequestDraft
+  if (lowerName.includes('ai') || lowerName.includes('ml') || lowerName.includes('machine')) return Brain
+  if (lowerName.includes('devops') || lowerName.includes('docker') || lowerName.includes('container')) return Container
+  if (lowerName.includes('frontend') || lowerName.includes('react') || lowerName.includes('vue')) return Palette
+  if (lowerName.includes('backend') || lowerName.includes('server')) return Server
+  if (lowerName.includes('agent')) return Bot
+  if (lowerName.includes('assistant')) return MessageSquare
+  if (lowerName.includes('generator')) return Wand2
+  if (lowerName.includes('optimizer') || lowerName.includes('optimize')) return Zap
+  if (lowerName.includes('analyzer') || lowerName.includes('analytics')) return LineChart
+  if (lowerName.includes('builder') || lowerName.includes('build')) return Hammer
+  if (lowerName.includes('deploy')) return Rocket
+  if (lowerName.includes('test')) return TestTube
+  if (lowerName.includes('lint') || lowerName.includes('quality')) return Shield
+  if (lowerName.includes('security')) return Lock
+  if (lowerName.includes('database')) return Database
+  if (lowerName.includes('api')) return Cloud
+  if (lowerName.includes('cli') || lowerName.includes('command')) return Terminal
+  if (lowerName.includes('git') || lowerName.includes('version')) return GitBranch
+  if (lowerName.includes('monitor')) return Activity
+  if (lowerName.includes('chart') || lowerName.includes('report')) return PieChart
+  if (lowerName.includes('doc') || lowerName.includes('readme')) return FileText
+  if (lowerName.includes('arch')) return Blocks
+  if (lowerName.includes('ui') || lowerName.includes('component')) return Layers
+  if (lowerName.includes('webhook')) return Webhook
+  if (lowerName.includes('productivity')) return Sparkles
+  if (lowerName.includes('code')) return Code2
+  if (lowerName.includes('cpu') || lowerName.includes('chip')) return Cpu
+  
+  if (lowerCategory.includes('ai') || lowerCategory.includes('ml')) return Brain
+  if (lowerCategory.includes('devops')) return Container
+  if (lowerCategory.includes('frontend')) return Palette
+  if (lowerCategory.includes('backend')) return Server
+  if (lowerCategory.includes('productivity')) return Zap
+  if (lowerCategory.includes('architecture')) return Blocks
+  if (lowerCategory.includes('project')) return BarChart3
+  if (lowerCategory.includes('ui') || lowerCategory.includes('ux')) return Layers
+  
+  return Box
+}
+
 interface SkillListItemProps {
-  skill: Skill
+  skill: FlatSkill
   onFavorite?: (skillId: string) => void
   isFavorited?: boolean
   className?: string
@@ -13,26 +70,28 @@ interface SkillListItemProps {
 
 export function SkillListItem({ skill, onFavorite, isFavorited, className }: SkillListItemProps) {
   const gradientClass = getCategoryColor(skill.category)
-  const icon = getCategoryIcon(skill.category)
+  const IconComponent = getSkillIconComponent(skill.name, skill.category)
 
   return (
     <article
       className={cn(
-        'group flex items-center gap-4 p-4 bg-card rounded-xl border',
-        'transition-all duration-200',
-        'hover:shadow-md hover:border-primary/30',
+        'group flex items-center gap-4 p-4 rounded-xl',
+        'bg-white/50 dark:bg-gray-900/50 backdrop-blur-xl border border-border/50',
+        'transition-all duration-300',
+        'hover:shadow-lg hover:border-primary/30',
         className
       )}
     >
-      {/* Icon */}
+      {/* Icon - Lucide 图标 */}
       <div
         className={cn(
-          'w-14 h-14 rounded-xl flex items-center justify-center text-2xl shrink-0',
-          'bg-gradient-to-br shadow-md',
-          gradientClass
+          'w-14 h-14 rounded-xl flex items-center justify-center shrink-0',
+          'bg-gradient-to-br shadow-lg',
+          gradientClass,
+          'transition-transform duration-200 group-hover:scale-110'
         )}
       >
-        {icon}
+        <IconComponent className="w-7 h-7 text-white" />
       </div>
 
       {/* Main Content */}
@@ -71,6 +130,7 @@ export function SkillListItem({ skill, onFavorite, isFavorited, className }: Ski
         <div className="flex flex-wrap gap-1.5 mb-2">
           {skill.tags.slice(0, 4).map((tag) => (
             <Badge key={tag} variant="secondary" className="text-xs">
+              <Tag className="w-3 h-3 mr-1" />
               {tag}
             </Badge>
           ))}

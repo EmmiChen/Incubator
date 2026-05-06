@@ -1,9 +1,9 @@
 import { SkillCard } from './SkillCard'
 import { SkillListItem } from './SkillListItem'
-import type { Skill } from '@/types'
+import type { FlatSkill } from '@/types'
 
 interface SkillGridProps {
-  skills: Skill[]
+  skills: FlatSkill[]
   isLoading?: boolean
   onFavorite?: (skillId: string) => void
   favorites?: string[]

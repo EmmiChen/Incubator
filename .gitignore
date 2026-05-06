@@ -12,3 +12,6 @@ Thumbs.db
 *.swo
 *~
 logs/
+*.pgsql
+pgsql/
+
